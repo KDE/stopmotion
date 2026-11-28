@@ -6,6 +6,7 @@ Dependencies:
   'require':
     'frameworks/extra-cmake-modules': '@latest-kf6'
     'frameworks/karchive': '@latest-kf6'
+    'frameworks/kwidgetsaddons': '@latest-kf6'
 
 Options:
   test-before-installing: True

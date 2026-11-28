@@ -32,7 +32,7 @@
 #include <QWidget>
 #include <QToolTip>
 #include <QAction>
-#include <QMessageBox>
+#include <KMessageBox>
 #include <QPixmap>
 #include <QLabel>
 #include <QTimer>
@@ -381,10 +381,10 @@ void ToolsMenu::changeViewingMode(int index) {
 			}
 		}
 	} else {
-		QMessageBox::warning(this, tr("Notice"), tr(
+		KMessageBox::information(this, tr(
 				"Playback only currently works when running the grabber "
 				"as a daemon. Go to the preferences menu (CTRL+P) to switch "
-				"to running the image grabbing as a daemon."));
+				"to running the image grabbing as a daemon."), tr("Notice"));
 		ui->viewChooseCombo->setCurrentIndex(0);
 		cameraHandler->setViewMode(0);
 	}

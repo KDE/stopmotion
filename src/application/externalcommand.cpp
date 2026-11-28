@@ -8,7 +8,7 @@
 #include <QChar>
 #include <QHBoxLayout>
 #include <QLabel>
-#include <QMessageBox>
+#include <KMessageBox>
 #include <QTextCursor>
 #include <QVBoxLayout>
 
@@ -66,7 +66,7 @@ void ExternalCommand::run(const QString &command)
 {
 	QStringList arguments = QProcess::splitCommand(command);
 	if (arguments.isEmpty()) {
-		QMessageBox::warning(this, tr("Result"), tr("Failed!"));
+		KMessageBox::error(this, tr("Failed!"), tr("Result"));
 		finish();
 		return;
 	}
@@ -110,7 +110,7 @@ void ExternalCommand::displayError(QProcess::ProcessError error)
 	if (error != QProcess::FailedToStart)
 		return;
 	textBrowser->append(process->errorString());
-	QMessageBox::warning(this, tr("Result"), tr("Failed!"));
+	KMessageBox::error(this, tr("Failed!"), tr("Result"));
 	finish();
 }
 
@@ -118,10 +118,10 @@ void ExternalCommand::displayError(QProcess::ProcessError error)
 void ExternalCommand::displayExitStatus(int exitCode, QProcess::ExitStatus exitStatus)
 {
 	if (exitCode != 0 || exitStatus != QProcess::NormalExit) {
-		QMessageBox::warning(this, tr("Result"), tr("Failed!"));
+		KMessageBox::error(this, tr("Failed!"), tr("Result"));
 	}
 	else {                                                     
-		QMessageBox::information(this, tr("Result"), tr("Successful!"));
+		KMessageBox::information(this, tr("Successful!"), tr("Result"));
 	}
 	finish();
 }

@@ -15,7 +15,7 @@
 #include <string>
 #include <QChar>
 #include <QFileDialog>
-#include <QMessageBox>
+#include <KMessageBox>
 #include <QMimeData>
 #include <QProcess>
 #include <QPushButton>
@@ -202,8 +202,8 @@ void ModelHandler::removeScene() {
 int ModelHandler::editCurrentFrame() {
 	std::string gimpCommand;
 	if (!Util::checkCommand(&gimpCommand, "gimp")) {
-		QMessageBox::warning(static_cast<MainWindowGUI *>(parent()), tr("Warning"),
-			tr("You do not have Gimp installed on your system"));
+		KMessageBox::error(static_cast<MainWindowGUI *>(parent()),
+			tr("You do not have Gimp installed on your system"), tr("Warning"));
 		return 1;
 	}
 
@@ -212,8 +212,8 @@ int ModelHandler::editCurrentFrame() {
 	int activeFrame = frameBar->getActiveFrame();
 
 	if (activeScene < 0 || activeFrame < 0) {
-		QMessageBox::warning(static_cast<MainWindowGUI *>(parent()), tr("Warning"),
-			tr("There is no active frame to open"));
+		KMessageBox::error(static_cast<MainWindowGUI *>(parent()),
+			tr("There is no active frame to open"), tr("Warning"));
 		return 1;
 	}
 	DomainFacade* facade = DomainFacade::getFacade();
@@ -228,8 +228,8 @@ int ModelHandler::editCurrentFrame() {
 
 	QProcess process;
 	if (!process.startDetached(QLatin1String(gimpCommand.c_str()), argList)) {
-		QMessageBox::warning(static_cast<MainWindowGUI *>(parent()), tr("Warning"),
-			tr("Failed to start Gimp!"));
+		KMessageBox::error(static_cast<MainWindowGUI *>(parent()),
+			tr("Failed to start Gimp!"), tr("Warning"));
 		return 1;
 	}
 

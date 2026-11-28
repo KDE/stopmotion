@@ -93,6 +93,7 @@ if(BUILD_TESTING)
     oomtestutil oomteststub
     PkgConfig::VorbisFile
     KF6::Archive
+    KF6::WidgetsAddons
     )
 
   target_include_directories(test-stopmotion

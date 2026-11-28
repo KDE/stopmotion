@@ -46,7 +46,8 @@
 #include <exception>
 #include <QPixmap>
 #include <QFileDialog>
-#include <QMessageBox>
+#include <KMessageBox>
+#include <KStandardGuiItem>
 #include <QMimeData>
 #include <QWhatsThis>
 #include <QFileSystemWatcher>
@@ -757,20 +758,20 @@ void MainWindowGUI::retranslateHelpText()
 MainWindowGUI::SaveDialogResult MainWindowGUI::saveIfNecessary() {
 	bool b = DomainFacade::getFacade()->isUnsavedChanges();
 	if (b) {
-		QMessageBox::StandardButton save = QMessageBox::question(
-				this, tr("Unsaved changes"),
-				tr("There are unsaved changes. Do you want to save?"),
-				QMessageBox::Save | QMessageBox::Discard | QMessageBox::Cancel);
-		if (save == QMessageBox::Save) {
+		const KMessageBox::ButtonCode save = KMessageBox::warningTwoActionsCancel(
+				this, tr("There are unsaved changes. Do you want to save?"),
+				tr("Unsaved changes"), KStandardGuiItem::save(),
+				KStandardGuiItem::discard());
+		if (save == KMessageBox::PrimaryAction) {
 			if (saveProject())
 				return saveDialogSave;
 			// User requested a save but cancelled the "Save As" dialog.
 			// This counts as a cancel.
 			return saveDialogCancel;
 		}
-		else if (save == QMessageBox::Cancel)
+		else if (save == KMessageBox::Cancel)
 			return saveDialogCancel;
-		// else save == QMessageBox::Discard
+		// else discard
 	}
 	return saveDialogDiscard;
 }
@@ -826,8 +827,8 @@ void MainWindowGUI::doOpenProject(const char* projectFile) {
 		facade->getFrontend()->handleException(e);
 		return;
 	} catch (std::exception& e) {
-		QMessageBox::warning(this, tr("Could not open the project"),
-				QString::fromLocal8Bit(e.what()));
+		KMessageBox::error(this,
+				QString::fromLocal8Bit(e.what()), tr("Could not open the project"));
 		return;
 	}
 	frameView->workspaceCleared();
@@ -877,8 +878,8 @@ bool MainWindowGUI::doSaveProject(const char* projectFile) {
 		facade->getFrontend()->handleException(e);
 		return false;
 	} catch (std::exception& e) {
-		QMessageBox::warning(this, tr("Could not save the project"),
-				QString::fromLocal8Bit(e.what()));
+		KMessageBox::error(this,
+				QString::fromLocal8Bit(e.what()), tr("Could not save the project"));
 		return false;
 	}
 	return true;
@@ -912,14 +913,14 @@ void MainWindowGUI::exportToVideo()
 	PreferencesTool *prefs = PreferencesTool::get();
 	int active = prefs->getPreference("activeEncoder", -1);
 	if ( active == -1 ) {
-		QMessageBox::StandardButton ret = QMessageBox::warning(this,
-			tr("Warning"),
+		const KMessageBox::ButtonCode ret = KMessageBox::questionTwoActions(this,
 			tr("Cannot find any registered encoder to be used for\n"
 			   "video export. This can be set in the preferences\n"
 			   "menu. Export to video will not be possible until you\n"
 			   "have set an encoder to use. Do you want to set it now?"),
-			QMessageBox::Yes | QMessageBox::No);
-		if (ret == QMessageBox::Yes) {
+			tr("Warning"), KStandardGuiItem::configure(),
+			KStandardGuiItem::cancel());
+		if (ret == KMessageBox::PrimaryAction) {
 			showPreferencesMenu();
 		}
 	}
@@ -963,12 +964,12 @@ void MainWindowGUI::exportToVideo()
 					frameView->getPlaybackSpeed());
 		}
 		else if (!isCanceled){
-			QMessageBox::StandardButton ret = QMessageBox::warning(this,
-					tr("Warning"),
+			const KMessageBox::ButtonCode ret = KMessageBox::questionTwoActions(this,
 					tr("The registered encoder is not valid. Do you want\n"
 					"to check your settings in the preferences menu?"),
-					QMessageBox::Yes | QMessageBox::No);
-			if (ret == QMessageBox::Yes) {
+					tr("Warning"), KStandardGuiItem::configure(),
+					KStandardGuiItem::cancel());
+			if (ret == KMessageBox::PrimaryAction) {
 				showPreferencesMenu();
 			}
 		}

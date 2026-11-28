@@ -15,7 +15,9 @@
 
 #include <QApplication>
 #include <QLabel>
-#include <QMessageBox>
+#include <KMessageBox>
+#include <KGuiItem>
+#include <KStandardGuiItem>
 #include <QProgressDialog>
 #include <QProgressBar>
 #include <QRegularExpression>
@@ -178,11 +180,12 @@ bool QtFrontend::loadPreferencesFrom(PreferencesTool* prefs, const char* path) {
 			// not worth keeping a file this small
 			return false;
 		}
-		QMessageBox::StandardButton ret = QMessageBox::question(nullptr,
-				tr("Lose corrupt file"),
-				tr("The file %1 seems to be corrupt, it's contents will be lost if you continue. Do you want to continue?").arg(path),
-				QMessageBox::Yes | QMessageBox::No, QMessageBox::No);
-		if (ret == QMessageBox::No)
+		const KMessageBox::ButtonCode ret = KMessageBox::warningContinueCancel(nullptr,
+				tr("The file %1 seems to be corrupt, it's contents will be lost if you continue. Do you want to continue?").arg(QString::fromLocal8Bit(path)),
+				tr("Lose corrupt file"), KStandardGuiItem::cont(),
+				KStandardGuiItem::cancel(), QString(),
+				KMessageBox::Notify | KMessageBox::Dangerous);
+		if (ret != KMessageBox::Continue)
 			throw CriticalError();
 	}
 	return false;
@@ -342,32 +345,28 @@ void QtFrontend::handleException(UiException& e) {
 	case UiException::IsWarning:
 		switch (e.warning()) {
 		case UiException::unsupportedImageType:
-			QMessageBox::warning(nullptr, tr("Unsupported image file type"),
-					tr("Only JPeg image files can be added to the animation"));
+			KMessageBox::error(nullptr,
+					tr("Only JPEG image files can be added to the animation"), tr("Unsupported image file type"));
 			return;
 		case UiException::invalidAudioFormat:
-			QMessageBox::warning(nullptr, tr("The selected audio file could not be loaded"),
-					tr("Perhaps it is corrupt."));
+			KMessageBox::error(nullptr,
+					tr("Perhaps it is corrupt."), tr("The selected audio file could not be loaded"));
 			return;
 		case UiException::couldNotOpenFile:
-			QMessageBox::warning(nullptr,
-					tr("Cannot open the selected file for reading"),
-					tr("The file %1 could not be opened").arg(e.string()));
+			KMessageBox::error(nullptr,
+					tr("The file %1 could not be opened").arg(e.string()), tr("Cannot open the selected file for reading"));
 			return;
 		case UiException::failedToCopyFilesToWorkspace:
-			QMessageBox::warning(nullptr,
-					tr("Could not copy file to workspace"),
-					tr("Failed to copy the following files to the workspace (~/.stopmotion): %1").arg(e.string()));
+			KMessageBox::error(nullptr,
+					tr("Failed to copy the following files to the workspace (~/.stopmotion): %1").arg(e.string()), tr("Could not copy file to workspace"));
 			return;
 		case UiException::failedToInitializeAudioDriver:
-			QMessageBox::warning(nullptr,
-					tr("Failed to initialize audio driver"),
-					tr("Sound will not work until this is corrected"));
+			KMessageBox::error(nullptr,
+					tr("Sound will not work until this is corrected"), tr("Failed to initialize audio driver"));
 			break;
 		case UiException::failedToWriteToPreferencesFile:
-			QMessageBox::warning(nullptr,
-					tr("Failed to write preferences"),
-					tr("Could not write preferences to file: %1").arg(e.string()));
+			KMessageBox::error(nullptr,
+					tr("Could not write preferences to file: %1").arg(e.string()), tr("Failed to write preferences"));
 			break;
 		default:
 			unhandled = true;
@@ -375,37 +374,33 @@ void QtFrontend::handleException(UiException& e) {
 		}
 		break;
 	case UiException::failedToGetExclusiveLock:
-		QMessageBox::critical(nullptr,
-				tr("Stopmotion cannot be started."),
-				tr("Failed to get exclusive lock on command.log. Perhaps Stopmotion is already running."));
+		KMessageBox::error(nullptr,
+				tr("Failed to get exclusive lock on command.log. Perhaps Stopmotion is already running."), tr("Stopmotion cannot be started."));
 		break;
 	case UiException::preferencesFileUnreadable:
-		QMessageBox::critical(nullptr,
-				tr("Preferences file cannot be read"),
-				tr("Preferences file %1 is unreadable. Please correct this and try again.").arg(e.string()));
+		KMessageBox::error(nullptr,
+				tr("Preferences file %1 is unreadable. Please correct this and try again.").arg(e.string()), tr("Preferences file cannot be read"));
 		break;
 	case UiException::preferencesFileMalformed:
-		QMessageBox::critical(nullptr,
-				tr("Preferences file cannot be read"),
-				tr("Preferences file %1 is not a valid XML preferences file. Please correct this or delete the file and try again.").arg(e.string()));
+		KMessageBox::error(nullptr,
+				tr("Preferences file %1 is not a valid XML preferences file. Please correct this or delete the file and try again.").arg(e.string()), tr("Preferences file cannot be read"));
 		break;
 	case UiException::ArbitraryError:
-		QMessageBox::critical(nullptr, tr("Fatal"), QString::fromLocal8Bit(e.what()));
+		KMessageBox::error(nullptr, QString::fromLocal8Bit(e.what()), tr("Fatal"));
 		break;
 	default:
 		unhandled = true;
 		break;
 	}
 	if (unhandled) {
-		QMessageBox::critical(nullptr,
-				tr("Stopmotion threw an exception it could not handle."),
-				tr("Please raise a bug report."));
+		KMessageBox::error(nullptr,
+				tr("Please raise a bug report."), tr("Stopmotion threw an exception it could not handle."));
 		throw CriticalError();
 	}
 }
 
 void QtFrontend::reportWarning(const char *message) {
-	QMessageBox::warning(nullptr, tr("Warning"), QString::fromUtf8(message));
+	KMessageBox::error(nullptr, QString::fromUtf8(message), tr("Warning"));
 }
 
 void QtFrontend::updateOldPreferences(PreferencesTool *prefs) {
@@ -453,10 +448,12 @@ bool QtFrontend::askQuestion(Question question) {
 				"will be saved in ~/.stopmotion/preferences.xml.OLD)");
 		break;
 	}
-	QMessageBox::StandardButton ret = QMessageBox::question(nullptr,
-			tr("Question"), text,
-			QMessageBox::Yes | QMessageBox::No, QMessageBox::No);
-	return ret == QMessageBox::Yes;
+	// the old preferences stay the default
+	const KMessageBox::ButtonCode ret = KMessageBox::questionTwoActions(nullptr,
+			text, tr("Question"), KGuiItem(tr("Use New Preferences")),
+			KGuiItem(tr("Keep Old Preferences")), QString(),
+			KMessageBox::Notify | KMessageBox::Dangerous);
+	return ret == KMessageBox::PrimaryAction;
 }
 
 

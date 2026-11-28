@@ -37,6 +37,10 @@ find_package(Qt6 6.8
 find_package(KF6Archive 6.13
   REQUIRED)
 
+# KWidgetsAddons, for message boxes
+find_package(KF6WidgetsAddons 6.13
+  REQUIRED)
+
 # libVorbisFile
 find_package(PkgConfig REQUIRED)
 pkg_check_modules(VorbisFile REQUIRED IMPORTED_TARGET vorbisfile)
@@ -199,11 +203,12 @@ target_link_libraries(stopmotion
   Qt6::Multimedia
   Qt6::Xml
   )
-# link to libVorbis, KArchive
+# link to libVorbis, KArchive, KWidgetsAddons
 target_link_libraries(stopmotion
   PRIVATE
   PkgConfig::VorbisFile
   KF6::Archive
+  KF6::WidgetsAddons
   )
 
 if(LibGPhoto2_FOUND)

@@ -10,7 +10,7 @@
 
 #include <QApplication>
 #include <QFile>
-#include <QMessageBox>
+#include <KMessageBox>
 #include <QPainter>
 
 #include "imagecache.h"
@@ -263,9 +263,8 @@ bool FrameView::on() {
 			device = QString::fromUtf8(deviceP.get()).trimmed();
 		}
 		if (device.isEmpty()) {
-			QMessageBox::warning(this, tr("Warning"), tr(
-				"No video device selected in the preferences menu."),
-				QMessageBox::Ok);
+			KMessageBox::error(this, tr(
+				"No video device selected in the preferences menu."), tr("Warning"));
 			return false;
 		}
 	}
@@ -275,9 +274,8 @@ bool FrameView::on() {
 	bool isCameraReady = true;
 	grabber = std::make_unique<CommandLineGrabber>(capturedFile.path());
 	if ( !grabber->setPrePollCommand(pre.toLocal8Bit().constData()) ) {
-		QMessageBox::warning(this, tr("Warning"), tr(
-					"Pre poll command does not exists"),
-					QMessageBox::Ok);
+		KMessageBox::error(this, tr(
+					"Pre poll command does not exists"), tr("Warning"));
 		//return false;
 		isCameraReady = false;
 	}
@@ -286,9 +284,8 @@ bool FrameView::on() {
 		QString sd = QString::fromUtf8(startDaemon.get()).replace(QLatin1String(DEVICE_TOKEN), device);
 		if ( !grabber->setStartCommand(sd.toLocal8Bit().constData()) ) {
 			DomainFacade::getFacade()->getFrontend()->hideProgress();
-			QMessageBox::warning(this, tr("Warning"), tr(
-						"You do not have the given grabber installed on your system"),
-						QMessageBox::Ok);
+			KMessageBox::error(this, tr(
+						"You do not have the given grabber installed on your system"), tr("Warning"));
 			isCameraReady = false;
 			//return false;
 		}
@@ -309,11 +306,10 @@ bool FrameView::on() {
 				grabTimer.start(150);
 			}
 			else {
-				QMessageBox::warning(this, tr("Warning"), tr(
+				KMessageBox::error(this, tr(
 					"Grabbing failed. This may happen if you try\n"
 					"to grab from an invalid device. Please check\n"
-					"your grabber settings in the preferences menu."),
-					QMessageBox::Ok);
+					"your grabber settings in the preferences menu."), tr("Warning"));
 				return false;
 			}
 		}
@@ -325,20 +321,18 @@ bool FrameView::on() {
 			grabThread->wait(500);
 
 			if (!grabThread->wasGrabbingSuccess()) {
-				QMessageBox::warning(this, tr("Warning"), tr(
+				KMessageBox::error(this, tr(
 					"Grabbing failed. This may happen if you try\n"
 					"to grab from an invalid device. Please check\n"
-					"your grabber settings in the preferences menu."),
-					QMessageBox::Ok);
+					"your grabber settings in the preferences menu."), tr("Warning"));
 				return false;
 			}
 		}
 	}
 	else {
-		QMessageBox::warning(this, tr("Warning"), tr(
+		KMessageBox::error(this, tr(
 				"You have to define an image grabber to use.\n"
-				"This can be set in the preferences menu."),
-				QMessageBox::Ok);
+				"This can be set in the preferences menu."), tr("Warning"));
 		return false;
 	}
 	return true;
@@ -365,7 +359,7 @@ bool FrameView::startCamera([[maybe_unused]] int backend) {
 		if (!camera->errorDetail().isEmpty())
 			message += QStringLiteral("\n") + camera->errorDetail();
 		camera.reset();
-		QMessageBox::warning(this, tr("Warning"), message, QMessageBox::Ok);
+		KMessageBox::error(this, message, tr("Warning"));
 		return false;
 	}
 	connect(camera.get(), &CameraGrabber::imageChanged,
@@ -392,7 +386,7 @@ void FrameView::reportCameraFailure(const QString& detail) {
 	QString message = tr("The camera stopped working.");
 	if (!detail.isEmpty())
 		message += QStringLiteral("\n") + detail;
-	QMessageBox::warning(this, tr("Warning"), message, QMessageBox::Ok);
+	KMessageBox::error(this, message, tr("Warning"));
 	Q_EMIT cameraFailed();
 }
 
