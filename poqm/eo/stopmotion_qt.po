@@ -252,7 +252,7 @@ msgid "About"
 msgstr "Pri"
 
 #: src/presentation/frontends/qtfrontend/devicetab.cpp:55
-#: src/presentation/frontends/qtfrontend/devicetab.cpp:361
+#: src/presentation/frontends/qtfrontend/devicetab.cpp:360
 msgctxt "DeviceTab|"
 msgid ""
 "Below you can set which device Stopmotion should use for grabbing images and "
@@ -262,7 +262,7 @@ msgstr ""
 "bildojn kaj montri filmetojn."
 
 #: src/presentation/frontends/qtfrontend/devicetab.cpp:57
-#: src/presentation/frontends/qtfrontend/devicetab.cpp:363
+#: src/presentation/frontends/qtfrontend/devicetab.cpp:362
 msgctxt "DeviceTab|"
 msgid ""
 "You can select from the auto-detected devices below or add devices yourself. "
@@ -274,7 +274,7 @@ msgstr ""
 "bonvolu fari ĝin se vi estas altnivela uzanto."
 
 #: src/presentation/frontends/qtfrontend/devicetab.cpp:60
-#: src/presentation/frontends/qtfrontend/devicetab.cpp:366
+#: src/presentation/frontends/qtfrontend/devicetab.cpp:365
 msgctxt "DeviceTab|"
 msgid ""
 "The selected device is recognized as <b>$VIDEODEVICE</b> under Video Import."
@@ -283,43 +283,43 @@ msgstr ""
 "Importo."
 
 #: src/presentation/frontends/qtfrontend/devicetab.cpp:66
-#: src/presentation/frontends/qtfrontend/devicetab.cpp:370
+#: src/presentation/frontends/qtfrontend/devicetab.cpp:369
 msgctxt "DeviceTab|"
 msgid "Name"
 msgstr "Nomo"
 
 #: src/presentation/frontends/qtfrontend/devicetab.cpp:66
-#: src/presentation/frontends/qtfrontend/devicetab.cpp:370
+#: src/presentation/frontends/qtfrontend/devicetab.cpp:369
 msgctxt "DeviceTab|"
 msgid "Description"
 msgstr "Priskribo"
 
 #: src/presentation/frontends/qtfrontend/devicetab.cpp:80
-#: src/presentation/frontends/qtfrontend/devicetab.cpp:373
+#: src/presentation/frontends/qtfrontend/devicetab.cpp:372
 msgctxt "DeviceTab|"
 msgid "&Add"
 msgstr "&Aldoni"
 
 #: src/presentation/frontends/qtfrontend/devicetab.cpp:84
-#: src/presentation/frontends/qtfrontend/devicetab.cpp:374
+#: src/presentation/frontends/qtfrontend/devicetab.cpp:373
 msgctxt "DeviceTab|"
 msgid "&Remove"
 msgstr "Fo&rigi"
 
 #: src/presentation/frontends/qtfrontend/devicetab.cpp:87
-#: src/presentation/frontends/qtfrontend/devicetab.cpp:375
+#: src/presentation/frontends/qtfrontend/devicetab.cpp:374
 msgctxt "DeviceTab|"
 msgid "&Edit"
 msgstr "R&edakti"
 
 #: src/presentation/frontends/qtfrontend/devicetab.cpp:91
-#: src/presentation/frontends/qtfrontend/devicetab.cpp:378
+#: src/presentation/frontends/qtfrontend/devicetab.cpp:377
 msgctxt "DeviceTab|"
 msgid "Video device settings"
 msgstr "Agordoj de video-aparatoj"
 
 #: src/presentation/frontends/qtfrontend/devicetab.cpp:100
-#: src/presentation/frontends/qtfrontend/devicetab.cpp:379
+#: src/presentation/frontends/qtfrontend/devicetab.cpp:378
 msgctxt "DeviceTab|"
 msgid "Video Device ($VIDEODEVICE): "
 msgstr "Video Aparato ($VIDEODEVICE):"
@@ -330,19 +330,19 @@ msgid "device"
 msgstr "aparato"
 
 #: src/presentation/frontends/qtfrontend/exporttab.cpp:73
-#: src/presentation/frontends/qtfrontend/exporttab.cpp:389
+#: src/presentation/frontends/qtfrontend/exporttab.cpp:388
 msgctxt "ExportTab|"
 msgid "&Add"
 msgstr "&Aldoni"
 
 #: src/presentation/frontends/qtfrontend/exporttab.cpp:77
-#: src/presentation/frontends/qtfrontend/exporttab.cpp:390
+#: src/presentation/frontends/qtfrontend/exporttab.cpp:389
 msgctxt "ExportTab|"
 msgid "&Remove"
 msgstr "Fo&rigi"
 
 #: src/presentation/frontends/qtfrontend/exporttab.cpp:80
-#: src/presentation/frontends/qtfrontend/exporttab.cpp:391
+#: src/presentation/frontends/qtfrontend/exporttab.cpp:390
 msgctxt "ExportTab|"
 msgid "&Edit"
 msgstr "R&edakti"
@@ -353,7 +353,7 @@ msgid "Encoder settings"
 msgstr "Kodigilo-agordoj"
 
 #: src/presentation/frontends/qtfrontend/exporttab.cpp:94
-#: src/presentation/frontends/qtfrontend/exporttab.cpp:394
+#: src/presentation/frontends/qtfrontend/exporttab.cpp:393
 msgctxt "ExportTab|"
 msgid ""
 "Do you want to be asked for an output file every time you choose to export?"
@@ -361,47 +361,47 @@ msgstr ""
 "Ĉu vi volas, ke oni petu eligdosieron ĉiufoje kiam vi elektas eksporti?"
 
 #: src/presentation/frontends/qtfrontend/exporttab.cpp:96
-#: src/presentation/frontends/qtfrontend/exporttab.cpp:396
+#: src/presentation/frontends/qtfrontend/exporttab.cpp:395
 msgctxt "ExportTab|"
 msgid "Yes"
 msgstr "Jes"
 
 #: src/presentation/frontends/qtfrontend/exporttab.cpp:101
-#: src/presentation/frontends/qtfrontend/exporttab.cpp:397
+#: src/presentation/frontends/qtfrontend/exporttab.cpp:396
 msgctxt "ExportTab|"
 msgid "No"
 msgstr "Ne"
 
 #: src/presentation/frontends/qtfrontend/exporttab.cpp:106
-#: src/presentation/frontends/qtfrontend/exporttab.cpp:398
+#: src/presentation/frontends/qtfrontend/exporttab.cpp:397
 msgctxt "ExportTab|"
 msgid "Set default output file:"
 msgstr "Agordi defaŭltan eligdosieron:"
 
 #: src/presentation/frontends/qtfrontend/exporttab.cpp:112
-#: src/presentation/frontends/qtfrontend/exporttab.cpp:399
+#: src/presentation/frontends/qtfrontend/exporttab.cpp:398
 msgctxt "ExportTab|"
 msgid "Browse"
 msgstr "Foliumi"
 
 #: src/presentation/frontends/qtfrontend/exporttab.cpp:117
-#: src/presentation/frontends/qtfrontend/exporttab.cpp:400
+#: src/presentation/frontends/qtfrontend/exporttab.cpp:399
 msgctxt "ExportTab|"
 msgid "Start encoder:"
 msgstr "Komenci kodilon:"
 
 #: src/presentation/frontends/qtfrontend/exporttab.cpp:122
-#: src/presentation/frontends/qtfrontend/exporttab.cpp:401
+#: src/presentation/frontends/qtfrontend/exporttab.cpp:400
 msgctxt "ExportTab|"
 msgid "Stop encoder:"
 msgstr "Haltigi kodilon:"
 
-#: src/presentation/frontends/qtfrontend/exporttab.cpp:364
+#: src/presentation/frontends/qtfrontend/exporttab.cpp:363
 msgctxt "ExportTab|"
 msgid "Choose output file"
 msgstr "Elekti eligdosieron"
 
-#: src/presentation/frontends/qtfrontend/exporttab.cpp:375
+#: src/presentation/frontends/qtfrontend/exporttab.cpp:374
 msgctxt "ExportTab|"
 msgid ""
 "Below you can set which program/process Stopmotion should use for encoding "
@@ -410,7 +410,7 @@ msgstr ""
 "Malsupre vi povas agordi kiun programon/procezon Stopmotion devus uzi por "
 "kodi la nuntempe aktivan projekton al videodosiero."
 
-#: src/presentation/frontends/qtfrontend/exporttab.cpp:377
+#: src/presentation/frontends/qtfrontend/exporttab.cpp:376
 msgctxt "ExportTab|"
 msgid ""
 "You should always use <b>$IMAGEPATH</b> and <b>$VIDEOFILE</b> to represent "
@@ -419,7 +419,7 @@ msgstr ""
 "Vi ĉiam uzu <b>$IMAGEPATH</b> kaj <b>$VIDEOFILE</b> por reprezenti la "
 "bildvojon kaj la videodosieron, respektive."
 
-#: src/presentation/frontends/qtfrontend/exporttab.cpp:379
+#: src/presentation/frontends/qtfrontend/exporttab.cpp:378
 msgctxt "ExportTab|"
 msgid ""
 "You can use <b>$FRAMERATE</b> to represent the frame rate currently in use "
@@ -428,17 +428,17 @@ msgstr ""
 "Vi povas uzi <b>$FRAMERATE</b> por reprezenti la framfrekvencon nuntempe "
 "uzatan en la projekto."
 
-#: src/presentation/frontends/qtfrontend/exporttab.cpp:381
+#: src/presentation/frontends/qtfrontend/exporttab.cpp:380
 msgctxt "ExportTab|"
 msgid "Example with mencoder (jpeg images to mpeg4 video):"
 msgstr "Ekzemplo kun mencoder (jpeg-bildoj al mpeg4-vidbendo):"
 
-#: src/presentation/frontends/qtfrontend/exporttab.cpp:386
+#: src/presentation/frontends/qtfrontend/exporttab.cpp:385
 msgctxt "ExportTab|"
 msgid "Name"
 msgstr "Nomo"
 
-#: src/presentation/frontends/qtfrontend/exporttab.cpp:386
+#: src/presentation/frontends/qtfrontend/exporttab.cpp:385
 msgctxt "ExportTab|"
 msgid "Description"
 msgstr "Priskribo"
@@ -510,33 +510,35 @@ msgstr ""
 "kadro.</p><p>La sonoj komenciĝos ludi kiam ĉi tiu kadro estas montrata kaj "
 "ludas ĝis ili finiĝos.</p>"
 
-#: src/presentation/frontends/qtfrontend/frameview.cpp:259
-#: src/presentation/frontends/qtfrontend/frameview.cpp:271
-#: src/presentation/frontends/qtfrontend/frameview.cpp:282
-#: src/presentation/frontends/qtfrontend/frameview.cpp:305
-#: src/presentation/frontends/qtfrontend/frameview.cpp:321
-#: src/presentation/frontends/qtfrontend/frameview.cpp:331
+#: src/presentation/frontends/qtfrontend/frameview.cpp:266
+#: src/presentation/frontends/qtfrontend/frameview.cpp:278
+#: src/presentation/frontends/qtfrontend/frameview.cpp:289
+#: src/presentation/frontends/qtfrontend/frameview.cpp:312
+#: src/presentation/frontends/qtfrontend/frameview.cpp:328
+#: src/presentation/frontends/qtfrontend/frameview.cpp:338
+#: src/presentation/frontends/qtfrontend/frameview.cpp:368
+#: src/presentation/frontends/qtfrontend/frameview.cpp:395
 msgctxt "FrameView|"
 msgid "Warning"
 msgstr "Averto"
 
-#: src/presentation/frontends/qtfrontend/frameview.cpp:259
+#: src/presentation/frontends/qtfrontend/frameview.cpp:266
 msgctxt "FrameView|"
 msgid "No video device selected in the preferences menu."
 msgstr "Neniu video-aparato elektita en la prefera menuo."
 
-#: src/presentation/frontends/qtfrontend/frameview.cpp:271
+#: src/presentation/frontends/qtfrontend/frameview.cpp:278
 msgctxt "FrameView|"
 msgid "Pre poll command does not exists"
 msgstr "Antaŭenketa komando ne ekzistas"
 
-#: src/presentation/frontends/qtfrontend/frameview.cpp:282
+#: src/presentation/frontends/qtfrontend/frameview.cpp:289
 msgctxt "FrameView|"
 msgid "You do not have the given grabber installed on your system"
 msgstr "Vi ne havas la donitan kaptilon instalitan en via sistemo"
 
-#: src/presentation/frontends/qtfrontend/frameview.cpp:305
-#: src/presentation/frontends/qtfrontend/frameview.cpp:321
+#: src/presentation/frontends/qtfrontend/frameview.cpp:312
+#: src/presentation/frontends/qtfrontend/frameview.cpp:328
 msgctxt "FrameView|"
 msgid ""
 "Grabbing failed. This may happen if you try\n"
@@ -546,7 +548,7 @@ msgstr ""
 "Kaptado malsukcesis. Ĉi tio povas okazi se vi provas\\preni de malvalida "
 "aparato. Bonvolu kontroli\\viajn agordojn de kaptilo en la prefera menuo."
 
-#: src/presentation/frontends/qtfrontend/frameview.cpp:331
+#: src/presentation/frontends/qtfrontend/frameview.cpp:338
 msgctxt "FrameView|"
 msgid ""
 "You have to define an image grabber to use.\n"
@@ -555,8 +557,26 @@ msgstr ""
 "Vi devas difini bildokaptilon por uzi.\n"
 "Ĉi tio povas esti agordita en la prefera menuo."
 
-#: src/presentation/frontends/qtfrontend/importtab.cpp:49
-#: src/presentation/frontends/qtfrontend/importtab.cpp:317
+#: src/presentation/frontends/qtfrontend/frameview.cpp:364
+msgctxt "FrameView|"
+msgid "No camera was found."
+msgstr ""
+
+#: src/presentation/frontends/qtfrontend/frameview.cpp:392
+msgctxt "FrameView|"
+msgid "The camera stopped working."
+msgstr ""
+
+#: src/presentation/frontends/qtfrontend/importtab.cpp:50
+#: src/presentation/frontends/qtfrontend/importtab.cpp:362
+msgctxt "ImportTab|"
+msgid ""
+"Qt Multimedia shows the device selected under Video Device directly. "
+"Alternatively, Stopmotion can grab images with an external program."
+msgstr ""
+
+#: src/presentation/frontends/qtfrontend/importtab.cpp:53
+#: src/presentation/frontends/qtfrontend/importtab.cpp:365
 msgctxt "ImportTab|"
 msgid ""
 "Below you can set which program/process Stopmotion should use for grabbing "
@@ -565,8 +585,8 @@ msgstr ""
 "Malsupre vi povas agordi kiun programon/procezon Stopmotion devus uzi por "
 "kapti bildojn de la elektita aparato."
 
-#: src/presentation/frontends/qtfrontend/importtab.cpp:51
-#: src/presentation/frontends/qtfrontend/importtab.cpp:319
+#: src/presentation/frontends/qtfrontend/importtab.cpp:55
+#: src/presentation/frontends/qtfrontend/importtab.cpp:367
 msgctxt "ImportTab|"
 msgid ""
 "You should always use <b>$VIDEODEVICE</b> and <b>$IMAGEFILE</b> to represent "
@@ -575,59 +595,79 @@ msgstr ""
 "Vi ĉiam uzu <b>$VIDEODEVICE</b> kaj <b>$IMAGEFILE</b> por reprezenti la "
 "video-aparaton kaj la bilddosieron, respektive."
 
-#: src/presentation/frontends/qtfrontend/importtab.cpp:57
-#: src/presentation/frontends/qtfrontend/importtab.cpp:323
+#: src/presentation/frontends/qtfrontend/importtab.cpp:68
+#: src/presentation/frontends/qtfrontend/importtab.cpp:371
 msgctxt "ImportTab|"
 msgid "Name"
 msgstr "Nomo"
 
-#: src/presentation/frontends/qtfrontend/importtab.cpp:57
-#: src/presentation/frontends/qtfrontend/importtab.cpp:323
+#: src/presentation/frontends/qtfrontend/importtab.cpp:68
+#: src/presentation/frontends/qtfrontend/importtab.cpp:371
 msgctxt "ImportTab|"
 msgid "Description"
 msgstr "Priskribo"
 
-#: src/presentation/frontends/qtfrontend/importtab.cpp:73
-#: src/presentation/frontends/qtfrontend/importtab.cpp:326
+#: src/presentation/frontends/qtfrontend/importtab.cpp:84
+#: src/presentation/frontends/qtfrontend/importtab.cpp:374
 msgctxt "ImportTab|"
 msgid "&Add"
 msgstr "&Aldoni"
 
-#: src/presentation/frontends/qtfrontend/importtab.cpp:77
-#: src/presentation/frontends/qtfrontend/importtab.cpp:327
+#: src/presentation/frontends/qtfrontend/importtab.cpp:88
+#: src/presentation/frontends/qtfrontend/importtab.cpp:375
 msgctxt "ImportTab|"
 msgid "&Remove"
 msgstr "Fo&rigi"
 
-#: src/presentation/frontends/qtfrontend/importtab.cpp:80
-#: src/presentation/frontends/qtfrontend/importtab.cpp:328
+#: src/presentation/frontends/qtfrontend/importtab.cpp:91
+#: src/presentation/frontends/qtfrontend/importtab.cpp:376
 msgctxt "ImportTab|"
 msgid "&Edit"
 msgstr "&Redakti"
 
-#: src/presentation/frontends/qtfrontend/importtab.cpp:84
-#: src/presentation/frontends/qtfrontend/importtab.cpp:330
+#: src/presentation/frontends/qtfrontend/importtab.cpp:95
+#: src/presentation/frontends/qtfrontend/importtab.cpp:379
 msgctxt "ImportTab|"
 msgid "Import device settings"
 msgstr "Importi aparatojn agordojn"
 
-#: src/presentation/frontends/qtfrontend/importtab.cpp:93
-#: src/presentation/frontends/qtfrontend/importtab.cpp:331
+#: src/presentation/frontends/qtfrontend/importtab.cpp:104
+#: src/presentation/frontends/qtfrontend/importtab.cpp:380
 msgctxt "ImportTab|"
 msgid "Pre-poll command"
 msgstr "Antaŭenketa komando"
 
-#: src/presentation/frontends/qtfrontend/importtab.cpp:100
-#: src/presentation/frontends/qtfrontend/importtab.cpp:332
+#: src/presentation/frontends/qtfrontend/importtab.cpp:111
+#: src/presentation/frontends/qtfrontend/importtab.cpp:381
 msgctxt "ImportTab|"
 msgid "Start daemon"
 msgstr "Lanĉi demonon"
 
-#: src/presentation/frontends/qtfrontend/importtab.cpp:107
-#: src/presentation/frontends/qtfrontend/importtab.cpp:333
+#: src/presentation/frontends/qtfrontend/importtab.cpp:118
+#: src/presentation/frontends/qtfrontend/importtab.cpp:382
 msgctxt "ImportTab|"
 msgid "Stop daemon"
 msgstr "Haltigi demonon"
+
+#: src/presentation/frontends/qtfrontend/importtab.cpp:204
+msgctxt "ImportTab|"
+msgid "&Camera access:"
+msgstr ""
+
+#: src/presentation/frontends/qtfrontend/importtab.cpp:208
+msgctxt "ImportTab|"
+msgid "Qt Multimedia"
+msgstr ""
+
+#: src/presentation/frontends/qtfrontend/importtab.cpp:210
+msgctxt "ImportTab|"
+msgid "gPhoto2 (DSLRs and system cameras)"
+msgstr ""
+
+#: src/presentation/frontends/qtfrontend/importtab.cpp:212
+msgctxt "ImportTab|"
+msgid "External programs"
+msgstr ""
 
 #: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:141
 msgctxt "MainWindowGUI|"
@@ -1608,6 +1648,20 @@ msgstr ""
 "Reproduktado nur funkcias nuntempe kiam oni rulas la kaptilon kiel demono. "
 "Iru al la prefero-menuo (CTRL+P) por ŝanĝi al rulado de la bildkaptado kiel "
 "demono."
+
+#: src/technical/grabber/gphotograbber.cpp:147
+msgctxt "GPhotoGrabber|"
+msgid ""
+"The photo could not be read. Please set the camera to store JPEG images."
+msgstr ""
+
+#: src/technical/grabber/gphotograbber.cpp:156
+#, fuzzy
+#| msgctxt "QtFrontend|"
+#| msgid "The file %1 could not be opened"
+msgctxt "GPhotoGrabber|"
+msgid "The photo could not be stored."
+msgstr "La dosiero %1 ne povis esti malfermita"
 
 #~ msgctxt "LanguageHandler|"
 #~ msgid "English"
