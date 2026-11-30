@@ -3,7 +3,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"PO-Revision-Date: 2026-11-04 14:07+0100\n"
+"PO-Revision-Date: 2026-11-29 12:40+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
@@ -11,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.08.3\n"
 "X-Qt-Contexts: true\n"
 
 #: src/application/externalcommand.cpp:31
@@ -556,12 +556,12 @@ msgstr ""
 #: src/presentation/frontends/qtfrontend/frameview.cpp:364
 msgctxt "FrameView|"
 msgid "No camera was found."
-msgstr ""
+msgstr "Kamera nebyla nalezena."
 
 #: src/presentation/frontends/qtfrontend/frameview.cpp:392
 msgctxt "FrameView|"
 msgid "The camera stopped working."
-msgstr ""
+msgstr "Kamera přestala fungovat."
 
 #: src/presentation/frontends/qtfrontend/importtab.cpp:50
 #: src/presentation/frontends/qtfrontend/importtab.cpp:362
@@ -570,6 +570,8 @@ msgid ""
 "Qt Multimedia shows the device selected under Video Device directly. "
 "Alternatively, Stopmotion can grab images with an external program."
 msgstr ""
+"Qt Multimedia přímo zobrazuje zařízení vybrané v části Video Device. "
+"Alternativně může Stopmotion pořizovat snímky pomocí externího programu."
 
 #: src/presentation/frontends/qtfrontend/importtab.cpp:53
 #: src/presentation/frontends/qtfrontend/importtab.cpp:365
@@ -648,22 +650,22 @@ msgstr "Zastavit démona"
 #: src/presentation/frontends/qtfrontend/importtab.cpp:204
 msgctxt "ImportTab|"
 msgid "&Camera access:"
-msgstr ""
+msgstr "&Přístup ke kameře:"
 
 #: src/presentation/frontends/qtfrontend/importtab.cpp:208
 msgctxt "ImportTab|"
 msgid "Qt Multimedia"
-msgstr ""
+msgstr "Qt Multimedia"
 
 #: src/presentation/frontends/qtfrontend/importtab.cpp:210
 msgctxt "ImportTab|"
 msgid "gPhoto2 (DSLRs and system cameras)"
-msgstr ""
+msgstr "gPhoto2 (digitální zrcadlovky a systémové fotoaparáty)"
 
 #: src/presentation/frontends/qtfrontend/importtab.cpp:212
 msgctxt "ImportTab|"
 msgid "External programs"
-msgstr ""
+msgstr "Externí programy"
 
 #: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:141
 msgctxt "MainWindowGUI|"
@@ -1650,14 +1652,13 @@ msgctxt "GPhotoGrabber|"
 msgid ""
 "The photo could not be read. Please set the camera to store JPEG images."
 msgstr ""
+"Fotografii se nepodařilo načíst. Nastavte prosím kameru na ukládání snímků "
+"ve formátu JPEG."
 
 #: src/technical/grabber/gphotograbber.cpp:156
-#, fuzzy
-#| msgctxt "QtFrontend|"
-#| msgid "The file %1 could not be opened"
 msgctxt "GPhotoGrabber|"
 msgid "The photo could not be stored."
-msgstr "Soubor %1 nelze otevřít"
+msgstr "Fotografii se nepodařilo uložit."
 
 #~ msgctxt "LanguageHandler|"
 #~ msgid "English"

@@ -3,7 +3,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: stopmotion_qt\n"
-"PO-Revision-Date: 2026-11-04 07:45+0200\n"
+"PO-Revision-Date: 2026-11-29 07:50+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
@@ -555,12 +555,12 @@ msgstr ""
 #: src/presentation/frontends/qtfrontend/frameview.cpp:364
 msgctxt "FrameView|"
 msgid "No camera was found."
-msgstr ""
+msgstr "Камера не найдена."
 
 #: src/presentation/frontends/qtfrontend/frameview.cpp:392
 msgctxt "FrameView|"
 msgid "The camera stopped working."
-msgstr ""
+msgstr "Камера перестала работать."
 
 #: src/presentation/frontends/qtfrontend/importtab.cpp:50
 #: src/presentation/frontends/qtfrontend/importtab.cpp:362
@@ -569,6 +569,9 @@ msgid ""
 "Qt Multimedia shows the device selected under Video Device directly. "
 "Alternatively, Stopmotion can grab images with an external program."
 msgstr ""
+"Qt Multimedia напрямую показывает устройство, выбранное в поле "
+"«Видеоустройство». Кроме того, Stopmotion может захватывать изображения с "
+"помощью внешней программы."
 
 #: src/presentation/frontends/qtfrontend/importtab.cpp:53
 #: src/presentation/frontends/qtfrontend/importtab.cpp:365
@@ -647,22 +650,22 @@ msgstr "Остановить службу"
 #: src/presentation/frontends/qtfrontend/importtab.cpp:204
 msgctxt "ImportTab|"
 msgid "&Camera access:"
-msgstr ""
+msgstr "Доступ к &камере:"
 
 #: src/presentation/frontends/qtfrontend/importtab.cpp:208
 msgctxt "ImportTab|"
 msgid "Qt Multimedia"
-msgstr ""
+msgstr "Qt Multimedia"
 
 #: src/presentation/frontends/qtfrontend/importtab.cpp:210
 msgctxt "ImportTab|"
 msgid "gPhoto2 (DSLRs and system cameras)"
-msgstr ""
+msgstr "gPhoto2 (зеркальные и системные фотокамеры)"
 
 #: src/presentation/frontends/qtfrontend/importtab.cpp:212
 msgctxt "ImportTab|"
 msgid "External programs"
-msgstr ""
+msgstr "Внешние программы"
 
 #: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:141
 msgctxt "MainWindowGUI|"
@@ -1644,14 +1647,13 @@ msgctxt "GPhotoGrabber|"
 msgid ""
 "The photo could not be read. Please set the camera to store JPEG images."
 msgstr ""
+"Не удалось прочитать снимок. Настройте камеру на сохранение изображений в "
+"формате JPEG."
 
 #: src/technical/grabber/gphotograbber.cpp:156
-#, fuzzy
-#| msgctxt "QtFrontend|"
-#| msgid "The file %1 could not be opened"
 msgctxt "GPhotoGrabber|"
 msgid "The photo could not be stored."
-msgstr "Не удалось открыть файл %1"
+msgstr "Не удалось сохранить снимок."
 
 #~ msgctxt "LanguageHandler|"
 #~ msgid "English"

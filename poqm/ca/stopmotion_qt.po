@@ -8,7 +8,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: stopmotion\n"
-"PO-Revision-Date: 2026-11-05 08:49+0100\n"
+"PO-Revision-Date: 2026-11-29 12:00+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -563,12 +563,12 @@ msgstr ""
 #: src/presentation/frontends/qtfrontend/frameview.cpp:364
 msgctxt "FrameView|"
 msgid "No camera was found."
-msgstr ""
+msgstr "No s'ha trobat cap càmera."
 
 #: src/presentation/frontends/qtfrontend/frameview.cpp:392
 msgctxt "FrameView|"
 msgid "The camera stopped working."
-msgstr ""
+msgstr "La càmera ha aturat el seu funcionament."
 
 #: src/presentation/frontends/qtfrontend/importtab.cpp:50
 #: src/presentation/frontends/qtfrontend/importtab.cpp:362
@@ -577,6 +577,9 @@ msgid ""
 "Qt Multimedia shows the device selected under Video Device directly. "
 "Alternatively, Stopmotion can grab images with an external program."
 msgstr ""
+"Qt Multimèdia mostra directament el dispositiu seleccionat a Dispositiu de "
+"vídeo. Alternativament, l'Stopmotion pot capturar imatges amb un programa "
+"extern."
 
 #: src/presentation/frontends/qtfrontend/importtab.cpp:53
 #: src/presentation/frontends/qtfrontend/importtab.cpp:365
@@ -655,22 +658,22 @@ msgstr "Atura el dimoni"
 #: src/presentation/frontends/qtfrontend/importtab.cpp:204
 msgctxt "ImportTab|"
 msgid "&Camera access:"
-msgstr ""
+msgstr "Accés a la &càmera:"
 
 #: src/presentation/frontends/qtfrontend/importtab.cpp:208
 msgctxt "ImportTab|"
 msgid "Qt Multimedia"
-msgstr ""
+msgstr "Qt Multimedia"
 
 #: src/presentation/frontends/qtfrontend/importtab.cpp:210
 msgctxt "ImportTab|"
 msgid "gPhoto2 (DSLRs and system cameras)"
-msgstr ""
+msgstr "gPhoto2 (càmeres DSLR i del sistema)"
 
 #: src/presentation/frontends/qtfrontend/importtab.cpp:212
 msgctxt "ImportTab|"
 msgid "External programs"
-msgstr ""
+msgstr "Programes externs"
 
 #: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:141
 msgctxt "MainWindowGUI|"
@@ -1662,14 +1665,13 @@ msgctxt "GPhotoGrabber|"
 msgid ""
 "The photo could not be read. Please set the camera to store JPEG images."
 msgstr ""
+"No s'ha pogut llegir la foto. Configureu la càmera per a emmagatzemar "
+"imatges JPEG."
 
 #: src/technical/grabber/gphotograbber.cpp:156
-#, fuzzy
-#| msgctxt "QtFrontend|"
-#| msgid "The file %1 could not be opened"
 msgctxt "GPhotoGrabber|"
 msgid "The photo could not be stored."
-msgstr "No s'ha pogut obrir el fitxer %1"
+msgstr "No s'ha pogut emmagatzemar la foto."
 
 #~ msgctxt "LanguageHandler|"
 #~ msgid "English"
