@@ -3,7 +3,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"PO-Revision-Date: 2026-11-23 18:16+0300\n"
+"PO-Revision-Date: 2026-11-30 21:49+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -558,12 +558,12 @@ msgstr ""
 #: src/presentation/frontends/qtfrontend/frameview.cpp:364
 msgctxt "FrameView|"
 msgid "No camera was found."
-msgstr ""
+msgstr "Bulunan kamera yok"
 
 #: src/presentation/frontends/qtfrontend/frameview.cpp:392
 msgctxt "FrameView|"
 msgid "The camera stopped working."
-msgstr ""
+msgstr "Kamera çalışmayı durdurdu."
 
 #: src/presentation/frontends/qtfrontend/importtab.cpp:50
 #: src/presentation/frontends/qtfrontend/importtab.cpp:362
@@ -572,6 +572,8 @@ msgid ""
 "Qt Multimedia shows the device selected under Video Device directly. "
 "Alternatively, Stopmotion can grab images with an external program."
 msgstr ""
+"QtMultimedia, Video Aygıtı altında seçilen aygıtı doğrudan gösterir. "
+"Alternatif olarak Stopmotion harici bir programla görüntüleri yakalayabilir."
 
 #: src/presentation/frontends/qtfrontend/importtab.cpp:53
 #: src/presentation/frontends/qtfrontend/importtab.cpp:365
@@ -650,22 +652,22 @@ msgstr "Art alan sürecini durdur"
 #: src/presentation/frontends/qtfrontend/importtab.cpp:204
 msgctxt "ImportTab|"
 msgid "&Camera access:"
-msgstr ""
+msgstr "&Kamera erişimi:"
 
 #: src/presentation/frontends/qtfrontend/importtab.cpp:208
 msgctxt "ImportTab|"
 msgid "Qt Multimedia"
-msgstr ""
+msgstr "QtMultimedia"
 
 #: src/presentation/frontends/qtfrontend/importtab.cpp:210
 msgctxt "ImportTab|"
 msgid "gPhoto2 (DSLRs and system cameras)"
-msgstr ""
+msgstr "gPhoto2 (DSLR ve sistem kameraları)"
 
 #: src/presentation/frontends/qtfrontend/importtab.cpp:212
 msgctxt "ImportTab|"
 msgid "External programs"
-msgstr ""
+msgstr "Dış programlar"
 
 #: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:141
 msgctxt "MainWindowGUI|"
@@ -1645,14 +1647,13 @@ msgctxt "GPhotoGrabber|"
 msgid ""
 "The photo could not be read. Please set the camera to store JPEG images."
 msgstr ""
+"Fotoğraf okunamadı. Lütfen kamerayı JPEG görselleri depolayacak biçimde "
+"ayarlayın."
 
 #: src/technical/grabber/gphotograbber.cpp:156
-#, fuzzy
-#| msgctxt "QtFrontend|"
-#| msgid "The file %1 could not be opened"
 msgctxt "GPhotoGrabber|"
 msgid "The photo could not be stored."
-msgstr "%1 dosyası açılamadı"
+msgstr "Fotoğraf depolanamadı."
 
 #~ msgctxt "LanguageHandler|"
 #~ msgid "English"
