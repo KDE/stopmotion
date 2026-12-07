@@ -12,6 +12,7 @@ SPDX-License-Identifier: CC0-1.0
   <name xml:lang="ca">Stopmotion</name>
   <name xml:lang="ca-valencia">Stopmotion</name>
   <name xml:lang="es">Stopmotion</name>
+  <name xml:lang="fi">Stopmotion</name>
   <name xml:lang="fr">Stopmotion</name>
   <name xml:lang="he">סטופמושן</name>
   <name xml:lang="it">Stopmotion</name>
@@ -28,6 +29,7 @@ SPDX-License-Identifier: CC0-1.0
   <summary xml:lang="ca">Creació d'animacions stop-motion</summary>
   <summary xml:lang="ca-valencia">Creeu animacions stop-motion</summary>
   <summary xml:lang="es">Cree animaciones fotograma a fotograma</summary>
+  <summary xml:lang="fi">Luo stop motion -animaatioita</summary>
   <summary xml:lang="fr">Créer des animations en stop-motion</summary>
   <summary xml:lang="he">יצירת הנפשות סטופ מושן</summary>
   <summary xml:lang="it">Crea animazioni a passo uno</summary>
@@ -49,6 +51,7 @@ SPDX-License-Identifier: CC0-1.0
     <p xml:lang="ca">Stopmotion és un programa per a crear animacions stop-motion. Captura els fotogrames d'una càmera, mostra els fotogrames anteriors a la part superior de la imatge en viu per col·locar els objectes i reprodueix l'animació.</p>
     <p xml:lang="ca-valencia">Stopmotion és un programa per a crear animacions stop-motion. Captura els fotogrames d'una càmera, mostra els fotogrames anteriors a la part superior de la imatge en viu per col·locar els objectes i reproduïx l'animació.</p>
     <p xml:lang="es">Stopmotion es un programa para crear animaciones fotograma a fotograma. Captura los fotogramas de una cámara, muestra los fotogramas anteriores encima de la imagen en vivo para situar los objetos y reproduce la animación.</p>
+    <p xml:lang="fi">Stopmotion on ohjelma stop motion -animaation luomiseen. Se kaappaa kuvat kamerasta, näyttää edelliset kuvat elävän kuvan päällä olioiden sijoittamiseksi ja toistaa animaation.</p>
     <p xml:lang="fr">Stopmotion est un programme pour créer des animations en stop-motion. Il capture les images d'une caméra, affiche les images précédentes au-dessus de l'image en direct pour placer les objets et lit l'animation en retour.</p>
     <p xml:lang="he">סטופמושן היא תוכנית ליצירת הנפשות מסוג סטופ-מושן (תנועה עוצרת). היא לוכדת תמוניות ממצלמה, מציגה את התמוניות הקודמות על גבי התמונה החיה כדי להציב עצמים ומנגנת את ההנפשה בחזרה.</p>
     <p xml:lang="it">Stopmotion è un programma per creare animazioni a passo uno. Acquisisce i fotogrammi da una fotocamera, mostra i fotogrammi precedenti sovrapposti all'immagine in tempo reale per consentire di posizionare gli oggetti, e riproduce l'animazione.</p>
@@ -66,6 +69,7 @@ SPDX-License-Identifier: CC0-1.0
       <li xml:lang="ca">Captura fotogrames des d'una càmera web o importa imatges existents</li>
       <li xml:lang="ca-valencia">Captura fotogrames des d'una càmera web o importa imatges existents</li>
       <li xml:lang="es">Capture fotogramas de una webcam o importe imágenes existentes</li>
+      <li xml:lang="fi">Kaappaa kuvia verkkokamerasta tai tuo olemassa olevista kuvista</li>
       <li xml:lang="fr">Capturez des images à partir d'une webcam ou importez des images existantes</li>
       <li xml:lang="he">לכידת תמוניות ממצלמה או ייבוא תמונות קיימות</li>
       <li xml:lang="it">Acquisisci fotogrammi da una webcam o importa immagini già esistenti</li>
@@ -98,6 +102,7 @@ SPDX-License-Identifier: CC0-1.0
       <li xml:lang="ca">Organitza l'animació en escenes i afegeix so als fotogrames</li>
       <li xml:lang="ca-valencia">Organitza l'animació en escenes i afig so als fotogrames</li>
       <li xml:lang="es">Organice la animación en escenas y añada sonido a los fotogramas</li>
+      <li xml:lang="fi">Järjestä animaatio kohtauksittain ja lisää kuviin ääniä</li>
       <li xml:lang="fr">Organisez l'animation en scènes et ajoutez des sons aux images</li>
       <li xml:lang="he">סידור ההנפשה בסצנות והוספת צלילים לתמוניות</li>
       <li xml:lang="it">Organizza l'animazione in scene, e aggiungi suoni ai fotogrammi</li>
@@ -114,6 +119,7 @@ SPDX-License-Identifier: CC0-1.0
       <li xml:lang="ca">Exporta l'animació a un fitxer de vídeo</li>
       <li xml:lang="ca-valencia">Exporta l'animació a un fitxer de vídeo</li>
       <li xml:lang="es">Exporte la animación a un archivo de vídeo</li>
+      <li xml:lang="fi">Vie animaatio videotiedostoon</li>
       <li xml:lang="fr">Exporter l'animation vers un fichier vidéo</li>
       <li xml:lang="he">ייצוא ההנפשה לקובץ וידאו</li>
       <li xml:lang="it">Esporta l'animazione in un file video</li>
