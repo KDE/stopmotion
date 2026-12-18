@@ -12,21 +12,24 @@ INSTALLATION
 ------------
 
 You need the following packages installed to compile:
-- C++ compiler (g++ or Clang)
+- C++ compiler with C++20 support (GCC or Clang)
 - CMake >= 3.31
 - pkg-config
-- Extra CMake Modules >= 6.13 (`extra-cmake-modules`)
-- Qt6 >= 6.8 (development modules base, multimedia) (`qtbase5-dev`, `qttools5-dev-tools`, `qttools5-dev`, `qtmultimedia5-dev` and `libqt5multimedia5-plugins`)
-- KArchive >= 6.13 (`libkf6archive-dev`)
-- vorbisfile (`libvorbis-dev`)
+- Extra CMake Modules >= 6.13
+- Qt >= 6.8 with the modules Core, Gui, Widgets, Multimedia, Xml and
+  Linguist tools (and Test for the unit tests)
+- KDE Frameworks >= 6.13: KArchive and KWidgetsAddons
+- vorbisfile
+- optionally libgphoto2 >= 2.5, to use DSLRs and system cameras
 
-For example, in Ubuntu or Debian you would open a terminal and type:
+For example, in Debian 13 or newer, or a similarly recent Ubuntu, you
+would open a terminal and type:
 
-    sudo apt install build-essential gdb qtbase5-dev qttools5-dev qttest5-dev-tools extra-cmake-modules libkf6archive-dev libvorbis-dev pkg-config git vgrabbj uvccapture
+    sudo apt install build-essential cmake pkgconf extra-cmake-modules qt6-base-dev qt6-multimedia-dev qt6-tools-dev qt6-l10n-tools libkf6archive-dev libkf6widgetsaddons-dev libvorbis-dev libgphoto2-dev
 
 In openSUSE you type:
 
-    sudo zypper install cmake gcc-c++ libQt5Core-devel libQt5Widgets-devel libQt5Multimedia5 kf6-extra-cmake-modules kf6-karchive-devel libvorbis-devel
+    sudo zypper install cmake gcc-c++ pkgconf kf6-extra-cmake-modules qt6-base-devel qt6-multimedia-devel qt6-linguist-devel kf6-karchive-devel kf6-kwidgetsaddons-devel libvorbis-devel libgphoto2-devel
 
 Once the dependencies are installed you can navigate to the source
 code directory and type the following to build Stopmotion:
@@ -39,6 +42,25 @@ code directory and type the following to build Stopmotion:
 If you want to install, make sure the user has sufficient rights (or switch to su)
 
     cmake --install .
+
+
+CAMERAS
+-------
+
+Stopmotion grabs pictures in one of three ways, which you choose in
+Settings → Configure Stopmotion → Video Import:
+
+- Qt Multimedia, the default, works with webcams and other video
+  devices. It needs the FFmpeg plugin of Qt Multimedia, which is part of
+  the package `libqt6multimedia6` in Debian.
+- gPhoto2 shows the live view of DSLRs and system cameras on USB and
+  captures photos at full resolution. It is available if Stopmotion was
+  built with libgphoto2.
+- External programs such as `vgrabbj`, `uvccapture` or `dvgrab` grab
+  the pictures, as in earlier versions of Stopmotion.
+
+Exporting to video runs an external program as well, such as `ffmpeg`
+or `mencoder`.
 
 
 WHO CAN USE IT
@@ -59,13 +81,14 @@ Your help is very much appreciated.
 DEVELOPMENT
 -----------
 
-After `cmake`, the following make targets are available:
+After `cmake`, the following targets are available, for example with
+`cmake --build build --target <target>`:
 
-- `make`: build the project, the resulting executable is called `stopmotion`
-- `make test-stopmotion`: build unit tests
-- `make test`: run the unit tests
-- `make clean`: remove all build products
-- `make install`: install stopmotion
+- `all`: build the project, the resulting executable is called `stopmotion`
+- `test-stopmotion`: build the unit tests
+- `test`: run the unit tests, as does `ctest`
+- `clean`: remove all build products
+- `install`: install stopmotion
 
 You can tell CMake to install in a specific location:
 
