@@ -6,6 +6,10 @@
 ###
 cmake_minimum_required(VERSION 3.31)
 
+if(POLICY CMP0205)
+  cmake_policy(SET CMP0205 NEW)
+endif()
+
 project(stopmotion
   VERSION 0.9.0
   LANGUAGES CXX)
