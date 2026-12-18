@@ -37,17 +37,17 @@ msgstr "Výstup z externího příkazu"
 #: src/application/externalcommand.cpp:69
 #: src/application/externalcommand.cpp:113
 #: src/application/externalcommand.cpp:121
-#: src/application/externalcommand.cpp:124
 msgctxt "ExternalCommand|"
-msgid "Result"
-msgstr "Výsledek"
+msgid "Failed!"
+msgstr "Selhalo!"
 
 #: src/application/externalcommand.cpp:69
 #: src/application/externalcommand.cpp:113
 #: src/application/externalcommand.cpp:121
+#: src/application/externalcommand.cpp:124
 msgctxt "ExternalCommand|"
-msgid "Failed!"
-msgstr "Selhalo!"
+msgid "Result"
+msgstr "Výsledek"
 
 #: src/application/externalcommand.cpp:124
 msgctxt "ExternalCommand|"
@@ -69,16 +69,16 @@ msgctxt "ModelHandler|"
 msgid "Removed the selected frame"
 msgstr "Vybraný snímek byl odstraněn"
 
-#: src/application/modelhandler.cpp:205 src/application/modelhandler.cpp:215
-#: src/application/modelhandler.cpp:231
-msgctxt "ModelHandler|"
-msgid "Warning"
-msgstr "Varování"
-
 #: src/application/modelhandler.cpp:206
 msgctxt "ModelHandler|"
 msgid "You do not have Gimp installed on your system"
 msgstr "Ve vašem systému nemáte nainstalovaný program Gimp"
+
+#: src/application/modelhandler.cpp:206 src/application/modelhandler.cpp:216
+#: src/application/modelhandler.cpp:232
+msgctxt "ModelHandler|"
+msgid "Warning"
+msgstr "Varování"
 
 #: src/application/modelhandler.cpp:216
 msgctxt "ModelHandler|"
@@ -506,34 +506,34 @@ msgstr ""
 "hrát, dokud nedohrají.</p>"
 
 #: src/presentation/frontends/qtfrontend/frameview.cpp:266
-#: src/presentation/frontends/qtfrontend/frameview.cpp:278
-#: src/presentation/frontends/qtfrontend/frameview.cpp:289
-#: src/presentation/frontends/qtfrontend/frameview.cpp:312
-#: src/presentation/frontends/qtfrontend/frameview.cpp:328
-#: src/presentation/frontends/qtfrontend/frameview.cpp:338
-#: src/presentation/frontends/qtfrontend/frameview.cpp:368
-#: src/presentation/frontends/qtfrontend/frameview.cpp:395
-msgctxt "FrameView|"
-msgid "Warning"
-msgstr "Varování"
-
-#: src/presentation/frontends/qtfrontend/frameview.cpp:266
 msgctxt "FrameView|"
 msgid "No video device selected in the preferences menu."
 msgstr "V nabídce předvoleb není vybráno žádné video zařízení."
 
+#: src/presentation/frontends/qtfrontend/frameview.cpp:267
 #: src/presentation/frontends/qtfrontend/frameview.cpp:278
+#: src/presentation/frontends/qtfrontend/frameview.cpp:288
+#: src/presentation/frontends/qtfrontend/frameview.cpp:312
+#: src/presentation/frontends/qtfrontend/frameview.cpp:327
+#: src/presentation/frontends/qtfrontend/frameview.cpp:335
+#: src/presentation/frontends/qtfrontend/frameview.cpp:362
+#: src/presentation/frontends/qtfrontend/frameview.cpp:389
+msgctxt "FrameView|"
+msgid "Warning"
+msgstr "Varování"
+
+#: src/presentation/frontends/qtfrontend/frameview.cpp:277
 msgctxt "FrameView|"
 msgid "Pre poll command does not exists"
 msgstr "Příkaz pre poll neexistuje"
 
-#: src/presentation/frontends/qtfrontend/frameview.cpp:289
+#: src/presentation/frontends/qtfrontend/frameview.cpp:287
 msgctxt "FrameView|"
 msgid "You do not have the given grabber installed on your system"
 msgstr "V systému nemáte nainstalován uvedený zachycovač"
 
-#: src/presentation/frontends/qtfrontend/frameview.cpp:312
-#: src/presentation/frontends/qtfrontend/frameview.cpp:328
+#: src/presentation/frontends/qtfrontend/frameview.cpp:309
+#: src/presentation/frontends/qtfrontend/frameview.cpp:324
 msgctxt "FrameView|"
 msgid ""
 "Grabbing failed. This may happen if you try\n"
@@ -544,7 +544,7 @@ msgstr ""
 "zachytit obraz z neplatného zařízení. Zkontrolujte prosím\n"
 "nastavení zachycovače v nabídce předvoleb."
 
-#: src/presentation/frontends/qtfrontend/frameview.cpp:338
+#: src/presentation/frontends/qtfrontend/frameview.cpp:333
 msgctxt "FrameView|"
 msgid ""
 "You have to define an image grabber to use.\n"
@@ -553,12 +553,12 @@ msgstr ""
 "Musíte nastavit nástroj pro zachycení obrázků. \n"
 "Toto nastavení lze provést v nabídce předvoleb."
 
-#: src/presentation/frontends/qtfrontend/frameview.cpp:364
+#: src/presentation/frontends/qtfrontend/frameview.cpp:358
 msgctxt "FrameView|"
 msgid "No camera was found."
 msgstr "Kamera nebyla nalezena."
 
-#: src/presentation/frontends/qtfrontend/frameview.cpp:392
+#: src/presentation/frontends/qtfrontend/frameview.cpp:386
 msgctxt "FrameView|"
 msgid "The camera stopped working."
 msgstr "Kamera přestala fungovat."
@@ -667,159 +667,159 @@ msgctxt "ImportTab|"
 msgid "External programs"
 msgstr "Externí programy"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:141
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:142
 msgctxt "MainWindowGUI|"
 msgid "Ready to rumble ;-)"
 msgstr "Jsem připraven na akci ;-)"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:350
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:512
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:351
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:513
 msgctxt "MainWindowGUI|"
 msgid "&File"
 msgstr "&Soubor"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:351
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:525
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:352
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:526
 msgctxt "MainWindowGUI|"
 msgid "&Export"
 msgstr "&Exportovat"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:352
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:1145
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:353
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:1146
 msgctxt "MainWindowGUI|"
 msgid "Open &Recent"
 msgstr "Otevřít ne&dávný"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:354
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:541
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:355
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:542
 msgctxt "MainWindowGUI|"
 msgid "&Edit"
 msgstr "&Upravit"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:371
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:536
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:372
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:537
 msgctxt "MainWindowGUI|"
 msgid "&Settings"
 msgstr "Na&stavení"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:374
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:496
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:543
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:375
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:497
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:544
 msgctxt "MainWindowGUI|"
 msgid "&Help"
 msgstr "Nápo&věda"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:481
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:482
 msgctxt "MainWindowGUI|"
 msgid "&New"
 msgstr "Nápo&věda"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:482
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:483
 msgctxt "MainWindowGUI|"
 msgid "&Open"
 msgstr "&Otevřít"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:483
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:484
 msgctxt "MainWindowGUI|"
 msgid "&Save"
 msgstr "&Uložit"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:484
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:485
 msgctxt "MainWindowGUI|"
 msgid "Save &As"
 msgstr "Uložit j&ako"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:485
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:486
 msgctxt "MainWindowGUI|"
 msgid "Video"
 msgstr "Video"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:486
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:487
 msgctxt "MainWindowGUI|"
 msgid "Cinelerra"
 msgstr "Cinelerra"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:487
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:488
 msgctxt "MainWindowGUI|"
 msgid "&Quit"
 msgstr "U&končit"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:488
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:489
 msgctxt "MainWindowGUI|"
 msgid "&Undo"
 msgstr "&Zpět"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:489
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:490
 msgctxt "MainWindowGUI|"
 msgid "Re&do"
 msgstr "Zno&vu"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:490
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:491
 msgctxt "MainWindowGUI|"
 msgid "Cu&t"
 msgstr "Vyjmou&t"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:491
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:492
 msgctxt "MainWindowGUI|"
 msgid "&Copy"
 msgstr "&Kopírovat"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:492
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:493
 msgctxt "MainWindowGUI|"
 msgid "&Paste"
 msgstr "V&ložit"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:493
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:494
 msgctxt "MainWindowGUI|"
 msgid "&Go to frame"
 msgstr "&Přejít na snímek"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:494
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:495
 msgctxt "MainWindowGUI|"
 msgid "&Configure Stopmotion"
 msgstr "&Nastavit Stopmotion"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:495
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:496
 msgctxt "MainWindowGUI|"
 msgid "What's &This"
 msgstr "Co je &toto"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:497
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:498
 msgctxt "MainWindowGUI|"
 msgid "&About"
 msgstr "Informace o &aplikaci"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:500
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:501
 msgctxt "MainWindowGUI|"
 msgid "Frame number: "
 msgstr "Číslo snímku: "
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:502
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:503
 msgctxt "MainWindowGUI|"
 msgid "Go to frame:"
 msgstr "Přejít na snímek:"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:559
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:560
 msgctxt "MainWindowGUI|"
 msgid "<h4>New</h4> <p>Creates a <em>new</em> project.</p>"
 msgstr "<h4>Nový</h4><p>Vytvoří <em>nový</em> projekt.</p>"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:564
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:565
 msgctxt "MainWindowGUI|"
 msgid "New project"
 msgstr "Nový projekt"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:568
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:569
 msgctxt "MainWindowGUI|"
 msgid "<h4>Open</h4> <p><em>Opens</em> a Stopmotion project file.</p>"
 msgstr "<h4>Otevřít</h4><p><em>Otevře</em> soubor projektu Stopmotion.</p>"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:572
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:573
 msgctxt "MainWindowGUI|"
 msgid "Open project"
 msgstr "Otevřít projekt"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:576
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:577
 msgctxt "MainWindowGUI|"
 msgid ""
 "<h4>Save</h4> <p><em>Saves</em> the current animation as a Stopmotion "
@@ -830,12 +830,12 @@ msgstr ""
 "Stopmotion. <br>Pokud již byl tento projekt dříve uložen, bude automaticky "
 "uložen do dříve vybraného souboru.</p>"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:582
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:583
 msgctxt "MainWindowGUI|"
 msgid "Save project"
 msgstr "Uložit projekt"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:586
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:587
 msgctxt "MainWindowGUI|"
 msgid ""
 "<h4>Save As</h4> <p><em>Saves</em> the current animation as a Stopmotion "
@@ -844,12 +844,12 @@ msgstr ""
 "<h4>Uložit jako</h4><p><em>Uloží</em> aktuální animaci jako soubor projektu "
 "Stopmotion.</p>"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:591
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:592
 msgctxt "MainWindowGUI|"
 msgid "Save project As"
 msgstr "Uložit projekt jako"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:595
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:596
 msgctxt "MainWindowGUI|"
 msgid ""
 "<h4>Video</h4> <p>Exports the current project as <em>video</em>.</p>You will "
@@ -858,7 +858,7 @@ msgstr ""
 "<h4>Video</h4><p>Exportuje aktuální projekt jako <em>video</em>.</p>Zobrazí "
 "se průvodce, který vás provede procesem."
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:602
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:603
 msgctxt "MainWindowGUI|"
 msgid ""
 "<h4>Cinerella</h4> <p>Exports the current animation as a <em>Cinerella</em> "
@@ -867,17 +867,17 @@ msgstr ""
 "<h4>Cinerella</h4><p>Exportuje aktuální animaci jako projekt <em>Cinerella</"
 "em>.</p>Zobrazí se průvodce, který vás provede procesem."
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:609
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:610
 msgctxt "MainWindowGUI|"
 msgid "<h4>Quit</h4> <p><em>Quits</em> the program.</p>"
 msgstr "<h4>Ukončit</h4><p><em>Ukončí</em> program.</p>"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:613
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:614
 msgctxt "MainWindowGUI|"
 msgid "Quit"
 msgstr "Ukončit"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:619
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:620
 msgctxt "MainWindowGUI|"
 msgid ""
 "<h4>Undo</h4> <p><em>Undoes</em> your last operation. You can press undo "
@@ -886,12 +886,12 @@ msgstr ""
 "<h4>Zpět</h4><p><em>Zruší</em> vaši poslední operaci. Tlačítko Zpět můžete "
 "stisknout několikrát, abyste zrušili i předchozí operace.</p>"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:624
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:625
 msgctxt "MainWindowGUI|"
 msgid "Undo"
 msgstr "Zpět"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:628
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:629
 msgctxt "MainWindowGUI|"
 msgid ""
 "<h4>Redo</h4> <p><em>Redoes</em> your last operation. You can press redo "
@@ -901,12 +901,12 @@ msgstr ""
 "Tlačítko Znovu provést můžete stisknout několikrát, abyste znovu provedli "
 "několik operací.</p>"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:633
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:634
 msgctxt "MainWindowGUI|"
 msgid "Redo"
 msgstr "Znovu"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:637
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:638
 msgctxt "MainWindowGUI|"
 msgid ""
 "<h4>Cut</h4> <p><em>Cuts</em> the selected frames out of the animation and "
@@ -915,12 +915,12 @@ msgstr ""
 "<h4>Vyjmout</h4><p><em>Vyjme</em> vybrané snímky z animace a přidá je do "
 "schránky, abyste je mohli vložit někam jinam.</p>"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:642
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:643
 msgctxt "MainWindowGUI|"
 msgid "Cut"
 msgstr "Vyjmout"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:646
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:647
 msgctxt "MainWindowGUI|"
 msgid ""
 "<h4>Copy</h4> <p><em>Copies</em> the selected frames to the clipboard. You "
@@ -929,12 +929,12 @@ msgstr ""
 "<h4>Kopírovat</h4><p><em>Zkopíruje</em> vybrané snímky do schránky. Poté je "
 "můžete vložit na jiné místo.</p>"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:651
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:652
 msgctxt "MainWindowGUI|"
 msgid "Copy"
 msgstr "Kopírovat"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:655
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:656
 msgctxt "MainWindowGUI|"
 msgid ""
 "<h4>Paste</h4> <p><em>Pastes</em> the frames which are currently in the "
@@ -946,12 +946,12 @@ msgstr ""
 "schránce, na vybrané místo.</p><p>Můžete zkopírovat nebo vyjmout obrázky z "
 "jiných programů a poté je pomocí této možnosti vložit do této animace.</p>"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:661
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:662
 msgctxt "MainWindowGUI|"
 msgid "Paste"
 msgstr "Vložit"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:665
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:666
 msgctxt "MainWindowGUI|"
 msgid ""
 "<h4>Go to frame</h4> <p>This will bring up a popup-menu at the bottom where "
@@ -961,12 +961,12 @@ msgstr ""
 "rozbalovací nabídka, ve které si můžete vybrat snímek, na který chcete "
 "<em>přejít</em>.</p>"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:670
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:671
 msgctxt "MainWindowGUI|"
 msgid "Go to frame"
 msgstr "Přejít na snímek"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:674
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:675
 msgctxt "MainWindowGUI|"
 msgid ""
 "<h4>Configure Stopmotion</h4> <p>This will open a window where you can "
@@ -976,12 +976,12 @@ msgstr ""
 "<em>nastavit</em> program Stopmotion s různými vstupními a výstupními "
 "zařízeními.</p>"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:679
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:680
 msgctxt "MainWindowGUI|"
 msgid "Configure Stopmotion"
 msgstr "Nastavit Stopmotion"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:685
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:686
 msgctxt "MainWindowGUI|"
 msgid ""
 "<h4>What's This</h4> <p>This will give you a WhatsThis mouse cursor which "
@@ -990,12 +990,12 @@ msgstr ""
 "<h4>Co je to?</h4><p>Tímto získáte kurzor myši \"Co je to?\", pomocí kterého "
 "můžete vyvolat užitečné informace, jako je tato.</p>"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:690
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:691
 msgctxt "MainWindowGUI|"
 msgid "What's This"
 msgstr "Co je to"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:694
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:695
 msgctxt "MainWindowGUI|"
 msgid ""
 "<h4>Help</h4> <p>This button will bring up a dialog with the Stopmotion "
@@ -1004,12 +1004,12 @@ msgstr ""
 "<h4>Nápověda</h4><p>Toto tlačítko otevře dialogové okno s příručkou k "
 "programu Stopmotion</p>"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:698
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:699
 msgctxt "MainWindowGUI|"
 msgid "Help"
 msgstr "Nápověda"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:702
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:703
 msgctxt "MainWindowGUI|"
 msgid ""
 "<h4>About</h4> <p>This will display a small information box where you can "
@@ -1020,12 +1020,12 @@ msgstr ""
 "obecné informace i jména vývojářů, kteří stojí za tímto vynikajícím "
 "softwarem.</p>"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:708
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:709
 msgctxt "MainWindowGUI|"
 msgid "About"
 msgstr "O aplikaci"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:714
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:715
 msgctxt "MainWindowGUI|"
 msgid ""
 "<h4>Frame number</h4><p>This area displays the number of the currently "
@@ -1034,7 +1034,7 @@ msgstr ""
 "<h4>Číslo snímku</h4><p>V této oblasti se zobrazuje číslo aktuálně vybraného "
 "snímku</p>"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:721
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:722
 msgctxt "MainWindowGUI|"
 msgid ""
 "<h4>FrameView</h4><p> In this area you can see the selected frame. You can "
@@ -1044,7 +1044,7 @@ msgstr ""
 "tomto okně můžete také přehrávat animace stisknutím tlačítka <b>Přehrát</b>."
 "</p>"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:728
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:729
 msgctxt "MainWindowGUI|"
 msgid ""
 "<h4>Go to frame menu</h4> <p>Here you can specify a framenumber and the "
@@ -1053,7 +1053,7 @@ msgstr ""
 "<h4>Přejít na snímek</h4><p>Zde můžete zadat číslo snímku a program přeskočí "
 "na zadaný snímek</p>  "
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:734
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:735
 msgctxt "MainWindowGUI|"
 msgid ""
 "<h4>Frame preferences menu</h4> <p>In this menu you can set preferences for "
@@ -1064,7 +1064,7 @@ msgstr ""
 "pro vybraný rámeček/rámečky, jako jsou například <b>titulky</b>, <b>zvukové "
 "efekty</b> atd.</p>"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:741
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:742
 msgctxt "MainWindowGUI|"
 msgid ""
 "<h4>Tool menu</h4> <p>This is the tool menu where most of the buttons and "
@@ -1074,7 +1074,7 @@ msgstr ""
 "většina tlačítek a ovládacích prvků, které budete při práci na stop-motion "
 "animacích potřebovat.</p>"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:747
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:748
 msgctxt "MainWindowGUI|"
 msgid ""
 "<h4>FrameBar</h4> <p>In this area you can see the frames and scenes in the "
@@ -1087,41 +1087,35 @@ msgstr ""
 "předchozí snímek můžete přepnout pomocí <b>tlačítek se šipkami</b> nebo "
 "<b>x</b> a <b>z</b></p> "
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:761
-msgctxt "MainWindowGUI|"
-msgid "Unsaved changes"
-msgstr "Neuložené změny"
-
 #: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:762
 msgctxt "MainWindowGUI|"
 msgid "There are unsaved changes. Do you want to save?"
 msgstr "Máte neuložené změny. Chcete je uložit?"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:796
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:763
+msgctxt "MainWindowGUI|"
+msgid "Unsaved changes"
+msgstr "Neuložené změny"
+
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:797
 msgctxt "MainWindowGUI|"
 msgid "Choose project file"
 msgstr "Vyberte soubor projektu"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:829
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:831
 msgctxt "MainWindowGUI|"
 msgid "Could not open the project"
 msgstr "Projekt se nepodařilo otevřít"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:880
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:882
 msgctxt "MainWindowGUI|"
 msgid "Could not save the project"
 msgstr "Projekt se nepodařilo uložit"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:889
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:890
 msgctxt "MainWindowGUI|"
 msgid "Save As"
 msgstr "Uložit jako"
-
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:916
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:967
-msgctxt "MainWindowGUI|"
-msgid "Warning"
-msgstr "Varování"
 
 #: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:917
 msgctxt "MainWindowGUI|"
@@ -1137,7 +1131,13 @@ msgstr ""
 "možný, dokud nenastavíte enkodér, který se má použít.\n"
 "Chcete jej nastavit nyní?"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:952
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:921
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:970
+msgctxt "MainWindowGUI|"
+msgid "Warning"
+msgstr "Varování"
+
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:953
 msgctxt "MainWindowGUI|"
 msgid "Export to video file"
 msgstr "Exportovat do video souboru"
@@ -1151,7 +1151,7 @@ msgstr ""
 "Registrovaný enkodér není platný. Chcete\n"
 "zkontrolovat nastavení v nabídce předvoleb?"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:982
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:983
 msgctxt "MainWindowGUI|"
 msgid "Export to file"
 msgstr "Exportovat do souboru"
@@ -1192,47 +1192,42 @@ msgctxt "PreferencesMenu|"
 msgid "Video &Device"
 msgstr "Vi&deo zařízení"
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:73
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:75
 msgctxt "QtFrontend|"
 msgid "Please wait..."
 msgstr "Čekejte prosím..."
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:76
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:78
 msgctxt "QtFrontend|"
 msgid "Connecting camera..."
 msgstr "Připojování kamery..."
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:79
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:81
 msgctxt "QtFrontend|"
 msgid "Importing frames from disk"
 msgstr "Importování snímků z disku"
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:82
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:84
 msgctxt "QtFrontend|"
 msgid "Exporting..."
 msgstr "Probíhá export..."
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:85
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:87
 msgctxt "QtFrontend|"
 msgid "Restoring project..."
 msgstr "Obnovování projektu..."
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:88
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:90
 msgctxt "QtFrontend|"
 msgid "Saving scenes to disk..."
 msgstr "Ukládání scén na disk..."
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:92
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:94
 msgctxt "QtFrontend|"
 msgid "Cancel"
 msgstr "Zrušit"
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:182
-msgctxt "QtFrontend|"
-msgid "Lose corrupt file"
-msgstr "Ztráta poškozeného souboru"
-
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:183
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:184
 #, qt-format
 msgctxt "QtFrontend|"
 msgid ""
@@ -1242,110 +1237,113 @@ msgstr ""
 "Soubor %1 je zřejmě poškozený; pokud budete pokračovat, jeho obsah bude "
 "ztracen. Chcete pokračovat?"
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:243
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:185
+msgctxt "QtFrontend|"
+msgid "Lose corrupt file"
+msgstr "Ztráta poškozeného souboru"
+
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:246
 msgctxt "QtFrontend|"
 msgid "vgrabbj"
 msgstr "vgrabbj"
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:245
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:248
 msgctxt "QtFrontend|"
 msgid "The simplest setting. Fairly slow"
 msgstr "Nejjednodušší nastavení. Poměrně pomalé"
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:252
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:255
 msgctxt "QtFrontend|"
 msgid "vgrabbj VGA daemon"
 msgstr "vgrabbj VGA démon"
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:254
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:257
 msgctxt "QtFrontend|"
 msgid "Starts vgrabbj as a daemon. Pretty fast."
 msgstr "Spustí vgrabbj jako démon. Je to docela rychlé."
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:262
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:265
 msgctxt "QtFrontend|"
 msgid "uvccapture"
 msgstr "uvccapture"
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:264
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:267
 msgctxt "QtFrontend|"
 msgid "Grabbing from V4L2 devices"
 msgstr "Zachycování ze zařízení V4L2"
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:271
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:274
 msgctxt "QtFrontend|"
 msgid "videodog singleshot"
 msgstr "videodog singleshot"
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:273
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:276
 msgctxt "QtFrontend|"
 msgid "Videodog."
 msgstr "Videodog."
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:280
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:283
 msgctxt "QtFrontend|"
 msgid "dvgrab"
 msgstr "dvgrab"
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:282
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:285
 msgctxt "QtFrontend|"
 msgid "Grabbing from DV-cam."
 msgstr "Záznam z DV kamery."
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:298
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:301
 msgctxt "QtFrontend|"
 msgid "Exports from jpeg images to mpeg1 video"
 msgstr "Export obrázků ve formátu JPEG do videa ve formátu MPEG-1"
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:307
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:310
 msgctxt "QtFrontend|"
 msgid "Exports from jpeg images to mpeg2 video"
 msgstr "Export obrázků ve formátu JPEG do videa ve formátu MPEG-2"
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:316
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:325
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:333
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:319
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:328
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:336
 msgctxt "QtFrontend|"
 msgid "Exports from jpeg images to mpeg4 video"
 msgstr "Export obrázků ve formátu JPEG do videa ve formátu MPEG-4"
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:345
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:349
+#, fuzzy
+#| msgctxt "QtFrontend|"
+#| msgid "Only JPeg image files can be added to the animation"
 msgctxt "QtFrontend|"
-msgid "Unsupported image file type"
-msgstr "Nepodporovaný typ obrázkového souboru"
-
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:346
-msgctxt "QtFrontend|"
-msgid "Only JPeg image files can be added to the animation"
+msgid "Only JPEG image files can be added to the animation"
 msgstr "Do animace lze přidávat pouze obrázkové soubory ve formátu JPEG"
 
 #: src/presentation/frontends/qtfrontend/qtfrontend.cpp:349
 msgctxt "QtFrontend|"
-msgid "The selected audio file could not be loaded"
-msgstr "Vybraný zvukový soubor se nepodařilo načíst"
+msgid "Unsupported image file type"
+msgstr "Nepodporovaný typ obrázkového souboru"
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:350
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:353
 msgctxt "QtFrontend|"
 msgid "Perhaps it is corrupt."
 msgstr "Možná je to poškozené."
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:354
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:353
 msgctxt "QtFrontend|"
-msgid "Cannot open the selected file for reading"
-msgstr "Nelze otevřít vybraný soubor pro čtení"
+msgid "The selected audio file could not be loaded"
+msgstr "Vybraný zvukový soubor se nepodařilo načíst"
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:355
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:357
 #, qt-format
 msgctxt "QtFrontend|"
 msgid "The file %1 could not be opened"
 msgstr "Soubor %1 nelze otevřít"
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:359
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:357
 msgctxt "QtFrontend|"
-msgid "Could not copy file to workspace"
-msgstr "Nelze zkopírovat soubor do pracovního prostoru"
+msgid "Cannot open the selected file for reading"
+msgstr "Nelze otevřít vybraný soubor pro čtení"
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:360
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:361
 #, qt-format
 msgctxt "QtFrontend|"
 msgid "Failed to copy the following files to the workspace (~/.stopmotion): %1"
@@ -1353,33 +1351,33 @@ msgstr ""
 "Nepodařilo se zkopírovat následující soubory do pracovního adresáře (~/."
 "stopmotion): %1"
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:364
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:361
 msgctxt "QtFrontend|"
-msgid "Failed to initialize audio driver"
-msgstr "Nepodařilo se inicializovat zvukový ovladač"
+msgid "Could not copy file to workspace"
+msgstr "Nelze zkopírovat soubor do pracovního prostoru"
 
 #: src/presentation/frontends/qtfrontend/qtfrontend.cpp:365
 msgctxt "QtFrontend|"
 msgid "Sound will not work until this is corrected"
 msgstr "Zvuk nebude fungovat, dokud se tento problém nevyřeší"
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:369
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:365
 msgctxt "QtFrontend|"
-msgid "Failed to write preferences"
-msgstr "Nepodařilo se uložit nastavení"
+msgid "Failed to initialize audio driver"
+msgstr "Nepodařilo se inicializovat zvukový ovladač"
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:370
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:369
 #, qt-format
 msgctxt "QtFrontend|"
 msgid "Could not write preferences to file: %1"
 msgstr "Nepodařilo se zapsat nastavení do souboru: %1"
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:379
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:369
 msgctxt "QtFrontend|"
-msgid "Stopmotion cannot be started."
-msgstr "Stopmotion nelze spustit."
+msgid "Failed to write preferences"
+msgstr "Nepodařilo se uložit nastavení"
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:380
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:378
 msgctxt "QtFrontend|"
 msgid ""
 "Failed to get exclusive lock on command.log. Perhaps Stopmotion is already "
@@ -1388,19 +1386,24 @@ msgstr ""
 "Nepodařilo se získat exkluzivní zámek souboru command.log. Možná již běží "
 "program Stopmotion."
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:384
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:389
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:378
 msgctxt "QtFrontend|"
-msgid "Preferences file cannot be read"
-msgstr "Nelze načíst soubor nastavení"
+msgid "Stopmotion cannot be started."
+msgstr "Stopmotion nelze spustit."
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:385
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:382
 #, qt-format
 msgctxt "QtFrontend|"
 msgid "Preferences file %1 is unreadable. Please correct this and try again."
 msgstr "Soubor nastavení %1 je nečitelný. Opravte jej a zkuste to znovu."
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:390
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:382
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:386
+msgctxt "QtFrontend|"
+msgid "Preferences file cannot be read"
+msgstr "Nelze načíst soubor nastavení"
+
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:386
 #, qt-format
 msgctxt "QtFrontend|"
 msgid ""
@@ -1410,27 +1413,27 @@ msgstr ""
 "Soubor nastavení %1 není platným souborem nastavení ve formátu XML. Opravte "
 "jej nebo soubor smažte a zkuste to znovu."
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:393
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:389
 msgctxt "QtFrontend|"
 msgid "Fatal"
 msgstr "Fatální"
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:401
-msgctxt "QtFrontend|"
-msgid "Stopmotion threw an exception it could not handle."
-msgstr "Stopmotion vyvolalo výjimku, kterou nedokázalo zpracovat."
-
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:402
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:397
 msgctxt "QtFrontend|"
 msgid "Please raise a bug report."
 msgstr "Prosím, pošlete hlášení o chybě."
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:408
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:397
+msgctxt "QtFrontend|"
+msgid "Stopmotion threw an exception it could not handle."
+msgstr "Stopmotion vyvolalo výjimku, kterou nedokázalo zpracovat."
+
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:403
 msgctxt "QtFrontend|"
 msgid "Warning"
 msgstr "Varování"
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:450
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:445
 msgctxt "QtFrontend|"
 msgid ""
 "A newer version of the preferences file with few more default\n"
@@ -1441,10 +1444,26 @@ msgstr ""
 "hodnotami. Chcete použít tuto verzi? (Vaše stávající nastavení\n"
 " bude uloženo v souboru ~/.stopmotion/preferences.xml.OLD)"
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:457
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:453
 msgctxt "QtFrontend|"
 msgid "Question"
 msgstr "Otázka"
+
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:453
+#, fuzzy
+#| msgctxt "PreferencesMenu|"
+#| msgid "Preferences Menu"
+msgctxt "QtFrontend|"
+msgid "Use New Preferences"
+msgstr "Nabídka nastavení"
+
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:454
+#, fuzzy
+#| msgctxt "PreferencesMenu|"
+#| msgid "Preferences Menu"
+msgctxt "QtFrontend|"
+msgid "Keep Old Preferences"
+msgstr "Nabídka nastavení"
 
 #: src/presentation/frontends/qtfrontend/toolsmenu.cpp:192
 msgctxt "ToolsMenu|"
@@ -1633,11 +1652,6 @@ msgstr ""
 
 #: src/presentation/frontends/qtfrontend/toolsmenu.cpp:384
 msgctxt "ToolsMenu|"
-msgid "Notice"
-msgstr "Upozornění"
-
-#: src/presentation/frontends/qtfrontend/toolsmenu.cpp:384
-msgctxt "ToolsMenu|"
 msgid ""
 "Playback only currently works when running the grabber as a daemon. Go to "
 "the preferences menu (CTRL+P) to switch to running the image grabbing as a "
@@ -1646,6 +1660,11 @@ msgstr ""
 "Přehrávání v současné době funguje pouze v případě, že je zachycovač spuštěn "
 "jako démon. V nabídce nastavení (CTRL+P) můžete přepnout na provoz "
 "zachycovače obrazu jako démona."
+
+#: src/presentation/frontends/qtfrontend/toolsmenu.cpp:387
+msgctxt "ToolsMenu|"
+msgid "Notice"
+msgstr "Upozornění"
 
 #: src/technical/grabber/gphotograbber.cpp:147
 msgctxt "GPhotoGrabber|"
