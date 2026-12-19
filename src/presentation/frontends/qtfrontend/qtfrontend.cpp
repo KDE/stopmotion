@@ -336,7 +336,7 @@ void QtFrontend::setDefaultPreferences(PreferencesTool *prefs) {
 	prefs->setPreference("encoderDescription4",
 			tr("Exports from jpeg images to mpeg4 video").toUtf8().constData());
 	prefs->setPreference("startEncoder4",
-			"ffmpeg -y -framerate $FRAMERATE -i \"$IMAGEPATH/%06d.jpg\" -codec:v mpeg4 -b:v 6k \"$VIDEOFILE\"");
+			"ffmpeg -y -framerate $FRAMERATE -i \"$IMAGEPATH/%06d.jpg\" -codec:v mpeg4 -q:v 2 \"$VIDEOFILE\"");
 	prefs->setPreference("stopEncoder4", "");
 }
 
@@ -437,12 +437,24 @@ void QtFrontend::updateOldPreferences(PreferencesTool *prefs) {
 		prefs->setPreference( QStringLiteral("importprepoll%1").arg(i).toUtf8().constData(), ss.toUtf8().constData());
 	}
 
-	// avconv is not developed any more; use ffmpeg instead, if it is set up
 	auto startCommand = [](int i) {
 		Preference start(QStringLiteral("startEncoder%1").arg(i).toUtf8().constData(), "");
 		return QString::fromUtf8(start.get());
 	};
 	const int numEncoders = prefs->getPreference("numEncoders", 0);
+	// the former default asked for an impossible bit rate of 6 kbit/s
+	const QString oldFfmpeg = QStringLiteral("ffmpeg -y -framerate $FRAMERATE -i "
+			"\"$IMAGEPATH/%06d.jpg\" -codec:v mpeg4 -b:v 6k \"$VIDEOFILE\"");
+	for (int i = 0; i != numEncoders; ++i) {
+		if (startCommand(i) == oldFfmpeg) {
+			QString command = oldFfmpeg;
+			command.replace(QLatin1String("-b:v 6k"), QLatin1String("-q:v 2"));
+			prefs->setPreference(QStringLiteral("startEncoder%1").arg(i).toUtf8().constData(),
+					command.toUtf8().constData());
+		}
+	}
+
+	// avconv is not developed any more; use ffmpeg instead, if it is set up
 	const int active = prefs->getPreference("activeEncoder", -1);
 	if (0 <= active && active < numEncoders
 			&& startCommand(active).startsWith(QLatin1String("avconv "))) {
