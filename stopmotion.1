@@ -1,56 +1,101 @@
-.\" First parameter, NAME, should be all caps
-.\" Second parameter, SECTION, should be 1-8, maybe w/ subsection
-.\" other parameters are allowed: see man(7), man(1)
-.TH STOPMOTION 1 "May 25th, 2006"
-.\" Please adjust this date whenever revising the manpage.
-.\"
-.\" Some roff macros, for reference:
-.\" .nh        disable hyphenation
-.\" .hy        enable hyphenation
-.\" .ad l      left justify
-.\" .ad b      justify to both left and right margins
-.\" .nf        disable filling
-.\" .fi        enable filling
-.\" .br        insert line break
-.\" .sp <n>    insert n+1 empty lines
-.\" for manpage-specific macros, see man(7)
+.\" Please adjust the date whenever revising the manpage.
+.TH STOPMOTION 1 "2026-12-18" "KDE Stopmotion" "User Commands"
 .SH NAME
-stopmotion \- a program for creating stop-motion animations
+stopmotion \- create stop motion animations
 .SH SYNOPSIS
-.B stopmotion [\-\-nonGUI
-.B <options>]
-.I file
+.B stopmotion
+.RI [ project ]
 .br
+.B stopmotion \-\-nonGUI
+.RB [ \-a
+.IR directory ]
+.RB [ \-s
+.IR project ]
 .SH DESCRIPTION
-This manual page briefly introduces the program and documents the commands
-available when running in non GUI mode.
+.B stopmotion
+creates stop motion animations from single pictures.
+It grabs the pictures from a webcam or another video device through
+Qt Multimedia, from a DSLR or system camera through gPhoto2, or with an
+external program such as
+.BR vgrabbj (1).
+While you arrange the next picture, it shows the live view together
+with the previous frames as onion skins.
 .PP
-.\" TeX users may be more comfortable with the \fB<whatever>\fP and
-.\" \fI<whatever>\fP escape sequences to invode bold face and italics, 
-.\" respectively.
-\fBstopmotion\fP is a program for creating stop-motions animations from
-couple of images. You can use your favourite video device for grabbing
-the images as long you have a program capable of doing it. You just sets
-stopmotion to use the program. It's also possible to do the same with 
-video export. Stopmotion has a set of tools which helps you creating the 
-movements smooth and precise.
+Frames are organized in scenes and can have sounds in Ogg Vorbis format.
+An animation can be played back, and exported to a video with an external
+encoder such as
+.BR ffmpeg (1).
+Projects are saved as
+.I .sto
+files.
+.PP
+Stopmotion keeps the current work in its workspace, see
+.BR FILES ,
+and restores it at the next start, also after a crash.
+Only one instance of Stopmotion can run at a time.
+.PP
+Without arguments, the graphical user interface starts with the work
+from the last session.
+With a
+.I project
+file, it opens that project.
+Qt's standard options, such as
+.BR \-platform ,
+are also accepted.
 .SH OPTIONS
-Stopmotion follows the usual GNU command line syntax, with long
-options starting with two dashes (`\-\-'). This part of the program is
-under construction and not yet fully usable.
-A summary of options is included below.
 .TP
-.B \-a DIR, \-\-addFrames=DIR
-Creates a new project containing the images located in DIR (e.g. /foo/bar)
-.SH SEE ALSO
-The full documentation for stopmotion is maintained as a docbook manual. 
-Visit the projects website for the complete manual. 
-(http://stopmotion.bjoernen.com)
-.br
-.SH AUTHORS
-stopmotion is written by Bjoern Erik Nilsen and Fredrik Berg Kjoelstad.
-.SH REPORTING BUGS
-Report bugs to <stopmotion@bjoernen.com>.
+.B \-\-nonGUI
+Runs without the graphical user interface: the following options are
+carried out on the current project, in the order given, and Stopmotion
+exits.
+It has to be the first argument.
+.TP
+.BI \-a " directory" "\fR,\fP \-\-addFrames=" directory
+Adds the pictures in
+.I directory
+to the beginning of the first scene.
+They have to be JPEG files.
+.TP
+.BI \-s " project" "\fR,\fP \-\-save=" project
+Saves the current project to the file
+.IR project .
 .PP
-This manual page was written by Bjoern Erik Nilsen <bjoern.nilsen@bjoernen.com>.
-
+The options
+.B \-\-capture
+and
+.B \-\-export
+are accepted, but do nothing yet.
+.SH FILES
+.TP
+.I ~/.stopmotion/
+The workspace with the frames of the current project, the command log
+used to restore the work, and the preferences.
+.TP
+.I ~/.stopmotion/preferences.xml
+The preferences.
+.SH EXAMPLES
+Create a project from a directory of pictures without starting the
+graphical user interface:
+.PP
+.RS
+.EX
+stopmotion \-\-nonGUI \-\-addFrames ~/pictures \-\-save animation.sto
+.EE
+.RE
+.SH SEE ALSO
+.BR ffmpeg (1),
+.BR gphoto2 (1)
+.PP
+The user manual is available from the Help menu.
+.PP
+https://invent.kde.org/multimedia/stopmotion
+.SH REPORTING BUGS
+https://invent.kde.org/multimedia/stopmotion/\-/issues
+.SH AUTHORS
+Stopmotion was written by Bjoern Erik Nilsen and Fredrik Berg Kjoelstad
+and is developed further by the KDE community; see the file
+.I AUTHORS
+for all contributors.
+.PP
+This manual page was written by Bjoern Erik Nilsen and updated for
+KDE Stopmotion.
