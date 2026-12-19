@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"PO-Revision-Date: 2026-11-29 12:16+0200\n"
+"PO-Revision-Date: 2026-12-18 15:19+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -1311,9 +1311,6 @@ msgid "Exports from jpeg images to mpeg4 video"
 msgstr "Експортує зображення jpeg до відео mpeg4"
 
 #: src/presentation/frontends/qtfrontend/qtfrontend.cpp:349
-#, fuzzy
-#| msgctxt "QtFrontend|"
-#| msgid "Only JPeg image files can be added to the animation"
 msgctxt "QtFrontend|"
 msgid "Only JPEG image files can be added to the animation"
 msgstr "До анімації можна додавати лише файли зображень JPEG"
@@ -1452,20 +1449,14 @@ msgid "Question"
 msgstr "Питання"
 
 #: src/presentation/frontends/qtfrontend/qtfrontend.cpp:453
-#, fuzzy
-#| msgctxt "PreferencesMenu|"
-#| msgid "Preferences Menu"
 msgctxt "QtFrontend|"
 msgid "Use New Preferences"
-msgstr "Меню налаштувань"
+msgstr "Використати нові налаштування"
 
 #: src/presentation/frontends/qtfrontend/qtfrontend.cpp:454
-#, fuzzy
-#| msgctxt "PreferencesMenu|"
-#| msgid "Preferences Menu"
 msgctxt "QtFrontend|"
 msgid "Keep Old Preferences"
-msgstr "Меню налаштувань"
+msgstr "Зберегти старі налаштування"
 
 #: src/presentation/frontends/qtfrontend/toolsmenu.cpp:192
 msgctxt "ToolsMenu|"

@@ -3,7 +3,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: stopmotion_qt\n"
-"PO-Revision-Date: 2026-11-29 07:50+0200\n"
+"PO-Revision-Date: 2026-12-18 07:47+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
@@ -1305,9 +1305,6 @@ msgid "Exports from jpeg images to mpeg4 video"
 msgstr "Экспортирует изображения JPEG в видео MPEG-4"
 
 #: src/presentation/frontends/qtfrontend/qtfrontend.cpp:349
-#, fuzzy
-#| msgctxt "QtFrontend|"
-#| msgid "Only JPeg image files can be added to the animation"
 msgctxt "QtFrontend|"
 msgid "Only JPEG image files can be added to the animation"
 msgstr "В анимацию можно добавлять только файлы изображений JPEG"
@@ -1447,20 +1444,14 @@ msgid "Question"
 msgstr "Вопрос"
 
 #: src/presentation/frontends/qtfrontend/qtfrontend.cpp:453
-#, fuzzy
-#| msgctxt "PreferencesMenu|"
-#| msgid "Preferences Menu"
 msgctxt "QtFrontend|"
 msgid "Use New Preferences"
-msgstr "Параметры"
+msgstr "Использовать новые параметры"
 
 #: src/presentation/frontends/qtfrontend/qtfrontend.cpp:454
-#, fuzzy
-#| msgctxt "PreferencesMenu|"
-#| msgid "Preferences Menu"
 msgctxt "QtFrontend|"
 msgid "Keep Old Preferences"
-msgstr "Параметры"
+msgstr "Оставить прежние параметры"
 
 #: src/presentation/frontends/qtfrontend/toolsmenu.cpp:192
 msgctxt "ToolsMenu|"

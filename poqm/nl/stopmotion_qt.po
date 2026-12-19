@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"PO-Revision-Date: 2026-11-29 15:24+0100\n"
+"PO-Revision-Date: 2026-12-18 10:57+0100\n"
 "Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
@@ -11,7 +11,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "X-Qt-Contexts: true\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: src/application/externalcommand.cpp:31
 msgctxt "ExternalCommand|"
@@ -1314,13 +1314,10 @@ msgid "Exports from jpeg images to mpeg4 video"
 msgstr "Exporteert van jpeg-afbeeldingen naar mpeg4-video"
 
 #: src/presentation/frontends/qtfrontend/qtfrontend.cpp:349
-#, fuzzy
-#| msgctxt "QtFrontend|"
-#| msgid "Only JPeg image files can be added to the animation"
 msgctxt "QtFrontend|"
 msgid "Only JPEG image files can be added to the animation"
 msgstr ""
-"Alleen jpeg-afbeeldingsbestanden kunnen toegevoegd worden aan de animatie"
+"Alleen JPEG-afbeeldingsbestanden kunnen toegevoegd worden aan de animatie"
 
 #: src/presentation/frontends/qtfrontend/qtfrontend.cpp:349
 msgctxt "QtFrontend|"
@@ -1456,20 +1453,14 @@ msgid "Question"
 msgstr "Vraag"
 
 #: src/presentation/frontends/qtfrontend/qtfrontend.cpp:453
-#, fuzzy
-#| msgctxt "PreferencesMenu|"
-#| msgid "Preferences Menu"
 msgctxt "QtFrontend|"
 msgid "Use New Preferences"
-msgstr "Menu Voorkeuren"
+msgstr "Nieuwe voorkeuren gebruiken"
 
 #: src/presentation/frontends/qtfrontend/qtfrontend.cpp:454
-#, fuzzy
-#| msgctxt "PreferencesMenu|"
-#| msgid "Preferences Menu"
 msgctxt "QtFrontend|"
 msgid "Keep Old Preferences"
-msgstr "Menu Voorkeuren"
+msgstr "Oude voorkeuren behouden"
 
 #: src/presentation/frontends/qtfrontend/toolsmenu.cpp:192
 msgctxt "ToolsMenu|"

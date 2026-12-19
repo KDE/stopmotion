@@ -4,7 +4,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"PO-Revision-Date: 2026-11-29 05:43-0300\n"
+"PO-Revision-Date: 2026-12-18 08:44-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
 "Language: pt_BR\n"
@@ -13,7 +13,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "X-Qt-Contexts: true\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: src/application/externalcommand.cpp:31
 msgctxt "ExternalCommand|"
@@ -1313,12 +1313,9 @@ msgid "Exports from jpeg images to mpeg4 video"
 msgstr "Exporta de imagens jpeg para vídeos mpeg4"
 
 #: src/presentation/frontends/qtfrontend/qtfrontend.cpp:349
-#, fuzzy
-#| msgctxt "QtFrontend|"
-#| msgid "Only JPeg image files can be added to the animation"
 msgctxt "QtFrontend|"
 msgid "Only JPEG image files can be added to the animation"
-msgstr "Apenas imagens jpeg podem ser adicionadas à animação"
+msgstr "Apenas imagens JPEG podem ser adicionadas à animação"
 
 #: src/presentation/frontends/qtfrontend/qtfrontend.cpp:349
 msgctxt "QtFrontend|"
@@ -1454,20 +1451,14 @@ msgid "Question"
 msgstr "Pergunta"
 
 #: src/presentation/frontends/qtfrontend/qtfrontend.cpp:453
-#, fuzzy
-#| msgctxt "PreferencesMenu|"
-#| msgid "Preferences Menu"
 msgctxt "QtFrontend|"
 msgid "Use New Preferences"
-msgstr "Preferências"
+msgstr "Usar novas preferências"
 
 #: src/presentation/frontends/qtfrontend/qtfrontend.cpp:454
-#, fuzzy
-#| msgctxt "PreferencesMenu|"
-#| msgid "Preferences Menu"
 msgctxt "QtFrontend|"
 msgid "Keep Old Preferences"
-msgstr "Preferências"
+msgstr "Manter as preferências antigas"
 
 #: src/presentation/frontends/qtfrontend/toolsmenu.cpp:192
 msgctxt "ToolsMenu|"
