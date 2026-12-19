@@ -293,7 +293,8 @@ void QtFrontend::setDefaultPreferences(PreferencesTool *prefs) {
 
 	// Default export options ------------------------------------------------
 	prefs->setPreference("numEncoders", 5);
-	prefs->setPreference("activeEncoder", 3);
+	// ffmpeg
+	prefs->setPreference("activeEncoder", 4);
 
 	// Default export option 1
 	prefs->setPreference("encoderName0", "mencoder");
@@ -434,6 +435,23 @@ void QtFrontend::updateOldPreferences(PreferencesTool *prefs) {
 		QString ss = QString::fromStdString(prepoll);
 		ss.replace( videoDevice, QStringLiteral("$VIDEODEVICE") );
 		prefs->setPreference( QStringLiteral("importprepoll%1").arg(i).toUtf8().constData(), ss.toUtf8().constData());
+	}
+
+	// avconv is not developed any more; use ffmpeg instead, if it is set up
+	auto startCommand = [](int i) {
+		Preference start(QStringLiteral("startEncoder%1").arg(i).toUtf8().constData(), "");
+		return QString::fromUtf8(start.get());
+	};
+	const int numEncoders = prefs->getPreference("numEncoders", 0);
+	const int active = prefs->getPreference("activeEncoder", -1);
+	if (0 <= active && active < numEncoders
+			&& startCommand(active).startsWith(QLatin1String("avconv "))) {
+		for (int i = 0; i != numEncoders; ++i) {
+			if (startCommand(i).startsWith(QLatin1String("ffmpeg "))) {
+				prefs->setPreference("activeEncoder", i);
+				break;
+			}
+		}
 	}
 }
 
