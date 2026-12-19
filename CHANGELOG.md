@@ -1,18 +1,43 @@
-0.10.0 (202?-??-??)
+0.10.0 (2026-12-19)
 ===================
 
 Changes
 * Use ECM for project settings similar to other KDE applications.
 * Use KArchive instead of libarchive to read and write project files.
 * Use Qt XML instead of libxml2 for project files and preferences.
-* Require Qt 6.8 and KDE Frameworks 6.13.
+* Require Qt 6.8 and KDE Frameworks 6.13 (KArchive, KWidgetsAddons);
+  libgphoto2 is optional.
+* Export videos with ffmpeg by default instead of avconv, which is not
+  developed any more. Preferences that use avconv switch to ffmpeg.
+  ffmpeg exports at a high constant quality instead of an unrealistic
+  low bit rate.
+* Show messages and questions like other KDE applications.
+* Rename the desktop file to org.kde.stopmotion.desktop and install
+  AppStream metadata.
 
 Features
-* Grab camera pictures with Qt Multimedia and libGPhoto2.
+* Grab camera pictures with Qt Multimedia and libgphoto2. Qt Multimedia
+  works with webcams without an external program, libgphoto2 shows the
+  live view of DSLRs and system cameras and takes photos at full
+  resolution.
 * Offer the translations from KDE's translation teams.
 
 Bugfixes
-* Fix various bugs found by AI that nobody yet reported.
+* Fix various bugs found by AI that nobody yet reported, among them:
+  * Sounds played garbled or too fast, mono files and other sample rates
+    at the wrong speed.
+  * A failing camera command or crash recovery ended Stopmotion.
+  * A failure to open or save a project ended Stopmotion or lost the
+    current project.
+  * Dropped files were added more than once.
+  * A second instance of Stopmotion could delete the frames of the first.
+  * Deleting a frame while its sound played, or playing back after
+    frames were deleted, could crash.
+  * The preferences tabs could edit the wrong row or become empty.
+  * Failing export commands were not reported, and every video export
+    left a temporary directory behind.
+  * Copying files failed on file systems without links, such as FAT.
+* Fix the tests with GCC 15 and sanitizers (Debian #1097941).
 * Fix multiple memory leaks.
 
 
