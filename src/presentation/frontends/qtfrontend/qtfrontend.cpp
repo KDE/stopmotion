@@ -292,52 +292,27 @@ void QtFrontend::setDefaultPreferences(PreferencesTool *prefs) {
 	// -----------------------------------------------------------------------
 
 	// Default export options ------------------------------------------------
-	prefs->setPreference("numEncoders", 5);
-	// ffmpeg
-	prefs->setPreference("activeEncoder", 4);
+	// $AUDIOFILE holds the sounds of the animation
+	prefs->setPreference("numEncoders", 2);
+	prefs->setPreference("activeEncoder", 0);
 
-	// Default export option 1
-	prefs->setPreference("encoderName0", "mencoder");
+	prefs->setPreference("encoderName0", "ffmpeg H.264");
 	prefs->setPreference("encoderDescription0",
-			tr("Exports from jpeg images to mpeg1 video").toUtf8().constData());
+			tr("Exports to H.264 video with sound").toUtf8().constData());
+	// H.264 needs an even width and height
 	prefs->setPreference("startEncoder0",
-			"mencoder \"mf://$IMAGEPATH/*.jpg\" -mf w=640:h=480:fps=$FRAMERATE:type=jpg "
-			"-ovc lavc -lavcopts vcodec=mpeg1video -oac copy -o \"$VIDEOFILE\"");
+			"ffmpeg -y -framerate $FRAMERATE -i \"$IMAGEPATH/%06d.jpg\" -i \"$AUDIOFILE\" "
+			"-vf \"pad=ceil(iw/2)*2:ceil(ih/2)*2\" -c:v libx264 -crf 18 -pix_fmt yuv420p "
+			"-c:a aac -b:a 192k \"$VIDEOFILE\"");
 	prefs->setPreference("stopEncoder0", "");
 
-	// Default export option 2
-	prefs->setPreference("encoderName1", "mencoder");
+	prefs->setPreference("encoderName1", "ffmpeg MPEG-4");
 	prefs->setPreference("encoderDescription1",
-			tr("Exports from jpeg images to mpeg2 video").toUtf8().constData());
+			tr("Exports to MPEG-4 video with sound").toUtf8().constData());
 	prefs->setPreference("startEncoder1",
-			"mencoder \"mf://$IMAGEPATH/*.jpg\" -mf w=640:h=480:fps=$FRAMERATE:type=jpg "
-			"-ovc lavc -lavcopts vcodec=mpeg2video -oac copy -o \"$VIDEOFILE\"");
+			"ffmpeg -y -framerate $FRAMERATE -i \"$IMAGEPATH/%06d.jpg\" -i \"$AUDIOFILE\" "
+			"-c:v mpeg4 -q:v 2 -c:a aac -b:a 192k \"$VIDEOFILE\"");
 	prefs->setPreference("stopEncoder1", "");
-
-	// Default export option 3
-	prefs->setPreference("encoderName2", "mencoder");
-	prefs->setPreference("encoderDescription2",
-			tr("Exports from jpeg images to mpeg4 video").toUtf8().constData());
-	prefs->setPreference("startEncoder2",
-			"mencoder -ovc lavc -lavcopts vcodec=msmpeg4v2:vpass=1:$opt -mf type=jpg:fps=$FRAMERATE "
-			"-o \"$VIDEOFILE\" \"mf://$IMAGEPATH/*.jpg\"");
-	prefs->setPreference("stopEncoder2", "");
-
-	// Default export option 4
-	prefs->setPreference("encoderName3", "avconv");
-	prefs->setPreference("encoderDescription3",
-			tr("Exports from jpeg images to mpeg4 video").toUtf8().constData());
-	prefs->setPreference("startEncoder3",
-			"avconv -y -r $FRAMERATE -i \"$IMAGEPATH/%06d.jpg\" -b 6000 \"$VIDEOFILE\"");
-	prefs->setPreference("stopEncoder3", "");
-
-	// Default export option 5 -- ffmpeg
-	prefs->setPreference("encoderName4", "ffmpeg");
-	prefs->setPreference("encoderDescription4",
-			tr("Exports from jpeg images to mpeg4 video").toUtf8().constData());
-	prefs->setPreference("startEncoder4",
-			"ffmpeg -y -framerate $FRAMERATE -i \"$IMAGEPATH/%06d.jpg\" -codec:v mpeg4 -q:v 2 \"$VIDEOFILE\"");
-	prefs->setPreference("stopEncoder4", "");
 }
 
 void QtFrontend::handleException(UiException& e) {

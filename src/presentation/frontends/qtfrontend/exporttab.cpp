@@ -377,9 +377,11 @@ void ExportTab::retranslateStrings()
 		"the image path and the video file, respectively.") + QStringLiteral("</p><p>") +
 		tr("You can use <b>$FRAMERATE</b> to represent the frame rate currently in use "
 				"in the project.") + QStringLiteral("</p><p>") +
-		tr("Example with mencoder (jpeg images to mpeg4 video):") + QStringLiteral("<br>") +
-		QStringLiteral("mencoder -ovc lavc -lavcopts vcodec=msmpeg4v2:vpass=1 -mf type=jpg:fps=$FRAMERATE -o "
-		"$VIDEOFILE mf://$IMAGEPATH/*.jpg"));
+		tr("You can use <b>$AUDIOFILE</b> to represent a WAV file with the sounds of "
+				"the animation, as long as the video.") + QStringLiteral("</p><p>") +
+		tr("Example with ffmpeg (jpeg images to mpeg4 video with sound):") + QStringLiteral("<br>") +
+		QStringLiteral("ffmpeg -framerate $FRAMERATE -i $IMAGEPATH/%06d.jpg -i $AUDIOFILE "
+		"-c:v mpeg4 -q:v 2 -c:a aac $VIDEOFILE"));
 
 	QStringList lst;
 	lst << tr("Name") << tr("Description");

@@ -7,10 +7,13 @@ Changes
 * Use Qt XML instead of libxml2 for project files and preferences.
 * Require Qt 6.8 and KDE Frameworks 6.13 (KArchive, KWidgetsAddons);
   libgphoto2 is optional.
-* Export videos with ffmpeg by default instead of avconv, which is not
-  developed any more. Preferences that use avconv switch to ffmpeg.
-  ffmpeg exports at a high constant quality instead of an unrealistic
-  low bit rate.
+* Export videos with ffmpeg as H.264, the default, or MPEG-4. The
+  entries for avconv, which is not developed any more, and mencoder are
+  removed. Preferences that use avconv switch to ffmpeg, and the former
+  ffmpeg entry exports at a high constant quality instead of an
+  impossibly low bit rate.
+* Exported videos contain the sounds of the frames. Export commands can
+  use them as $AUDIOFILE.
 * Show messages and questions like other KDE applications.
 * Rename the desktop file to org.kde.stopmotion.desktop and install
   AppStream metadata.

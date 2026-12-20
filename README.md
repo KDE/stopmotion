@@ -59,8 +59,8 @@ Settings → Configure Stopmotion → Video Import:
 - External programs such as `vgrabbj`, `uvccapture` or `dvgrab` grab
   the pictures, as in earlier versions of Stopmotion.
 
-Exporting to video runs an external program as well, such as `ffmpeg`
-or `mencoder`.
+Exporting to video runs an external program as well, by default `ffmpeg`,
+which creates H.264 or MPEG-4 videos.
 
 
 WHO CAN USE IT
