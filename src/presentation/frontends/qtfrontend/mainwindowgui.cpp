@@ -23,6 +23,7 @@
 #include "src/presentation/frontends/qtfrontend/toolsmenu.h"
 #include "src/presentation/frontends/qtfrontend/helpwindow.h"
 #include "src/presentation/frontends/qtfrontend/aboutdialog.h"
+#include "src/presentation/frontends/qtfrontend/videofiledialog.h"
 #include "src/presentation/frontends/qtfrontend/editobserver.h"
 
 #include "graphics/icons/windowicon.xpm"
@@ -948,10 +949,8 @@ void MainWindowGUI::exportToVideo()
 		if (output.get() && *output.get()) {
 			enc.setOutputFile(output.get());
 		} else {
-			QString file = QFileDialog::
-				getSaveFileName(this,
-						tr("Export to video file"),
-						lastVisitedDir);
+			QString file = VideoFileDialog::getSaveFileName(this,
+					tr("Export to video file"), lastVisitedDir);
 			if ( file.isEmpty() ) {
 				isCanceled = true;
 			} else {

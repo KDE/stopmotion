@@ -181,6 +181,7 @@ add_executable(stopmotion
   src/presentation/frontends/qtfrontend/framebar/thumbview.cpp
   src/presentation/frontends/qtfrontend/framebar/thumbdragger.cpp
   src/presentation/frontends/qtfrontend/exporttab.cpp
+  src/presentation/frontends/qtfrontend/videofiledialog.cpp
   src/presentation/frontends/qtfrontend/helpwindow.cpp
   src/presentation/frontends/qtfrontend/editobserver.cpp
   src/technical/util.cpp

@@ -3,6 +3,7 @@
  * SPDX-License-Identifier: GPL-2.0-or-later
  */
 #include "src/presentation/frontends/qtfrontend/exporttab.h"
+#include "src/presentation/frontends/qtfrontend/videofiledialog.h"
 
 #include <cstdlib>
 #include <algorithm>
@@ -14,7 +15,6 @@
 #include "stopmotion_debug.h"
 
 #include <QSignalBlocker>
-#include <QFileDialog>
 #include <QGridLayout>
 #include <QGroupBox>
 #include <QHeaderView>
@@ -360,7 +360,7 @@ void ExportTab::setNoButtonOn()
 
 void ExportTab::browseFiles()
 {
-	QString file = QFileDialog::getSaveFileName(this, tr("Choose output file"),
+	QString file = VideoFileDialog::getSaveFileName(this, tr("Choose output file"),
 			QString::fromLocal8Bit(qgetenv("PWD")));
 	if ( !file.isEmpty() && isEditing() ) {
 		outputFiles[editedRow] = file;
