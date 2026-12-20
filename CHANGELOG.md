@@ -23,6 +23,7 @@ Features
 * Offer the translations from KDE's translation teams.
 
 Bugfixes
+* Sounds were not played at all since the port to Qt 6.
 * Fix various bugs found by AI that nobody yet reported, among them:
   * Sounds played garbled or too fast, mono files and other sample rates
     at the wrong speed.

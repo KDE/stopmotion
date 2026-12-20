@@ -192,7 +192,16 @@ public:
 		sounds.emplace_back(std::move(a), audioFormat.channelCount(),
 				audioFormat.sampleRate());
 		qCDebug(STOPMOTION_LOG, "Added sound");
-		Q_EMIT output->stateChanged(QAudio::ActiveState);
+		Q_EMIT readyRead();
+	}
+	bool isSequential() const override {
+		return true;
+	}
+	// the sink reads only what is reported as available
+	qint64 bytesAvailable() const override {
+		const qint64 own = sounds.empty()? 0
+				: qint64(maxFrames) * audioFormat.bytesPerFrame();
+		return own + QIODevice::bytesAvailable();
 	}
 	qint64 readData(char *data, qint64 maxlen) override {
 		const int bytesPerFrame = audioFormat.bytesPerFrame();
@@ -212,7 +221,6 @@ public:
 				++s;
 		}
 		if (produced == 0) {
-			Q_EMIT output->stateChanged(QAudio::IdleState);
 			qCDebug(STOPMOTION_LOG, "out of sound");
 			return 0;
 		}
@@ -224,7 +232,9 @@ public:
 		return 0;
 	}
 	void play() {
-		output->start(this);
+		// restarting would cut off the sounds that are playing
+		if (output->state() != QAudio::ActiveState)
+			output->start(this);
 	}
 	void stop() {
 		output->stop();
