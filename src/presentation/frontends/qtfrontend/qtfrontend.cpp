@@ -16,6 +16,7 @@
 #include <QApplication>
 #include <QLabel>
 #include <KMessageBox>
+#include <QCoreApplication>
 #include <KGuiItem>
 #include <KStandardGuiItem>
 #include <QProgressDialog>
@@ -24,7 +25,9 @@
 #include <QStatusBar>
 #include <QTimer>
 
+#include <algorithm>
 #include <cstring>
+#include <iterator>
 #include <unistd.h>
 #include <cstdio>
 #include <cassert>
@@ -234,6 +237,43 @@ void QtFrontend::initializePreferences() {
 }
 
 
+namespace {
+struct DefaultEncoder {
+	const char* name;
+	const char* description;
+	const char* command;
+};
+
+// $AUDIOFILE holds the sounds of the animation
+const DefaultEncoder defaultEncoders[] = {
+	{
+		"ffmpeg H.264",
+		QT_TRANSLATE_NOOP("QtFrontend", "Exports to H.264 video with sound"),
+		// H.264 needs an even width and height
+		"ffmpeg -y -framerate $FRAMERATE -i \"$IMAGEPATH/%06d.jpg\" -i \"$AUDIOFILE\" "
+		"-vf \"pad=ceil(iw/2)*2:ceil(ih/2)*2\" -c:v libx264 -crf 18 -pix_fmt yuv420p "
+		"-c:a aac -b:a 192k \"$VIDEOFILE\""
+	},
+	{
+		"ffmpeg MPEG-4",
+		QT_TRANSLATE_NOOP("QtFrontend", "Exports to MPEG-4 video with sound"),
+		"ffmpeg -y -framerate $FRAMERATE -i \"$IMAGEPATH/%06d.jpg\" -i \"$AUDIOFILE\" "
+		"-c:v mpeg4 -q:v 2 -c:a aac -b:a 192k \"$VIDEOFILE\""
+	}
+};
+
+void setEncoder(PreferencesTool* prefs, int index, const DefaultEncoder& e) {
+	auto key = [index](const char* name) {
+		return QStringLiteral("%1%2").arg(QLatin1String(name)).arg(index).toUtf8();
+	};
+	prefs->setPreference(key("encoderName").constData(), e.name);
+	prefs->setPreference(key("encoderDescription").constData(),
+			QCoreApplication::translate("QtFrontend", e.description).toUtf8().constData());
+	prefs->setPreference(key("startEncoder").constData(), e.command);
+	prefs->setPreference(key("stopEncoder").constData(), "");
+}
+}
+
 void QtFrontend::setDefaultPreferences(PreferencesTool *prefs) {
 	assert(prefs != nullptr);
 	qCDebug(STOPMOTION_LOG, "Setting default preferences");
@@ -292,27 +332,11 @@ void QtFrontend::setDefaultPreferences(PreferencesTool *prefs) {
 	// -----------------------------------------------------------------------
 
 	// Default export options ------------------------------------------------
-	// $AUDIOFILE holds the sounds of the animation
-	prefs->setPreference("numEncoders", 2);
+	const int count = static_cast<int>(std::size(defaultEncoders));
+	prefs->setPreference("numEncoders", count);
 	prefs->setPreference("activeEncoder", 0);
-
-	prefs->setPreference("encoderName0", "ffmpeg H.264");
-	prefs->setPreference("encoderDescription0",
-			tr("Exports to H.264 video with sound").toUtf8().constData());
-	// H.264 needs an even width and height
-	prefs->setPreference("startEncoder0",
-			"ffmpeg -y -framerate $FRAMERATE -i \"$IMAGEPATH/%06d.jpg\" -i \"$AUDIOFILE\" "
-			"-vf \"pad=ceil(iw/2)*2:ceil(ih/2)*2\" -c:v libx264 -crf 18 -pix_fmt yuv420p "
-			"-c:a aac -b:a 192k \"$VIDEOFILE\"");
-	prefs->setPreference("stopEncoder0", "");
-
-	prefs->setPreference("encoderName1", "ffmpeg MPEG-4");
-	prefs->setPreference("encoderDescription1",
-			tr("Exports to MPEG-4 video with sound").toUtf8().constData());
-	prefs->setPreference("startEncoder1",
-			"ffmpeg -y -framerate $FRAMERATE -i \"$IMAGEPATH/%06d.jpg\" -i \"$AUDIOFILE\" "
-			"-c:v mpeg4 -q:v 2 -c:a aac -b:a 192k \"$VIDEOFILE\"");
-	prefs->setPreference("stopEncoder1", "");
+	for (int i = 0; i != count; ++i)
+		setEncoder(prefs, i, defaultEncoders[i]);
 }
 
 void QtFrontend::handleException(UiException& e) {
@@ -416,7 +440,7 @@ void QtFrontend::updateOldPreferences(PreferencesTool *prefs) {
 		Preference start(QStringLiteral("startEncoder%1").arg(i).toUtf8().constData(), "");
 		return QString::fromUtf8(start.get());
 	};
-	const int numEncoders = prefs->getPreference("numEncoders", 0);
+	int numEncoders = std::max(prefs->getPreference("numEncoders", 0), 0);
 	// the former default asked for an impossible bit rate of 6 kbit/s
 	const QString oldFfmpeg = QStringLiteral("ffmpeg -y -framerate $FRAMERATE -i "
 			"\"$IMAGEPATH/%06d.jpg\" -codec:v mpeg4 -b:v 6k \"$VIDEOFILE\"");
@@ -429,16 +453,28 @@ void QtFrontend::updateOldPreferences(PreferencesTool *prefs) {
 		}
 	}
 
-	// avconv is not developed any more; use ffmpeg instead, if it is set up
+	// add the current default entries, which export the sounds, too
+	int h264 = -1;
+	for (const DefaultEncoder& e : defaultEncoders) {
+		int found = -1;
+		for (int i = 0; i != numEncoders && found < 0; ++i) {
+			if (startCommand(i) == QLatin1String(e.command))
+				found = i;
+		}
+		if (found < 0) {
+			setEncoder(prefs, numEncoders, e);
+			found = numEncoders++;
+		}
+		if (h264 < 0)
+			h264 = found;
+	}
+	prefs->setPreference("numEncoders", numEncoders);
+
+	// avconv is not developed any more; use ffmpeg with H.264 instead
 	const int active = prefs->getPreference("activeEncoder", -1);
 	if (0 <= active && active < numEncoders
 			&& startCommand(active).startsWith(QLatin1String("avconv "))) {
-		for (int i = 0; i != numEncoders; ++i) {
-			if (startCommand(i).startsWith(QLatin1String("ffmpeg "))) {
-				prefs->setPreference("activeEncoder", i);
-				break;
-			}
-		}
+		prefs->setPreference("activeEncoder", h264);
 	}
 }
 

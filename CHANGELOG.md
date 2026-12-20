@@ -9,9 +9,9 @@ Changes
   libgphoto2 is optional.
 * Export videos with ffmpeg as H.264, the default, or MPEG-4. The
   entries for avconv, which is not developed any more, and mencoder are
-  removed. Preferences that use avconv switch to ffmpeg, and the former
-  ffmpeg entry exports at a high constant quality instead of an
-  impossibly low bit rate.
+  removed. Existing preferences get the new entries, those that use
+  avconv switch to H.264, and the former ffmpeg entry exports at a high
+  constant quality instead of an impossibly low bit rate.
 * Exported videos contain the sounds of the frames. Export commands can
   use them as $AUDIOFILE.
 * Show messages and questions like other KDE applications.
