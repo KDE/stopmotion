@@ -1305,12 +1305,9 @@ msgid "Exports from jpeg images to mpeg4 video"
 msgstr "გატანა jpeg გამოსახულებებიდან mpeg4 ვიდეოში"
 
 #: src/presentation/frontends/qtfrontend/qtfrontend.cpp:349
-#, fuzzy
-#| msgctxt "QtFrontend|"
-#| msgid "Only JPeg image files can be added to the animation"
 msgctxt "QtFrontend|"
 msgid "Only JPEG image files can be added to the animation"
-msgstr "ანიმაციას, მხოლოდ, JPeg ფაილები შეგიძლიათ, დაამატოთ"
+msgstr "ანიმაციას, მხოლოდ, JPEG ფაილები შეგიძლიათ, დაამატოთ"
 
 #: src/presentation/frontends/qtfrontend/qtfrontend.cpp:349
 msgctxt "QtFrontend|"
@@ -1444,20 +1441,14 @@ msgid "Question"
 msgstr "კითხვა"
 
 #: src/presentation/frontends/qtfrontend/qtfrontend.cpp:453
-#, fuzzy
-#| msgctxt "PreferencesMenu|"
-#| msgid "Preferences Menu"
 msgctxt "QtFrontend|"
 msgid "Use New Preferences"
-msgstr "მორგების მენიუ"
+msgstr "ახალი პარამეტრების გამოყენება"
 
 #: src/presentation/frontends/qtfrontend/qtfrontend.cpp:454
-#, fuzzy
-#| msgctxt "PreferencesMenu|"
-#| msgid "Preferences Menu"
 msgctxt "QtFrontend|"
 msgid "Keep Old Preferences"
-msgstr "მორგების მენიუ"
+msgstr "ძველი პარამეტრების შენარჩუნება"
 
 #: src/presentation/frontends/qtfrontend/toolsmenu.cpp:192
 msgctxt "ToolsMenu|"

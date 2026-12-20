@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"PO-Revision-Date: 2026-12-03 14:43+0400\n"
+"PO-Revision-Date: 2026-12-19 07:56+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
 "Language: ar\n"
@@ -1296,12 +1296,9 @@ msgid "Exports from jpeg images to mpeg4 video"
 msgstr "يصدر من صور jpeg إلى فيديو mpeg4"
 
 #: src/presentation/frontends/qtfrontend/qtfrontend.cpp:349
-#, fuzzy
-#| msgctxt "QtFrontend|"
-#| msgid "Only JPeg image files can be added to the animation"
 msgctxt "QtFrontend|"
 msgid "Only JPEG image files can be added to the animation"
-msgstr "يمكن إضافة ملفات صور JPeg فقط إلى الرسوم المتحركة"
+msgstr "يمكن إضافة ملفات صور JPEG فقط إلى الرسوم المتحركة"
 
 #: src/presentation/frontends/qtfrontend/qtfrontend.cpp:349
 msgctxt "QtFrontend|"
@@ -1434,20 +1431,14 @@ msgid "Question"
 msgstr "سؤال"
 
 #: src/presentation/frontends/qtfrontend/qtfrontend.cpp:453
-#, fuzzy
-#| msgctxt "PreferencesMenu|"
-#| msgid "Preferences Menu"
 msgctxt "QtFrontend|"
 msgid "Use New Preferences"
-msgstr "قائمة التفضيلات"
+msgstr "استخدام التفضيلات الجديدة"
 
 #: src/presentation/frontends/qtfrontend/qtfrontend.cpp:454
-#, fuzzy
-#| msgctxt "PreferencesMenu|"
-#| msgid "Preferences Menu"
 msgctxt "QtFrontend|"
 msgid "Keep Old Preferences"
-msgstr "قائمة التفضيلات"
+msgstr "أبق التفضيلات القديمة"
 
 #: src/presentation/frontends/qtfrontend/toolsmenu.cpp:192
 msgctxt "ToolsMenu|"
