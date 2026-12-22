@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"PO-Revision-Date: 2026-12-17 08:50+0200\n"
+"PO-Revision-Date: 2026-12-21 09:29+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew <kde-l10n-he@kde.org>\n"
 "Language: he\n"
@@ -12,7 +12,7 @@ msgstr ""
 "X-Qt-Contexts: true\n"
 "Plural-Forms: nplurals=4; plural=(n == 1) ? 0 : ((n == 2) ? 1 : ((n > 10 && "
 "n % 10 == 0) ? 2 : 3));\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: src/application/externalcommand.cpp:31
 msgctxt "ExternalCommand|"
@@ -323,19 +323,19 @@ msgid "device"
 msgstr "התקן"
 
 #: src/presentation/frontends/qtfrontend/exporttab.cpp:73
-#: src/presentation/frontends/qtfrontend/exporttab.cpp:388
+#: src/presentation/frontends/qtfrontend/exporttab.cpp:390
 msgctxt "ExportTab|"
 msgid "&Add"
 msgstr "הו&ספה"
 
 #: src/presentation/frontends/qtfrontend/exporttab.cpp:77
-#: src/presentation/frontends/qtfrontend/exporttab.cpp:389
+#: src/presentation/frontends/qtfrontend/exporttab.cpp:391
 msgctxt "ExportTab|"
 msgid "&Remove"
 msgstr "הס&רה"
 
 #: src/presentation/frontends/qtfrontend/exporttab.cpp:80
-#: src/presentation/frontends/qtfrontend/exporttab.cpp:390
+#: src/presentation/frontends/qtfrontend/exporttab.cpp:392
 msgctxt "ExportTab|"
 msgid "&Edit"
 msgstr "&עריכה"
@@ -346,44 +346,44 @@ msgid "Encoder settings"
 msgstr "הגדרות מקודד"
 
 #: src/presentation/frontends/qtfrontend/exporttab.cpp:94
-#: src/presentation/frontends/qtfrontend/exporttab.cpp:393
+#: src/presentation/frontends/qtfrontend/exporttab.cpp:395
 msgctxt "ExportTab|"
 msgid ""
 "Do you want to be asked for an output file every time you choose to export?"
 msgstr "להציג שאלה לאיזה קובץ פלט לכתוב עם כל בחירה של ייצוא?"
 
 #: src/presentation/frontends/qtfrontend/exporttab.cpp:96
-#: src/presentation/frontends/qtfrontend/exporttab.cpp:395
+#: src/presentation/frontends/qtfrontend/exporttab.cpp:397
 msgctxt "ExportTab|"
 msgid "Yes"
 msgstr "כן"
 
 #: src/presentation/frontends/qtfrontend/exporttab.cpp:101
-#: src/presentation/frontends/qtfrontend/exporttab.cpp:396
+#: src/presentation/frontends/qtfrontend/exporttab.cpp:398
 msgctxt "ExportTab|"
 msgid "No"
 msgstr "לא"
 
 #: src/presentation/frontends/qtfrontend/exporttab.cpp:106
-#: src/presentation/frontends/qtfrontend/exporttab.cpp:397
+#: src/presentation/frontends/qtfrontend/exporttab.cpp:399
 msgctxt "ExportTab|"
 msgid "Set default output file:"
 msgstr "בחירת קובץ הפלט כברירת מחדל:"
 
 #: src/presentation/frontends/qtfrontend/exporttab.cpp:112
-#: src/presentation/frontends/qtfrontend/exporttab.cpp:398
+#: src/presentation/frontends/qtfrontend/exporttab.cpp:400
 msgctxt "ExportTab|"
 msgid "Browse"
 msgstr "עיון"
 
 #: src/presentation/frontends/qtfrontend/exporttab.cpp:117
-#: src/presentation/frontends/qtfrontend/exporttab.cpp:399
+#: src/presentation/frontends/qtfrontend/exporttab.cpp:401
 msgctxt "ExportTab|"
 msgid "Start encoder:"
 msgstr "הפעלת מקודד:"
 
 #: src/presentation/frontends/qtfrontend/exporttab.cpp:122
-#: src/presentation/frontends/qtfrontend/exporttab.cpp:400
+#: src/presentation/frontends/qtfrontend/exporttab.cpp:402
 msgctxt "ExportTab|"
 msgid "Stop encoder:"
 msgstr "הפסקת מקודד:"
@@ -420,16 +420,33 @@ msgstr ""
 "כרגע."
 
 #: src/presentation/frontends/qtfrontend/exporttab.cpp:380
+#, fuzzy
+#| msgctxt "ExportTab|"
+#| msgid ""
+#| "You can use <b>$FRAMERATE</b> to represent the frame rate currently in "
+#| "use in the project."
 msgctxt "ExportTab|"
-msgid "Example with mencoder (jpeg images to mpeg4 video):"
+msgid ""
+"You can use <b>$AUDIOFILE</b> to represent a WAV file with the sounds of the "
+"animation, as long as the video."
+msgstr ""
+"אפשר להשתמש ב־<b>$FRAMERATE</b> כדי לייצג את קצב התמוניות שמשמש את המיזם "
+"כרגע."
+
+#: src/presentation/frontends/qtfrontend/exporttab.cpp:382
+#, fuzzy
+#| msgctxt "ExportTab|"
+#| msgid "Example with mencoder (jpeg images to mpeg4 video):"
+msgctxt "ExportTab|"
+msgid "Example with ffmpeg (jpeg images to mpeg4 video with sound):"
 msgstr "דוגמה עם mencoder (תמונות jpeg לווידאו mpeg4):"
 
-#: src/presentation/frontends/qtfrontend/exporttab.cpp:385
+#: src/presentation/frontends/qtfrontend/exporttab.cpp:387
 msgctxt "ExportTab|"
 msgid "Name"
 msgstr "שם"
 
-#: src/presentation/frontends/qtfrontend/exporttab.cpp:385
+#: src/presentation/frontends/qtfrontend/exporttab.cpp:387
 msgctxt "ExportTab|"
 msgid "Description"
 msgstr "תיאור"
@@ -660,159 +677,159 @@ msgctxt "ImportTab|"
 msgid "External programs"
 msgstr "תוכניות חיצוניות"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:142
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:143
 msgctxt "MainWindowGUI|"
 msgid "Ready to rumble ;-)"
 msgstr "יאללה בלגן ;-)"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:351
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:513
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:352
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:514
 msgctxt "MainWindowGUI|"
 msgid "&File"
 msgstr "&קובץ"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:352
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:526
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:353
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:527
 msgctxt "MainWindowGUI|"
 msgid "&Export"
 msgstr "יי&צוא"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:353
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:1146
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:354
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:1145
 msgctxt "MainWindowGUI|"
 msgid "Open &Recent"
 msgstr "פתיחת ה&אחרונים"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:355
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:542
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:356
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:543
 msgctxt "MainWindowGUI|"
 msgid "&Edit"
 msgstr "&עריכה"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:372
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:537
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:373
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:538
 msgctxt "MainWindowGUI|"
 msgid "&Settings"
 msgstr "ה&גדרות"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:375
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:497
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:544
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:376
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:498
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:545
 msgctxt "MainWindowGUI|"
 msgid "&Help"
 msgstr "ע&זרה"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:482
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:483
 msgctxt "MainWindowGUI|"
 msgid "&New"
 msgstr "&חדש"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:483
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:484
 msgctxt "MainWindowGUI|"
 msgid "&Open"
 msgstr "&פתיחה"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:484
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:485
 msgctxt "MainWindowGUI|"
 msgid "&Save"
 msgstr "&שמירה"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:485
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:486
 msgctxt "MainWindowGUI|"
 msgid "Save &As"
 msgstr "שמירה &בשם"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:486
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:487
 msgctxt "MainWindowGUI|"
 msgid "Video"
 msgstr "וידאו"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:487
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:488
 msgctxt "MainWindowGUI|"
 msgid "Cinelerra"
 msgstr "Cinelerra"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:488
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:489
 msgctxt "MainWindowGUI|"
 msgid "&Quit"
 msgstr "י&ציאה"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:489
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:490
 msgctxt "MainWindowGUI|"
 msgid "&Undo"
 msgstr "הס&גה"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:490
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:491
 msgctxt "MainWindowGUI|"
 msgid "Re&do"
 msgstr "ביצוע מ&חדש"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:491
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:492
 msgctxt "MainWindowGUI|"
 msgid "Cu&t"
 msgstr "ג&זירה"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:492
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:493
 msgctxt "MainWindowGUI|"
 msgid "&Copy"
 msgstr "ה&עתקה"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:493
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:494
 msgctxt "MainWindowGUI|"
 msgid "&Paste"
 msgstr "ה&דבקה"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:494
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:495
 msgctxt "MainWindowGUI|"
 msgid "&Go to frame"
 msgstr "מ&עבר לתמונית"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:495
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:496
 msgctxt "MainWindowGUI|"
 msgid "&Configure Stopmotion"
 msgstr "ה&גדרת סטופמושן"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:496
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:497
 msgctxt "MainWindowGUI|"
 msgid "What's &This"
 msgstr "מה &זה"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:498
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:499
 msgctxt "MainWindowGUI|"
 msgid "&About"
 msgstr "על &אודות"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:501
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:502
 msgctxt "MainWindowGUI|"
 msgid "Frame number: "
 msgstr "מספרי תמוניות:"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:503
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:504
 msgctxt "MainWindowGUI|"
 msgid "Go to frame:"
 msgstr "מעבר לתמונית:"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:560
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:561
 msgctxt "MainWindowGUI|"
 msgid "<h4>New</h4> <p>Creates a <em>new</em> project.</p>"
 msgstr "<h4>חדש</h4> <p>יוצר מיזם <em>חדש</em>.</p>"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:565
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:566
 msgctxt "MainWindowGUI|"
 msgid "New project"
 msgstr "מיזם חדש"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:569
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:570
 msgctxt "MainWindowGUI|"
 msgid "<h4>Open</h4> <p><em>Opens</em> a Stopmotion project file.</p>"
 msgstr "<h4>פתיחה</h4> <p><em>פותח</em> קובץ מיזם של סטופמושן.</p>"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:573
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:574
 msgctxt "MainWindowGUI|"
 msgid "Open project"
 msgstr "פתיחת מיזם"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:577
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:578
 msgctxt "MainWindowGUI|"
 msgid ""
 "<h4>Save</h4> <p><em>Saves</em> the current animation as a Stopmotion "
@@ -822,12 +839,12 @@ msgstr ""
 "<h4>שמירה</h4> <p><em>שומר</em> את ההנפשה הנוכחית כקובץ מיזם של סטופמושן. "
 "<BR>אם המיזם הזה נשמר בעבר הוא יישמר אוטומטית לקובץ הקודם שנבחר.</p>"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:583
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:584
 msgctxt "MainWindowGUI|"
 msgid "Save project"
 msgstr "שמירת מיזם"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:587
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:588
 msgctxt "MainWindowGUI|"
 msgid ""
 "<h4>Save As</h4> <p><em>Saves</em> the current animation as a Stopmotion "
@@ -835,12 +852,12 @@ msgid ""
 msgstr ""
 "<h4>שמירה בשם</h4> <p><em>שומר</em> את המיזם הנוכחי כקובץ מיזם סטופמושן.</p>"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:592
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:593
 msgctxt "MainWindowGUI|"
 msgid "Save project As"
 msgstr "שמירת מיזם בשם"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:596
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:597
 msgctxt "MainWindowGUI|"
 msgid ""
 "<h4>Video</h4> <p>Exports the current project as <em>video</em>.</p>You will "
@@ -849,7 +866,7 @@ msgstr ""
 "<h4>סרטון</h4> <p>מייצא את המיזם הנוכחי כ<em>סרטון</em>.</p>יופיע אשף שינחה "
 "אותך מה לעשות."
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:603
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:604
 msgctxt "MainWindowGUI|"
 msgid ""
 "<h4>Cinerella</h4> <p>Exports the current animation as a <em>Cinerella</em> "
@@ -858,17 +875,17 @@ msgstr ""
 "<h4>Cinerella</h4> <p>מייצא את ההנפשה הנוכחית כמיזם <em>Cinerella</em>.</"
 "p>יופיע אשף שינחה אותך מה לעשות."
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:610
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:611
 msgctxt "MainWindowGUI|"
 msgid "<h4>Quit</h4> <p><em>Quits</em> the program.</p>"
 msgstr "<h4>יציאה</h4> <p><em>סוגר</em> את התוכנית.</p>"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:614
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:615
 msgctxt "MainWindowGUI|"
 msgid "Quit"
 msgstr "יציאה"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:620
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:621
 msgctxt "MainWindowGUI|"
 msgid ""
 "<h4>Undo</h4> <p><em>Undoes</em> your last operation. You can press undo "
@@ -877,12 +894,12 @@ msgstr ""
 "<h4>הסגה</h4> <p><em>מסיג</em> את הפעולה האחרונה שלך. אפשר ללחוץ על הסגה "
 "מספר פעמים כדי להסיג פעולות קודמות.</p>"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:625
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:626
 msgctxt "MainWindowGUI|"
 msgid "Undo"
 msgstr "הסגה"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:629
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:630
 msgctxt "MainWindowGUI|"
 msgid ""
 "<h4>Redo</h4> <p><em>Redoes</em> your last operation. You can press redo "
@@ -891,12 +908,12 @@ msgstr ""
 "<h4>ביצוע מחדש</h4> <p><em>מבצע מחדש</em> את הפעולה האחרונה שלך. אפשר ללחוץ "
 "על ביצוע מחדש מספר פעמים כדי לבצע מחדש כמה פעולות.</p>"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:634
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:635
 msgctxt "MainWindowGUI|"
 msgid "Redo"
 msgstr "ביצוע מחדש"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:638
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:639
 msgctxt "MainWindowGUI|"
 msgid ""
 "<h4>Cut</h4> <p><em>Cuts</em> the selected frames out of the animation and "
@@ -905,12 +922,12 @@ msgstr ""
 "<h4>גזירה</h4> <p><em>גוזר</em> את התמוניות הנבחרות מחוץ להנפשה ומוסיף אותן "
 "ללוח הגזירים כדי שאפשר יהיה להדביק אותן במקום אחר.</p>"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:643
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:644
 msgctxt "MainWindowGUI|"
 msgid "Cut"
 msgstr "גזירה"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:647
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:648
 msgctxt "MainWindowGUI|"
 msgid ""
 "<h4>Copy</h4> <p><em>Copies</em> the selected frames to the clipboard. You "
@@ -919,12 +936,12 @@ msgstr ""
 "<h4>העתקה</h4> <p><em>מעתיק</em> את התמוניות הנבחרות ללוח הגזירים. לאחר מכן "
 "אפשר להדביק אותן למקום אחר.</p>"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:652
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:653
 msgctxt "MainWindowGUI|"
 msgid "Copy"
 msgstr "העתקה"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:656
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:657
 msgctxt "MainWindowGUI|"
 msgid ""
 "<h4>Paste</h4> <p><em>Pastes</em> the frames which are currently in the "
@@ -936,12 +953,12 @@ msgstr ""
 "<p>אפשר להעתיק/לגזור תמונות מתוכניות אחרות ואז להשתמש באפשרות הזאת כדי "
 "להדביק אותן להנפשה הזאת.</p>"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:662
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:663
 msgctxt "MainWindowGUI|"
 msgid "Paste"
 msgstr "הדבקה"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:666
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:667
 msgctxt "MainWindowGUI|"
 msgid ""
 "<h4>Go to frame</h4> <p>This will bring up a popup-menu at the bottom where "
@@ -950,12 +967,12 @@ msgstr ""
 "<h4>מעבר לתמונית</h4> <p>יעלה תפריט קופץ מהתחתית בו ניתן לבחור תמונית "
 "<em>לעבור אליה</em>.</p>"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:671
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:672
 msgctxt "MainWindowGUI|"
 msgid "Go to frame"
 msgstr "מעבר לתמונית"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:675
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:676
 msgctxt "MainWindowGUI|"
 msgid ""
 "<h4>Configure Stopmotion</h4> <p>This will open a window where you can "
@@ -964,12 +981,12 @@ msgstr ""
 "<h4>הגדרת סטופמושן</h4> <p>ייפתח חלון בו ניתן <em>להגדיר</em> מגוון התקני "
 "קלט ופלט לסטופמושן.</p>"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:680
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:681
 msgctxt "MainWindowGUI|"
 msgid "Configure Stopmotion"
 msgstr "הגדרת סטופמושן"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:686
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:687
 msgctxt "MainWindowGUI|"
 msgid ""
 "<h4>What's This</h4> <p>This will give you a WhatsThis mouse cursor which "
@@ -978,24 +995,24 @@ msgstr ""
 "<h4>מה זה</h4> <p>מספק סמן „מה זה” שניתן להשתמש בו כדי להעלות מידע שימושי "
 "כמו זה למשל.</p>"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:691
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:692
 msgctxt "MainWindowGUI|"
 msgid "What's This"
 msgstr "מה זה"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:695
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:696
 msgctxt "MainWindowGUI|"
 msgid ""
 "<h4>Help</h4> <p>This button will bring up a dialog with the Stopmotion "
 "manual</p>"
 msgstr "<h4>עזרה</h4> <p>הכפתור הזה יעלה חלוניות עם המדריך של סטופמושן</p>"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:699
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:700
 msgctxt "MainWindowGUI|"
 msgid "Help"
 msgstr "עזרה"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:703
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:704
 msgctxt "MainWindowGUI|"
 msgid ""
 "<h4>About</h4> <p>This will display a small information box where you can "
@@ -1005,19 +1022,19 @@ msgstr ""
 "<h4>על אודות</h4> <p>יציג תיבת פרטים קטנה בה ניתן לקרוא פרטים כללים לרבות "
 "שמות המפתחים שמאחורי התוכנה המפוארת הזאת.</p>"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:709
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:710
 msgctxt "MainWindowGUI|"
 msgid "About"
 msgstr "על אודות"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:715
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:716
 msgctxt "MainWindowGUI|"
 msgid ""
 "<h4>Frame number</h4><p>This area displays the number of the currently "
 "selected frame</p>"
 msgstr "<h4>מספר תמונית</h4><p>האזור הזה מציג את מספר התמונית הנבחרת</p>"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:722
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:723
 msgctxt "MainWindowGUI|"
 msgid ""
 "<h4>FrameView</h4><p> In this area you can see the selected frame. You can "
@@ -1026,7 +1043,7 @@ msgstr ""
 "<h4>תצוגת תמוניות</h4><p> באזור הזה ניתן לראות את התמונית הנבחרת. אפשר גם "
 "להציג הנפשות בחלון הזה בלחיצה על כפתור <b>נגינה</b>.</p>"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:729
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:730
 msgctxt "MainWindowGUI|"
 msgid ""
 "<h4>Go to frame menu</h4> <p>Here you can specify a framenumber and the "
@@ -1035,7 +1052,7 @@ msgstr ""
 "<h4>מעבר לתפריט תמוניות</h4> <p>כאן אפשר לבחור מספר תמונית והתוכנית תקפוץ "
 "לתמונית שנבחרה</p> "
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:735
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:736
 msgctxt "MainWindowGUI|"
 msgid ""
 "<h4>Frame preferences menu</h4> <p>In this menu you can set preferences for "
@@ -1045,7 +1062,7 @@ msgstr ""
 "<h4>תפריט העדפות תמונית</h4> <p>בתפריט הזה אפשר להגדיר העדפות לתמונית."
 "תמוניות הנבחרות, כגון <b>כתוביות</b>, <b>אפקטים קוליים</b>, ועוד.</p>"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:742
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:743
 msgctxt "MainWindowGUI|"
 msgid ""
 "<h4>Tool menu</h4> <p>This is the tool menu where most of the buttons and "
@@ -1054,7 +1071,7 @@ msgstr ""
 "<h4>תפריט כלים</h4> <p>זה תפריט הכלים בו נמצאים רוב הכפתורים והווידג׳טים "
 "שיהיו נחוצים לך בזמן עבודה על הנפשות סטופמושן.</p>"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:748
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:749
 msgctxt "MainWindowGUI|"
 msgid ""
 "<h4>FrameBar</h4> <p>In this area you can see the frames and scenes in the "
@@ -1066,37 +1083,37 @@ msgstr ""
 "ולבנות את ההנפשה על ידי הזזתן במרחב.</p><p>אפשר לעבור לתמונית הבאה והקודמת "
 "עם <b>מקשי החיצים</b> או <b>ס</b> ו<b>ז</b></p> "
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:762
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:763
 msgctxt "MainWindowGUI|"
 msgid "There are unsaved changes. Do you want to save?"
 msgstr "יש שינויים שלא נשמרו, לשמור?"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:763
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:764
 msgctxt "MainWindowGUI|"
 msgid "Unsaved changes"
 msgstr "שינויים שלא נשמרו"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:797
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:798
 msgctxt "MainWindowGUI|"
 msgid "Choose project file"
 msgstr "בחירת קובץ מיזם"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:831
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:832
 msgctxt "MainWindowGUI|"
 msgid "Could not open the project"
 msgstr "לא ניתן לפתוח את המיזם"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:882
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:883
 msgctxt "MainWindowGUI|"
 msgid "Could not save the project"
 msgstr "לא ניתן לשמור את המיזם"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:890
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:891
 msgctxt "MainWindowGUI|"
 msgid "Save As"
 msgstr "שמירה בשם"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:917
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:918
 msgctxt "MainWindowGUI|"
 msgid ""
 "Cannot find any registered encoder to be used for\n"
@@ -1109,8 +1126,8 @@ msgstr ""
 "לא יתאפשר עד להגדרת המקודד לשימוש. להגדיר\n"
 "אותו כעת?"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:921
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:970
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:922
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:969
 msgctxt "MainWindowGUI|"
 msgid "Warning"
 msgstr "אזהרה"
@@ -1120,7 +1137,7 @@ msgctxt "MainWindowGUI|"
 msgid "Export to video file"
 msgstr "ייצוא לקובץ וידאו"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:968
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:967
 msgctxt "MainWindowGUI|"
 msgid ""
 "The registered encoder is not valid. Do you want\n"
@@ -1129,7 +1146,7 @@ msgstr ""
 "המקודד הרשום לא תקף. אולי כדאי לבדוק\n"
 "את ההגדרות שלך בתפריט ההעדפות?"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:983
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:982
 msgctxt "MainWindowGUI|"
 msgid "Export to file"
 msgstr "ייצוא לקובץ"
@@ -1170,42 +1187,42 @@ msgctxt "PreferencesMenu|"
 msgid "Video &Device"
 msgstr "ה&תקן וידאו"
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:75
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:78
 msgctxt "QtFrontend|"
 msgid "Please wait..."
 msgstr "נא להמתין…"
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:78
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:81
 msgctxt "QtFrontend|"
 msgid "Connecting camera..."
 msgstr "מתבצע חיבור למצלמה…"
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:81
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:84
 msgctxt "QtFrontend|"
 msgid "Importing frames from disk"
 msgstr "תמוניות מיובאות לכונן"
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:84
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:87
 msgctxt "QtFrontend|"
 msgid "Exporting..."
 msgstr "מתבצע ייצוא…"
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:87
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:90
 msgctxt "QtFrontend|"
 msgid "Restoring project..."
 msgstr "המיזם משוחזר…"
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:90
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:93
 msgctxt "QtFrontend|"
 msgid "Saving scenes to disk..."
 msgstr "הסצנות נשמרות לכונן…"
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:94
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:97
 msgctxt "QtFrontend|"
 msgid "Cancel"
 msgstr "ביטול"
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:184
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:187
 #, qt-format
 msgctxt "QtFrontend|"
 msgid ""
@@ -1213,85 +1230,81 @@ msgid ""
 "Do you want to continue?"
 msgstr "נראה שהקובץ %1 פגום, התוכן שלו יאבד עקב המשך בתהליך. להמשיך?"
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:185
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:188
 msgctxt "QtFrontend|"
 msgid "Lose corrupt file"
 msgstr "אובדן קובץ פגום"
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:246
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:251
+#, fuzzy
+#| msgctxt "MainWindowGUI|"
+#| msgid "Export to video file"
+msgctxt "QtFrontend|"
+msgid "Exports to H.264 video with sound"
+msgstr "ייצוא לקובץ וידאו"
+
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:259
+#, fuzzy
+#| msgctxt "MainWindowGUI|"
+#| msgid "Export to video file"
+msgctxt "QtFrontend|"
+msgid "Exports to MPEG-4 video with sound"
+msgstr "ייצוא לקובץ וידאו"
+
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:286
 msgctxt "QtFrontend|"
 msgid "vgrabbj"
 msgstr "vgrabbj"
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:248
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:288
 msgctxt "QtFrontend|"
 msgid "The simplest setting. Fairly slow"
 msgstr "ההגדרה הפשוטה ביותר. יחסית איטית."
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:255
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:295
 msgctxt "QtFrontend|"
 msgid "vgrabbj VGA daemon"
 msgstr "סוכן VGA של vgrabbj"
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:257
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:297
 msgctxt "QtFrontend|"
 msgid "Starts vgrabbj as a daemon. Pretty fast."
 msgstr "הפעלת vgrabbj כסוכן. די מהיר."
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:265
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:305
 msgctxt "QtFrontend|"
 msgid "uvccapture"
 msgstr "uvccapture"
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:267
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:307
 msgctxt "QtFrontend|"
 msgid "Grabbing from V4L2 devices"
 msgstr "לכידה מהתקני V4L2"
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:274
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:314
 msgctxt "QtFrontend|"
 msgid "videodog singleshot"
 msgstr "videodog singleshot"
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:276
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:316
 msgctxt "QtFrontend|"
 msgid "Videodog."
 msgstr "Videodog."
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:283
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:323
 msgctxt "QtFrontend|"
 msgid "dvgrab"
 msgstr "dvgrab"
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:285
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:325
 msgctxt "QtFrontend|"
 msgid "Grabbing from DV-cam."
 msgstr "לכידה ממצלמת DV."
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:301
-msgctxt "QtFrontend|"
-msgid "Exports from jpeg images to mpeg1 video"
-msgstr "ייצוא מתמונות jpeg לסרטון mpeg1"
-
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:310
-msgctxt "QtFrontend|"
-msgid "Exports from jpeg images to mpeg2 video"
-msgstr "ייצוא מתמונות jpeg לסרטון mpeg2"
-
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:319
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:328
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:336
-msgctxt "QtFrontend|"
-msgid "Exports from jpeg images to mpeg4 video"
-msgstr "ייצוא מתמונות jpeg לסרטון mpeg4"
-
 #: src/presentation/frontends/qtfrontend/qtfrontend.cpp:349
-#, fuzzy
-#| msgctxt "QtFrontend|"
-#| msgid "Only JPeg image files can be added to the animation"
 msgctxt "QtFrontend|"
 msgid "Only JPEG image files can be added to the animation"
-msgstr "להנפשה אפשר להוסיף תמונות JPeg בלבד"
+msgstr "להנפשה אפשר להוסיף תמונות JPEG בלבד"
 
 #: src/presentation/frontends/qtfrontend/qtfrontend.cpp:349
 msgctxt "QtFrontend|"
@@ -1405,7 +1418,7 @@ msgctxt "QtFrontend|"
 msgid "Warning"
 msgstr "אזהרה"
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:445
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:486
 msgctxt "QtFrontend|"
 msgid ""
 "A newer version of the preferences file with few more default\n"
@@ -1416,26 +1429,20 @@ msgstr ""
 "מחדל. להשתמש בה? (קובץ ההעדפות הישן שלך\n"
 " יישמר תחת ‎~/.stopmotion/preferences.xml.OLD)"
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:453
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:494
 msgctxt "QtFrontend|"
 msgid "Question"
 msgstr "שאלה"
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:453
-#, fuzzy
-#| msgctxt "PreferencesMenu|"
-#| msgid "Preferences Menu"
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:494
 msgctxt "QtFrontend|"
 msgid "Use New Preferences"
-msgstr "תפריט העדפות"
+msgstr "להשתמש בהעדפות החדשות"
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:454
-#, fuzzy
-#| msgctxt "PreferencesMenu|"
-#| msgid "Preferences Menu"
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:495
 msgctxt "QtFrontend|"
 msgid "Keep Old Preferences"
-msgstr "תפריט העדפות"
+msgstr "להשאיר את ההעדפות הישנות"
 
 #: src/presentation/frontends/qtfrontend/toolsmenu.cpp:192
 msgctxt "ToolsMenu|"
@@ -1634,6 +1641,26 @@ msgctxt "ToolsMenu|"
 msgid "Notice"
 msgstr "הודעה"
 
+#: src/presentation/frontends/qtfrontend/videofiledialog.cpp:17
+msgctxt "VideoFileDialog|"
+msgid "MP4 video (*.mp4)"
+msgstr ""
+
+#: src/presentation/frontends/qtfrontend/videofiledialog.cpp:18
+msgctxt "VideoFileDialog|"
+msgid "Matroska video (*.mkv)"
+msgstr ""
+
+#: src/presentation/frontends/qtfrontend/videofiledialog.cpp:19
+msgctxt "VideoFileDialog|"
+msgid "AVI video (*.avi)"
+msgstr ""
+
+#: src/presentation/frontends/qtfrontend/videofiledialog.cpp:20
+msgctxt "VideoFileDialog|"
+msgid "All files (*)"
+msgstr ""
+
 #: src/technical/grabber/gphotograbber.cpp:147
 msgctxt "GPhotoGrabber|"
 msgid ""
@@ -1644,6 +1671,18 @@ msgstr "לא ניתן לקרוא את התמונה. נא להגדיר את המ�
 msgctxt "GPhotoGrabber|"
 msgid "The photo could not be stored."
 msgstr "לא ניתן לאחסן את התמונה."
+
+#~ msgctxt "QtFrontend|"
+#~ msgid "Exports from jpeg images to mpeg1 video"
+#~ msgstr "ייצוא מתמונות jpeg לסרטון mpeg1"
+
+#~ msgctxt "QtFrontend|"
+#~ msgid "Exports from jpeg images to mpeg2 video"
+#~ msgstr "ייצוא מתמונות jpeg לסרטון mpeg2"
+
+#~ msgctxt "QtFrontend|"
+#~ msgid "Exports from jpeg images to mpeg4 video"
+#~ msgstr "ייצוא מתמונות jpeg לסרטון mpeg4"
 
 #~ msgctxt "LanguageHandler|"
 #~ msgid "English"

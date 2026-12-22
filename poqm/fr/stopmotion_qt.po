@@ -327,19 +327,19 @@ msgid "device"
 msgstr "périphérique"
 
 #: src/presentation/frontends/qtfrontend/exporttab.cpp:73
-#: src/presentation/frontends/qtfrontend/exporttab.cpp:388
+#: src/presentation/frontends/qtfrontend/exporttab.cpp:390
 msgctxt "ExportTab|"
 msgid "&Add"
 msgstr "&Ajouter"
 
 #: src/presentation/frontends/qtfrontend/exporttab.cpp:77
-#: src/presentation/frontends/qtfrontend/exporttab.cpp:389
+#: src/presentation/frontends/qtfrontend/exporttab.cpp:391
 msgctxt "ExportTab|"
 msgid "&Remove"
 msgstr "Supp&rimer"
 
 #: src/presentation/frontends/qtfrontend/exporttab.cpp:80
-#: src/presentation/frontends/qtfrontend/exporttab.cpp:390
+#: src/presentation/frontends/qtfrontend/exporttab.cpp:392
 msgctxt "ExportTab|"
 msgid "&Edit"
 msgstr "&Édition"
@@ -350,7 +350,7 @@ msgid "Encoder settings"
 msgstr "Configuration de l'encodeur"
 
 #: src/presentation/frontends/qtfrontend/exporttab.cpp:94
-#: src/presentation/frontends/qtfrontend/exporttab.cpp:393
+#: src/presentation/frontends/qtfrontend/exporttab.cpp:395
 msgctxt "ExportTab|"
 msgid ""
 "Do you want to be asked for an output file every time you choose to export?"
@@ -359,37 +359,37 @@ msgstr ""
 "chaque fois que vous sélectionnez une exportation ?"
 
 #: src/presentation/frontends/qtfrontend/exporttab.cpp:96
-#: src/presentation/frontends/qtfrontend/exporttab.cpp:395
+#: src/presentation/frontends/qtfrontend/exporttab.cpp:397
 msgctxt "ExportTab|"
 msgid "Yes"
 msgstr "Oui"
 
 #: src/presentation/frontends/qtfrontend/exporttab.cpp:101
-#: src/presentation/frontends/qtfrontend/exporttab.cpp:396
+#: src/presentation/frontends/qtfrontend/exporttab.cpp:398
 msgctxt "ExportTab|"
 msgid "No"
 msgstr "Non"
 
 #: src/presentation/frontends/qtfrontend/exporttab.cpp:106
-#: src/presentation/frontends/qtfrontend/exporttab.cpp:397
+#: src/presentation/frontends/qtfrontend/exporttab.cpp:399
 msgctxt "ExportTab|"
 msgid "Set default output file:"
 msgstr "Définir le fichier de sortie par défaut :"
 
 #: src/presentation/frontends/qtfrontend/exporttab.cpp:112
-#: src/presentation/frontends/qtfrontend/exporttab.cpp:398
+#: src/presentation/frontends/qtfrontend/exporttab.cpp:400
 msgctxt "ExportTab|"
 msgid "Browse"
 msgstr "Naviguer"
 
 #: src/presentation/frontends/qtfrontend/exporttab.cpp:117
-#: src/presentation/frontends/qtfrontend/exporttab.cpp:399
+#: src/presentation/frontends/qtfrontend/exporttab.cpp:401
 msgctxt "ExportTab|"
 msgid "Start encoder:"
 msgstr "Démarrer l'encodeur :"
 
 #: src/presentation/frontends/qtfrontend/exporttab.cpp:122
-#: src/presentation/frontends/qtfrontend/exporttab.cpp:400
+#: src/presentation/frontends/qtfrontend/exporttab.cpp:402
 msgctxt "ExportTab|"
 msgid "Stop encoder:"
 msgstr "Arrêter l'encodeur :"
@@ -428,16 +428,33 @@ msgstr ""
 "de actuellement utilisée par le projet."
 
 #: src/presentation/frontends/qtfrontend/exporttab.cpp:380
+#, fuzzy
+#| msgctxt "ExportTab|"
+#| msgid ""
+#| "You can use <b>$FRAMERATE</b> to represent the frame rate currently in "
+#| "use in the project."
 msgctxt "ExportTab|"
-msgid "Example with mencoder (jpeg images to mpeg4 video):"
+msgid ""
+"You can use <b>$AUDIOFILE</b> to represent a WAV file with the sounds of the "
+"animation, as long as the video."
+msgstr ""
+"Vous pouvez utiliser <b>$FRAMERATE</b> pour afficher la fréquence d'images "
+"de actuellement utilisée par le projet."
+
+#: src/presentation/frontends/qtfrontend/exporttab.cpp:382
+#, fuzzy
+#| msgctxt "ExportTab|"
+#| msgid "Example with mencoder (jpeg images to mpeg4 video):"
+msgctxt "ExportTab|"
+msgid "Example with ffmpeg (jpeg images to mpeg4 video with sound):"
 msgstr "Exemple avec mencoder (images « jpeg » vers une vidéo « mpeg4 »)"
 
-#: src/presentation/frontends/qtfrontend/exporttab.cpp:385
+#: src/presentation/frontends/qtfrontend/exporttab.cpp:387
 msgctxt "ExportTab|"
 msgid "Name"
 msgstr "Nom"
 
-#: src/presentation/frontends/qtfrontend/exporttab.cpp:385
+#: src/presentation/frontends/qtfrontend/exporttab.cpp:387
 msgctxt "ExportTab|"
 msgid "Description"
 msgstr "Description"
@@ -672,159 +689,159 @@ msgctxt "ImportTab|"
 msgid "External programs"
 msgstr ""
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:142
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:143
 msgctxt "MainWindowGUI|"
 msgid "Ready to rumble ;-)"
 msgstr "Prêt à l'action ;-)"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:351
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:513
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:352
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:514
 msgctxt "MainWindowGUI|"
 msgid "&File"
 msgstr "&Fichier"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:352
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:526
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:353
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:527
 msgctxt "MainWindowGUI|"
 msgid "&Export"
 msgstr "&Exporter"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:353
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:1146
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:354
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:1145
 msgctxt "MainWindowGUI|"
 msgid "Open &Recent"
 msgstr "Ouvrir un document &récent"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:355
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:542
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:356
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:543
 msgctxt "MainWindowGUI|"
 msgid "&Edit"
 msgstr "&Édition"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:372
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:537
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:373
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:538
 msgctxt "MainWindowGUI|"
 msgid "&Settings"
 msgstr "&Configuration"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:375
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:497
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:544
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:376
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:498
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:545
 msgctxt "MainWindowGUI|"
 msgid "&Help"
 msgstr "&Aide"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:482
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:483
 msgctxt "MainWindowGUI|"
 msgid "&New"
 msgstr "&Nouveau"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:483
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:484
 msgctxt "MainWindowGUI|"
 msgid "&Open"
 msgstr "&Ouvrir"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:484
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:485
 msgctxt "MainWindowGUI|"
 msgid "&Save"
 msgstr "Enregi&strer"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:485
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:486
 msgctxt "MainWindowGUI|"
 msgid "Save &As"
 msgstr "Enregistrer &sous"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:486
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:487
 msgctxt "MainWindowGUI|"
 msgid "Video"
 msgstr "Vidéo"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:487
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:488
 msgctxt "MainWindowGUI|"
 msgid "Cinelerra"
 msgstr "Cinerella"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:488
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:489
 msgctxt "MainWindowGUI|"
 msgid "&Quit"
 msgstr "&Quitter"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:489
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:490
 msgctxt "MainWindowGUI|"
 msgid "&Undo"
 msgstr "Ann&uler"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:490
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:491
 msgctxt "MainWindowGUI|"
 msgid "Re&do"
 msgstr "Re&faire"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:491
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:492
 msgctxt "MainWindowGUI|"
 msgid "Cu&t"
 msgstr "Cou&per"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:492
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:493
 msgctxt "MainWindowGUI|"
 msgid "&Copy"
 msgstr "&Copier"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:493
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:494
 msgctxt "MainWindowGUI|"
 msgid "&Paste"
 msgstr "Co&ller"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:494
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:495
 msgctxt "MainWindowGUI|"
 msgid "&Go to frame"
 msgstr "&Aller à la trame"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:495
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:496
 msgctxt "MainWindowGUI|"
 msgid "&Configure Stopmotion"
 msgstr "&Configurer Stopmotion"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:496
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:497
 msgctxt "MainWindowGUI|"
 msgid "What's &This"
 msgstr "Qu'es&t-ce que c'est ?"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:498
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:499
 msgctxt "MainWindowGUI|"
 msgid "&About"
 msgstr "&À propos"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:501
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:502
 msgctxt "MainWindowGUI|"
 msgid "Frame number: "
 msgstr "Numéro de trame :"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:503
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:504
 msgctxt "MainWindowGUI|"
 msgid "Go to frame:"
 msgstr "Aller à la trame :"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:560
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:561
 msgctxt "MainWindowGUI|"
 msgid "<h4>New</h4> <p>Creates a <em>new</em> project.</p>"
 msgstr "<h4>Nouveau</h4> <p>Créé un <em>nouveau</em> projet.</p>"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:565
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:566
 msgctxt "MainWindowGUI|"
 msgid "New project"
 msgstr "Nouveau projet"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:569
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:570
 msgctxt "MainWindowGUI|"
 msgid "<h4>Open</h4> <p><em>Opens</em> a Stopmotion project file.</p>"
 msgstr "<h4>Ouvrir</h4> <p><em>Ouvre</em> un fichier de projet Stopmotion.</p>"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:573
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:574
 msgctxt "MainWindowGUI|"
 msgid "Open project"
 msgstr "Ouvrir un projet"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:577
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:578
 msgctxt "MainWindowGUI|"
 msgid ""
 "<h4>Save</h4> <p><em>Saves</em> the current animation as a Stopmotion "
@@ -836,12 +853,12 @@ msgstr ""
 "auparavant, il sera automatiquement enregistré dans le fichier précédemment "
 "sélectionné.</p>"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:583
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:584
 msgctxt "MainWindowGUI|"
 msgid "Save project"
 msgstr "Enregistrer un projet"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:587
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:588
 msgctxt "MainWindowGUI|"
 msgid ""
 "<h4>Save As</h4> <p><em>Saves</em> the current animation as a Stopmotion "
@@ -850,12 +867,12 @@ msgstr ""
 "<h4>Enregistrer sous</h4> <p><em>Enregistre</em> l'animation courante comme "
 "un fichier de projet Stopmotion.</p>"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:592
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:593
 msgctxt "MainWindowGUI|"
 msgid "Save project As"
 msgstr "Enregistrer le projet sous"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:596
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:597
 msgctxt "MainWindowGUI|"
 msgid ""
 "<h4>Video</h4> <p>Exports the current project as <em>video</em>.</p>You will "
@@ -864,7 +881,7 @@ msgstr ""
 "<h4>Vidéo</h4> <p>Exporte le projet courant comme une <em>vidéo</em>.</p>Un "
 "assistant vous sera proposé pour vous guider."
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:603
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:604
 msgctxt "MainWindowGUI|"
 msgid ""
 "<h4>Cinerella</h4> <p>Exports the current animation as a <em>Cinerella</em> "
@@ -873,17 +890,17 @@ msgstr ""
 "<h4>Cinerella</h4> <p>Exporte l'animation actuelle comme un projet "
 "<em>Cinerella</em>.</p>Un assistant vous sera présenté pour vous guider."
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:610
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:611
 msgctxt "MainWindowGUI|"
 msgid "<h4>Quit</h4> <p><em>Quits</em> the program.</p>"
 msgstr "<h4>Fermer</h4> <p><em>Ferme</em> le programme.</p>"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:614
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:615
 msgctxt "MainWindowGUI|"
 msgid "Quit"
 msgstr "Quitter"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:620
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:621
 msgctxt "MainWindowGUI|"
 msgid ""
 "<h4>Undo</h4> <p><em>Undoes</em> your last operation. You can press undo "
@@ -892,12 +909,12 @@ msgstr ""
 "<h4>Annuler</h4> <p><em>Annule</em> votre dernière opération. Vous pouvez "
 "appuyer plusieurs fois pour annuler les opérations précédentes.</p>"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:625
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:626
 msgctxt "MainWindowGUI|"
 msgid "Undo"
 msgstr "Annuler"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:629
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:630
 msgctxt "MainWindowGUI|"
 msgid ""
 "<h4>Redo</h4> <p><em>Redoes</em> your last operation. You can press redo "
@@ -906,12 +923,12 @@ msgstr ""
 "<h4>Répéter</h4> <p><em>Répète</em> votre dernière opération. Vous pouvez "
 "appuyer sur « Répéter » plusieurs fois pour refaire plusieurs opérations.</p>"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:634
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:635
 msgctxt "MainWindowGUI|"
 msgid "Redo"
 msgstr "Refaire"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:638
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:639
 msgctxt "MainWindowGUI|"
 msgid ""
 "<h4>Cut</h4> <p><em>Cuts</em> the selected frames out of the animation and "
@@ -921,12 +938,12 @@ msgstr ""
 "l'animation et les ajoute dans le presse-papier. Ainsi, vous pourrez les "
 "coller ailleurs.</p>"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:643
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:644
 msgctxt "MainWindowGUI|"
 msgid "Cut"
 msgstr "Couper"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:647
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:648
 msgctxt "MainWindowGUI|"
 msgid ""
 "<h4>Copy</h4> <p><em>Copies</em> the selected frames to the clipboard. You "
@@ -935,12 +952,12 @@ msgstr ""
 "<h4>Copier</h4> <p><em>Copies</em> les trames sélectionnées dans le presse-"
 "papier. Vous pouvez ensuite les coller à un autre emplacement.</p>"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:652
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:653
 msgctxt "MainWindowGUI|"
 msgid "Copy"
 msgstr "Copier"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:656
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:657
 msgctxt "MainWindowGUI|"
 msgid ""
 "<h4>Paste</h4> <p><em>Pastes</em> the frames which are currently in the "
@@ -953,12 +970,12 @@ msgstr ""
 "couper des images à partir d'autres programmes et ensuite, utiliser cette "
 "option pour les coller dans cette animation.</p>"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:662
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:663
 msgctxt "MainWindowGUI|"
 msgid "Paste"
 msgstr "Coller"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:666
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:667
 msgctxt "MainWindowGUI|"
 msgid ""
 "<h4>Go to frame</h4> <p>This will bring up a popup-menu at the bottom where "
@@ -967,12 +984,12 @@ msgstr ""
 "<h4>Aller à la trame</h4> <p>Ceci vous présentera un menu contextuel dans "
 "lequel vous pourrez sélectionner la trame vers <em>laquelle aller</em>.</p>"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:671
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:672
 msgctxt "MainWindowGUI|"
 msgid "Go to frame"
 msgstr "Aller à la trame"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:675
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:676
 msgctxt "MainWindowGUI|"
 msgid ""
 "<h4>Configure Stopmotion</h4> <p>This will open a window where you can "
@@ -982,12 +999,12 @@ msgstr ""
 "vous pourrez <em>configurer</em> Stopmotion avec divers périphériques "
 "d'entrée et de sortie.</p>"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:680
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:681
 msgctxt "MainWindowGUI|"
 msgid "Configure Stopmotion"
 msgstr "Configurer Stopmotion"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:686
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:687
 msgctxt "MainWindowGUI|"
 msgid ""
 "<h4>What's This</h4> <p>This will give you a WhatsThis mouse cursor which "
@@ -997,12 +1014,12 @@ msgstr ""
 "type « Qu'est ce que ceci ? », afin de vous apporter des informations utiles "
 "comme celle-ci.</p>"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:691
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:692
 msgctxt "MainWindowGUI|"
 msgid "What's This"
 msgstr "Qu'est-ce que c'est"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:695
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:696
 msgctxt "MainWindowGUI|"
 msgid ""
 "<h4>Help</h4> <p>This button will bring up a dialog with the Stopmotion "
@@ -1011,12 +1028,12 @@ msgstr ""
 "<h4>Aide</h4> <p>Ce bouton fera apparaitre une boite de dialogue avec le "
 "manuel de Stopmotion.</p>"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:699
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:700
 msgctxt "MainWindowGUI|"
 msgid "Help"
 msgstr "Aide"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:703
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:704
 msgctxt "MainWindowGUI|"
 msgid ""
 "<h4>About</h4> <p>This will display a small information box where you can "
@@ -1027,12 +1044,12 @@ msgstr ""
 "laquelle vous pourrez lire des informations générales, mais aussi, les noms "
 "de développeurs, auteurs de cet excellent logiciel.</p>"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:709
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:710
 msgctxt "MainWindowGUI|"
 msgid "About"
 msgstr "À propos"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:715
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:716
 msgctxt "MainWindowGUI|"
 msgid ""
 "<h4>Frame number</h4><p>This area displays the number of the currently "
@@ -1041,7 +1058,7 @@ msgstr ""
 "<h4>Numéro de trame</h4><p>Cette zone affiche le numéro de la trame "
 "actuellement sélectionnée.</p>"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:722
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:723
 msgctxt "MainWindowGUI|"
 msgid ""
 "<h4>FrameView</h4><p> In this area you can see the selected frame. You can "
@@ -1051,7 +1068,7 @@ msgstr ""
 "sélectionnée. Vous pouvez aussi lire les animations dans cette fenêtre en "
 "appuyant sur le bouton <b>Lire</b>.</p>"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:729
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:730
 msgctxt "MainWindowGUI|"
 msgid ""
 "<h4>Go to frame menu</h4> <p>Here you can specify a framenumber and the "
@@ -1060,7 +1077,7 @@ msgstr ""
 "<h4>Aller au menu de trames</h4> <p>Ici, vous pouvez spécifier un numéro de "
 "trame et le programme se positionnera directement dessus.</p> "
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:735
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:736
 msgctxt "MainWindowGUI|"
 msgid ""
 "<h4>Frame preferences menu</h4> <p>In this menu you can set preferences for "
@@ -1071,7 +1088,7 @@ msgstr ""
 "les préférences pour la ou les trames sélectionnées, telles que les <b>sous-"
 "titres</b>, les <b>effets sonores</b>, etc.</p>"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:742
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:743
 msgctxt "MainWindowGUI|"
 msgid ""
 "<h4>Tool menu</h4> <p>This is the tool menu where most of the buttons and "
@@ -1081,7 +1098,7 @@ msgstr ""
 "la plupart des boutons et composants graphiques dont vous avez besoin lors "
 "de travaux sur des animations image par image.</p>"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:748
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:749
 msgctxt "MainWindowGUI|"
 msgid ""
 "<h4>FrameBar</h4> <p>In this area you can see the frames and scenes in the "
@@ -1094,38 +1111,38 @@ msgstr ""
 "parmi elles.</p><p>Vous pouvez inverser les trames suivante et précédente "
 "par utilisation des <b>boutons de flèches</b> ou <b>x</b> et <b>z</b>.</p> "
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:762
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:763
 msgctxt "MainWindowGUI|"
 msgid "There are unsaved changes. Do you want to save?"
 msgstr ""
 "Il y a des modifications non enregistrées Voulez-vous les enregistrer ?"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:763
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:764
 msgctxt "MainWindowGUI|"
 msgid "Unsaved changes"
 msgstr "Modifications non enregistrées"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:797
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:798
 msgctxt "MainWindowGUI|"
 msgid "Choose project file"
 msgstr "Sélectionner un fichier de projet"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:831
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:832
 msgctxt "MainWindowGUI|"
 msgid "Could not open the project"
 msgstr "Impossible d'ouvrir le projet"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:882
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:883
 msgctxt "MainWindowGUI|"
 msgid "Could not save the project"
 msgstr "Impossible d'enregistrer le projet"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:890
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:891
 msgctxt "MainWindowGUI|"
 msgid "Save As"
 msgstr "Enregistrer sous"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:917
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:918
 msgctxt "MainWindowGUI|"
 msgid ""
 "Cannot find any registered encoder to be used for\n"
@@ -1138,8 +1155,8 @@ msgstr ""
 "« Préférences ». L'exportation de vidéo ne sera possible que si vous\n"
 "définissez l'encodeur à utiliser. Voulez-vous le définir maintenant ?"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:921
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:970
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:922
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:969
 msgctxt "MainWindowGUI|"
 msgid "Warning"
 msgstr "Avertissement"
@@ -1149,7 +1166,7 @@ msgctxt "MainWindowGUI|"
 msgid "Export to video file"
 msgstr "Exporter dans un fichier vidéo"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:968
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:967
 msgctxt "MainWindowGUI|"
 msgid ""
 "The registered encoder is not valid. Do you want\n"
@@ -1158,7 +1175,7 @@ msgstr ""
 "L'encodeur enregistré est non valable. Voulez-vous\n"
 "vraiment vérifier vos paramètres dans le menu de préférences ?"
 
-#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:983
+#: src/presentation/frontends/qtfrontend/mainwindowgui.cpp:982
 msgctxt "MainWindowGUI|"
 msgid "Export to file"
 msgstr "Exporter dans un fichier"
@@ -1199,42 +1216,42 @@ msgctxt "PreferencesMenu|"
 msgid "Video &Device"
 msgstr "Périphérique vi&déo"
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:75
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:78
 msgctxt "QtFrontend|"
 msgid "Please wait..."
 msgstr "Veuillez patienter..."
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:78
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:81
 msgctxt "QtFrontend|"
 msgid "Connecting camera..."
 msgstr "Connexion en cours à la caméra..."
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:81
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:84
 msgctxt "QtFrontend|"
 msgid "Importing frames from disk"
 msgstr "Importation en cours de trames à partir du disque"
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:84
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:87
 msgctxt "QtFrontend|"
 msgid "Exporting..."
 msgstr "Exportation..."
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:87
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:90
 msgctxt "QtFrontend|"
 msgid "Restoring project..."
 msgstr "Restauration en cours du projet..."
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:90
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:93
 msgctxt "QtFrontend|"
 msgid "Saving scenes to disk..."
 msgstr "Enregistrement en cours des scènes vers le disque..."
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:94
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:97
 msgctxt "QtFrontend|"
 msgid "Cancel"
 msgstr "Annuler"
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:184
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:187
 #, qt-format
 msgctxt "QtFrontend|"
 msgid ""
@@ -1244,77 +1261,76 @@ msgstr ""
 "Le fichier %1 semble être corrompu. Son contenu sera perdu si vous "
 "continuez. Voulez-vous vraiment continuer ?"
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:185
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:188
 msgctxt "QtFrontend|"
 msgid "Lose corrupt file"
 msgstr "Abandonner le fichier corrompu"
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:246
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:251
+#, fuzzy
+#| msgctxt "MainWindowGUI|"
+#| msgid "Export to video file"
+msgctxt "QtFrontend|"
+msgid "Exports to H.264 video with sound"
+msgstr "Exporter dans un fichier vidéo"
+
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:259
+#, fuzzy
+#| msgctxt "MainWindowGUI|"
+#| msgid "Export to video file"
+msgctxt "QtFrontend|"
+msgid "Exports to MPEG-4 video with sound"
+msgstr "Exporter dans un fichier vidéo"
+
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:286
 msgctxt "QtFrontend|"
 msgid "vgrabbj"
 msgstr "vgrabbj"
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:248
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:288
 msgctxt "QtFrontend|"
 msgid "The simplest setting. Fairly slow"
 msgstr "La configuration la plus simple. Plutôt lente."
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:255
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:295
 msgctxt "QtFrontend|"
 msgid "vgrabbj VGA daemon"
 msgstr "Démon « vgrabbj VGA »"
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:257
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:297
 msgctxt "QtFrontend|"
 msgid "Starts vgrabbj as a daemon. Pretty fast."
 msgstr "Démarre vgrabbj comme un démon. Plutôt rapide."
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:265
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:305
 msgctxt "QtFrontend|"
 msgid "uvccapture"
 msgstr "uvccapture"
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:267
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:307
 msgctxt "QtFrontend|"
 msgid "Grabbing from V4L2 devices"
 msgstr "Transfert à partir de périphériques « V4L2 »"
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:274
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:314
 msgctxt "QtFrontend|"
 msgid "videodog singleshot"
 msgstr "Prise unique « videodog »"
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:276
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:316
 msgctxt "QtFrontend|"
 msgid "Videodog."
 msgstr "Videodog."
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:283
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:323
 msgctxt "QtFrontend|"
 msgid "dvgrab"
 msgstr "dvgrab"
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:285
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:325
 msgctxt "QtFrontend|"
 msgid "Grabbing from DV-cam."
 msgstr "Transfert à partir de la caméra « DV »"
-
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:301
-msgctxt "QtFrontend|"
-msgid "Exports from jpeg images to mpeg1 video"
-msgstr "Exporte des images « jpeg » vers une vidéo « mpeg1 »"
-
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:310
-msgctxt "QtFrontend|"
-msgid "Exports from jpeg images to mpeg2 video"
-msgstr "Exporte des images « jpeg » vers une vidéo « mpeg2 »"
-
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:319
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:328
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:336
-msgctxt "QtFrontend|"
-msgid "Exports from jpeg images to mpeg4 video"
-msgstr "Exporte des images « jpeg » vers une vidéo « mpeg4 »"
 
 #: src/presentation/frontends/qtfrontend/qtfrontend.cpp:349
 #, fuzzy
@@ -1443,7 +1459,7 @@ msgctxt "QtFrontend|"
 msgid "Warning"
 msgstr "Avertissement"
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:445
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:486
 msgctxt "QtFrontend|"
 msgid ""
 "A newer version of the preferences file with few more default\n"
@@ -1455,12 +1471,12 @@ msgstr ""
 "préférences\n"
 "seront enregistrées dans « ~/.stopmotion/preferences.xml.OLD »)."
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:453
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:494
 msgctxt "QtFrontend|"
 msgid "Question"
 msgstr "Question"
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:453
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:494
 #, fuzzy
 #| msgctxt "PreferencesMenu|"
 #| msgid "Preferences Menu"
@@ -1468,7 +1484,7 @@ msgctxt "QtFrontend|"
 msgid "Use New Preferences"
 msgstr "Menu « Préférences »"
 
-#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:454
+#: src/presentation/frontends/qtfrontend/qtfrontend.cpp:495
 #, fuzzy
 #| msgctxt "PreferencesMenu|"
 #| msgid "Preferences Menu"
@@ -1683,6 +1699,26 @@ msgctxt "ToolsMenu|"
 msgid "Notice"
 msgstr "Remarque"
 
+#: src/presentation/frontends/qtfrontend/videofiledialog.cpp:17
+msgctxt "VideoFileDialog|"
+msgid "MP4 video (*.mp4)"
+msgstr ""
+
+#: src/presentation/frontends/qtfrontend/videofiledialog.cpp:18
+msgctxt "VideoFileDialog|"
+msgid "Matroska video (*.mkv)"
+msgstr ""
+
+#: src/presentation/frontends/qtfrontend/videofiledialog.cpp:19
+msgctxt "VideoFileDialog|"
+msgid "AVI video (*.avi)"
+msgstr ""
+
+#: src/presentation/frontends/qtfrontend/videofiledialog.cpp:20
+msgctxt "VideoFileDialog|"
+msgid "All files (*)"
+msgstr ""
+
 #: src/technical/grabber/gphotograbber.cpp:147
 msgctxt "GPhotoGrabber|"
 msgid ""
@@ -1696,6 +1732,18 @@ msgstr ""
 msgctxt "GPhotoGrabber|"
 msgid "The photo could not be stored."
 msgstr "Le fichier %1 ne peut être ouvert."
+
+#~ msgctxt "QtFrontend|"
+#~ msgid "Exports from jpeg images to mpeg1 video"
+#~ msgstr "Exporte des images « jpeg » vers une vidéo « mpeg1 »"
+
+#~ msgctxt "QtFrontend|"
+#~ msgid "Exports from jpeg images to mpeg2 video"
+#~ msgstr "Exporte des images « jpeg » vers une vidéo « mpeg2 »"
+
+#~ msgctxt "QtFrontend|"
+#~ msgid "Exports from jpeg images to mpeg4 video"
+#~ msgstr "Exporte des images « jpeg » vers une vidéo « mpeg4 »"
 
 #~ msgctxt "LanguageHandler|"
 #~ msgid "English"
