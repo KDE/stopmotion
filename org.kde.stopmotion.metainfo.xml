@@ -18,6 +18,7 @@ SPDX-License-Identifier: CC0-1.0
   <name xml:lang="he">סטופמושן</name>
   <name xml:lang="it">Stopmotion</name>
   <name xml:lang="ka">Stopmotion</name>
+  <name xml:lang="lv">Stopmotion</name>
   <name xml:lang="nl">Stopmotion</name>
   <name xml:lang="pt-BR">Stopmotion</name>
   <name xml:lang="ru">Stopmotion</name>
@@ -36,6 +37,7 @@ SPDX-License-Identifier: CC0-1.0
   <summary xml:lang="he">יצירת הנפשות סטופ מושן</summary>
   <summary xml:lang="it">Crea animazioni a passo uno</summary>
   <summary xml:lang="ka">შექმენით stop-motion ანიმაციები</summary>
+  <summary xml:lang="lv">Veidojiet kadru animācijas</summary>
   <summary xml:lang="nl">Stop-motion animaties aanmaken</summary>
   <summary xml:lang="pt-BR">Crie animações em stop-motion (quadro a quadro)</summary>
   <summary xml:lang="ru">Создание покадровой анимации</summary>
@@ -59,6 +61,7 @@ SPDX-License-Identifier: CC0-1.0
     <p xml:lang="he">סטופמושן היא תוכנית ליצירת הנפשות מסוג סטופ-מושן (תנועה עוצרת). היא לוכדת תמוניות ממצלמה, מציגה את התמוניות הקודמות על גבי התמונה החיה כדי להציב עצמים ומנגנת את ההנפשה בחזרה.</p>
     <p xml:lang="it">Stopmotion è un programma per creare animazioni a passo uno. Acquisisce i fotogrammi da una fotocamera, mostra i fotogrammi precedenti sovrapposti all'immagine in tempo reale per consentire di posizionare gli oggetti, e riproduce l'animazione.</p>
     <p xml:lang="ka">Stopmotion პროგრამაა მოძრაობის გაჩერების ანიმაციების შესაქმნელად. ის გადაიღებს კადრებს კამერიდან, გაჩვენებთ წინა კადრებს ცოცხალი გამოსახულების ზემოდან, რომ ზედ ობიექტები მოათავსოთ და დაუკრავს მიღებულ ანიმაციას.</p>
+    <p xml:lang="lv">Stopmotion ir programma kadru animāciju (stop-motion) veidošanai. Tā uzņem kadrus no kameras, rāda iepriekšējos kadrus virs tiešraides attēla, lai varētu novietot objektus, un atskaņo animāciju.</p>
     <p xml:lang="nl">Stopmotion is een programma voor het maken van stop-motionanimaties. Het legt beelden vast vanaf een camera, toont de voorgaande beelden over het livebeeld heen om objecten te kunnen positioneren, en speelt de animatie vervolgens af.</p>
     <p xml:lang="pt-BR">O Stopmotion é um programa para criar animações em stop-motion (quadro a quadro). Ele captura quadros a partir de uma câmera, exibe os quadros anteriores sobrepostos à imagem em tempo real — facilitando o posicionamento dos objetos — e reproduz a animação.</p>
     <p xml:lang="ru">Stopmotion — программа для создания покадровой анимации. Она захватывает кадры с камеры, показывает предыдущие кадры поверх изображения с камеры, чтобы было удобно расставлять объекты, и воспроизводит готовую анимацию.</p>
@@ -78,6 +81,7 @@ SPDX-License-Identifier: CC0-1.0
       <li xml:lang="he">לכידת תמוניות ממצלמה או ייבוא תמונות קיימות</li>
       <li xml:lang="it">Acquisisci fotogrammi da una webcam o importa immagini già esistenti</li>
       <li xml:lang="ka">გადაიღეთ კადრები ვებკამერიდან, ან შემოიტანეთ არსებული გამოსახულებები</li>
+      <li xml:lang="lv">Kadru uzņemšana no tīmekļa kameras vai esošu attēlu importēšana</li>
       <li xml:lang="nl">Leg beelden vast vanaf een webcam of importeer bestaande afbeeldingen</li>
       <li xml:lang="pt-BR">Capture quadros de uma webcam ou importe imagens existentes</li>
       <li xml:lang="ru">Захват кадров с веб-камеры или импорт готовых изображений</li>
@@ -95,6 +99,7 @@ SPDX-License-Identifier: CC0-1.0
       <li xml:lang="he">מצבי מעטפת חזותית בשיטת הבצל, הבדלים ונגינה</li>
       <li xml:lang="it">Modalità a buccia di cipolla, differenziazione e riproduzione</li>
       <li xml:lang="ka">ხახვის გაფრცქვნის, განსხვავებისა და დაკვრის რეჟიმები</li>
+      <li xml:lang="lv">Sīpola mizas, atšķirību un atskaņošanas režīmi</li>
       <li xml:lang="nl">'Onion skinning', differentiatie en afspeelmodi</li>
       <li xml:lang="pt-BR">Modos de casca de cebola, diferenciação e reprodução</li>
       <li xml:lang="ru">Режимы наложения кадров, разницы и воспроизведения</li>
@@ -113,6 +118,7 @@ SPDX-License-Identifier: CC0-1.0
       <li xml:lang="he">סידור ההנפשה בסצנות והוספת צלילים לתמוניות</li>
       <li xml:lang="it">Organizza l'animazione in scene, e aggiungi suoni ai fotogrammi</li>
       <li xml:lang="ka">დაალაგეთ ანიმაცია სცენებში და დაამატეთ კადრებს ხმა</li>
+      <li xml:lang="lv">Animācijas kārtošana ainās un skaņu pievienošana kadriem</li>
       <li xml:lang="nl">Organiseer de animatie in scènes en voeg geluiden toe aan frames</li>
       <li xml:lang="pt-BR">Organize a animação em cenas e adicione sons aos quadros</li>
       <li xml:lang="ru">Упорядочивание анимации по сценам и добавление звуков к кадрам</li>
@@ -131,6 +137,7 @@ SPDX-License-Identifier: CC0-1.0
       <li xml:lang="he">ייצוא ההנפשה לקובץ וידאו</li>
       <li xml:lang="it">Esporta l'animazione in un file video</li>
       <li xml:lang="ka">ანიმაციის გატანა ვიდეოფაილში</li>
+      <li xml:lang="lv">Animācijas eksportēšana video datnē</li>
       <li xml:lang="nl">Exporteer de animatie naar een videobestand</li>
       <li xml:lang="pt-BR">Exporte a animação para um arquivo de vídeo</li>
       <li xml:lang="ru">Экспорт анимации в видеофайл</li>
