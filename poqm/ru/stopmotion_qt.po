@@ -3,7 +3,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: stopmotion_qt\n"
-"PO-Revision-Date: 2026-12-18 07:47+0200\n"
+"PO-Revision-Date: 2026-12-22 07:47+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
@@ -423,26 +423,18 @@ msgstr ""
 "проекте."
 
 #: src/presentation/frontends/qtfrontend/exporttab.cpp:380
-#, fuzzy
-#| msgctxt "ExportTab|"
-#| msgid ""
-#| "You can use <b>$FRAMERATE</b> to represent the frame rate currently in "
-#| "use in the project."
 msgctxt "ExportTab|"
 msgid ""
 "You can use <b>$AUDIOFILE</b> to represent a WAV file with the sounds of the "
 "animation, as long as the video."
 msgstr ""
-"С помощью <b>$FRAMERATE</b> можно указать частоту кадров, используемую в "
-"проекте."
+"С помощью <b>$AUDIOFILE</b> можно указать файл WAV со звуком анимации, "
+"длительность которого совпадает с длительностью видео."
 
 #: src/presentation/frontends/qtfrontend/exporttab.cpp:382
-#, fuzzy
-#| msgctxt "ExportTab|"
-#| msgid "Example with mencoder (jpeg images to mpeg4 video):"
 msgctxt "ExportTab|"
 msgid "Example with ffmpeg (jpeg images to mpeg4 video with sound):"
-msgstr "Пример с mencoder (изображения JPEG в видео MPEG-4):"
+msgstr "Пример с ffmpeg (изображения JPEG в видео MPEG-4 со звуком):"
 
 #: src/presentation/frontends/qtfrontend/exporttab.cpp:387
 msgctxt "ExportTab|"
@@ -1255,20 +1247,14 @@ msgid "Lose corrupt file"
 msgstr "Отказаться от повреждённого файла"
 
 #: src/presentation/frontends/qtfrontend/qtfrontend.cpp:251
-#, fuzzy
-#| msgctxt "MainWindowGUI|"
-#| msgid "Export to video file"
 msgctxt "QtFrontend|"
 msgid "Exports to H.264 video with sound"
-msgstr "Экспорт в видеофайл"
+msgstr "Экспорт в видео H.264 со звуком"
 
 #: src/presentation/frontends/qtfrontend/qtfrontend.cpp:259
-#, fuzzy
-#| msgctxt "MainWindowGUI|"
-#| msgid "Export to video file"
 msgctxt "QtFrontend|"
 msgid "Exports to MPEG-4 video with sound"
-msgstr "Экспорт в видеофайл"
+msgstr "Экспорт в видео MPEG-4 со звуком"
 
 #: src/presentation/frontends/qtfrontend/qtfrontend.cpp:286
 msgctxt "QtFrontend|"
@@ -1671,22 +1657,22 @@ msgstr "Примечание"
 #: src/presentation/frontends/qtfrontend/videofiledialog.cpp:17
 msgctxt "VideoFileDialog|"
 msgid "MP4 video (*.mp4)"
-msgstr ""
+msgstr "Видео MP4 (*.mp4)"
 
 #: src/presentation/frontends/qtfrontend/videofiledialog.cpp:18
 msgctxt "VideoFileDialog|"
 msgid "Matroska video (*.mkv)"
-msgstr ""
+msgstr "Видео Matroska (*.mkv)"
 
 #: src/presentation/frontends/qtfrontend/videofiledialog.cpp:19
 msgctxt "VideoFileDialog|"
 msgid "AVI video (*.avi)"
-msgstr ""
+msgstr "Видео AVI (*.avi)"
 
 #: src/presentation/frontends/qtfrontend/videofiledialog.cpp:20
 msgctxt "VideoFileDialog|"
 msgid "All files (*)"
-msgstr ""
+msgstr "Все файлы (*)"
 
 #: src/technical/grabber/gphotograbber.cpp:147
 msgctxt "GPhotoGrabber|"

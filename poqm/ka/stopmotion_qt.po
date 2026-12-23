@@ -423,26 +423,18 @@ msgstr ""
 "$FRAMERATE</b> გამოიყენოთ."
 
 #: src/presentation/frontends/qtfrontend/exporttab.cpp:380
-#, fuzzy
-#| msgctxt "ExportTab|"
-#| msgid ""
-#| "You can use <b>$FRAMERATE</b> to represent the frame rate currently in "
-#| "use in the project."
 msgctxt "ExportTab|"
 msgid ""
 "You can use <b>$AUDIOFILE</b> to represent a WAV file with the sounds of the "
 "animation, as long as the video."
 msgstr ""
-"პროექტში ამჟამად გამოყენებული კადრების სიჩქარის წარმოსადგენად, შეგიძლიათ, <b>"
-"$FRAMERATE</b> გამოიყენოთ."
+"იმისათვის, რომ წარმოადგინოთ WAV ფაილი, რომელის ანიმაციის ხმებს შეიცავს და "
+"ვიდეოს სიგრძითაა, შეგიძლიათ გამოიყენოთ <b>$AUDIOFILE</b>."
 
 #: src/presentation/frontends/qtfrontend/exporttab.cpp:382
-#, fuzzy
-#| msgctxt "ExportTab|"
-#| msgid "Example with mencoder (jpeg images to mpeg4 video):"
 msgctxt "ExportTab|"
 msgid "Example with ffmpeg (jpeg images to mpeg4 video with sound):"
-msgstr "მაგალითი mencoder-ით (jpeg სურათები mpeg4 ვიდეოში):"
+msgstr "მაგალითი ffmpeg-ით (jpeg სურათები mpeg4 ვიდეოში, ხმით):"
 
 #: src/presentation/frontends/qtfrontend/exporttab.cpp:387
 msgctxt "ExportTab|"
@@ -1255,20 +1247,14 @@ msgid "Lose corrupt file"
 msgstr "დაზიანებული ფაილის დაკარგვა"
 
 #: src/presentation/frontends/qtfrontend/qtfrontend.cpp:251
-#, fuzzy
-#| msgctxt "MainWindowGUI|"
-#| msgid "Export to video file"
 msgctxt "QtFrontend|"
 msgid "Exports to H.264 video with sound"
-msgstr "ვიდეო ფაილში გატანა"
+msgstr "გაიტანს H.264 ვიდეოში, ხმით"
 
 #: src/presentation/frontends/qtfrontend/qtfrontend.cpp:259
-#, fuzzy
-#| msgctxt "MainWindowGUI|"
-#| msgid "Export to video file"
 msgctxt "QtFrontend|"
 msgid "Exports to MPEG-4 video with sound"
-msgstr "ვიდეო ფაილში გატანა"
+msgstr "გაიტანს MPEG-4 ვიდეოში, ხმით"
 
 #: src/presentation/frontends/qtfrontend/qtfrontend.cpp:286
 msgctxt "QtFrontend|"
@@ -1668,22 +1654,22 @@ msgstr "გაფრთხილება"
 #: src/presentation/frontends/qtfrontend/videofiledialog.cpp:17
 msgctxt "VideoFileDialog|"
 msgid "MP4 video (*.mp4)"
-msgstr ""
+msgstr "MP4 ვიდეო (*.mp4)"
 
 #: src/presentation/frontends/qtfrontend/videofiledialog.cpp:18
 msgctxt "VideoFileDialog|"
 msgid "Matroska video (*.mkv)"
-msgstr ""
+msgstr "Matroska ვიდეო (*.mkv)"
 
 #: src/presentation/frontends/qtfrontend/videofiledialog.cpp:19
 msgctxt "VideoFileDialog|"
 msgid "AVI video (*.avi)"
-msgstr ""
+msgstr "AVI ვიდეო (*.avi)"
 
 #: src/presentation/frontends/qtfrontend/videofiledialog.cpp:20
 msgctxt "VideoFileDialog|"
 msgid "All files (*)"
-msgstr ""
+msgstr "ყველა ფაილი (*)"
 
 #: src/technical/grabber/gphotograbber.cpp:147
 msgctxt "GPhotoGrabber|"

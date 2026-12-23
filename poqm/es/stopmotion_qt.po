@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: stopmotion_qt\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"PO-Revision-Date: 2026-12-18 22:06+0100\n"
+"PO-Revision-Date: 2026-12-22 18:33+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -430,26 +430,18 @@ msgstr ""
 "usa actualmente en el proyecto."
 
 #: src/presentation/frontends/qtfrontend/exporttab.cpp:380
-#, fuzzy
-#| msgctxt "ExportTab|"
-#| msgid ""
-#| "You can use <b>$FRAMERATE</b> to represent the frame rate currently in "
-#| "use in the project."
 msgctxt "ExportTab|"
 msgid ""
 "You can use <b>$AUDIOFILE</b> to represent a WAV file with the sounds of the "
 "animation, as long as the video."
 msgstr ""
-"Puede usar <b>$FRAMERATE</b> para representar la tasa de fotogramas que se "
-"usa actualmente en el proyecto."
+"Puede usar <b>$AUDIOFILE</b> para representar un archivo WAV con el sonido "
+"de la animación, tan grande como el vídeo."
 
 #: src/presentation/frontends/qtfrontend/exporttab.cpp:382
-#, fuzzy
-#| msgctxt "ExportTab|"
-#| msgid "Example with mencoder (jpeg images to mpeg4 video):"
 msgctxt "ExportTab|"
 msgid "Example with ffmpeg (jpeg images to mpeg4 video with sound):"
-msgstr "Ejemplo con mencoder (imágenes JPEG a vídeo MPEG4):"
+msgstr "Ejemplo con ffmpeg (imágenes jpeg a vídeo mpeg4 con sonido):"
 
 #: src/presentation/frontends/qtfrontend/exporttab.cpp:387
 msgctxt "ExportTab|"
@@ -1269,20 +1261,14 @@ msgid "Lose corrupt file"
 msgstr "Perder el archivo dañado"
 
 #: src/presentation/frontends/qtfrontend/qtfrontend.cpp:251
-#, fuzzy
-#| msgctxt "MainWindowGUI|"
-#| msgid "Export to video file"
 msgctxt "QtFrontend|"
 msgid "Exports to H.264 video with sound"
-msgstr "Exportar a archivo de vídeo"
+msgstr "Exportar a vídeo H.264 con sonido"
 
 #: src/presentation/frontends/qtfrontend/qtfrontend.cpp:259
-#, fuzzy
-#| msgctxt "MainWindowGUI|"
-#| msgid "Export to video file"
 msgctxt "QtFrontend|"
 msgid "Exports to MPEG-4 video with sound"
-msgstr "Exportar a archivo de vídeo"
+msgstr "Exporta a vídeo MPEG-4 con sonido"
 
 #: src/presentation/frontends/qtfrontend/qtfrontend.cpp:286
 msgctxt "QtFrontend|"
@@ -1687,22 +1673,22 @@ msgstr "Aviso"
 #: src/presentation/frontends/qtfrontend/videofiledialog.cpp:17
 msgctxt "VideoFileDialog|"
 msgid "MP4 video (*.mp4)"
-msgstr ""
+msgstr "Vídeo MP4 (*.mp4)"
 
 #: src/presentation/frontends/qtfrontend/videofiledialog.cpp:18
 msgctxt "VideoFileDialog|"
 msgid "Matroska video (*.mkv)"
-msgstr ""
+msgstr "Vídeo Matroska (*.mkv)"
 
 #: src/presentation/frontends/qtfrontend/videofiledialog.cpp:19
 msgctxt "VideoFileDialog|"
 msgid "AVI video (*.avi)"
-msgstr ""
+msgstr "Vídeo AVI (*.avi)"
 
 #: src/presentation/frontends/qtfrontend/videofiledialog.cpp:20
 msgctxt "VideoFileDialog|"
 msgid "All files (*)"
-msgstr ""
+msgstr "Todos los archivos (*)"
 
 #: src/technical/grabber/gphotograbber.cpp:147
 msgctxt "GPhotoGrabber|"
@@ -1716,15 +1702,3 @@ msgstr ""
 msgctxt "GPhotoGrabber|"
 msgid "The photo could not be stored."
 msgstr "No se ha podido guardar la foto."
-
-#~ msgctxt "QtFrontend|"
-#~ msgid "Exports from jpeg images to mpeg1 video"
-#~ msgstr "Exporta de imágenes JPEG a vídeo MPEG1"
-
-#~ msgctxt "QtFrontend|"
-#~ msgid "Exports from jpeg images to mpeg2 video"
-#~ msgstr "Exporta de imágenes JPEG a vídeo MPEG2"
-
-#~ msgctxt "QtFrontend|"
-#~ msgid "Exports from jpeg images to mpeg4 video"
-#~ msgstr "Exporta de imágenes JPEG a vídeo MPEG4"
