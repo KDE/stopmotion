@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"PO-Revision-Date: 2026-12-19 07:56+0400\n"
+"PO-Revision-Date: 2026-12-24 10:26+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
 "Language: ar\n"
@@ -422,26 +422,18 @@ msgstr ""
 "المشروع."
 
 #: src/presentation/frontends/qtfrontend/exporttab.cpp:380
-#, fuzzy
-#| msgctxt "ExportTab|"
-#| msgid ""
-#| "You can use <b>$FRAMERATE</b> to represent the frame rate currently in "
-#| "use in the project."
 msgctxt "ExportTab|"
 msgid ""
 "You can use <b>$AUDIOFILE</b> to represent a WAV file with the sounds of the "
 "animation, as long as the video."
 msgstr ""
-"يمكنك استخدام <b>$FRAMERATE</b> لتمثيل معدل الإطارات المستخدم حاليًا في "
-"المشروع."
+"يمكنك استخدام <b>$AUDIOFILE</b> لتمثيل ملف WAV بأصوات الرسوم المتحركة، ما "
+"دام الفيديو."
 
 #: src/presentation/frontends/qtfrontend/exporttab.cpp:382
-#, fuzzy
-#| msgctxt "ExportTab|"
-#| msgid "Example with mencoder (jpeg images to mpeg4 video):"
 msgctxt "ExportTab|"
 msgid "Example with ffmpeg (jpeg images to mpeg4 video with sound):"
-msgstr "مثال باستخدام mencoder (صور jpeg إلى فيديو mpeg4):"
+msgstr "مثال باستخدام ffmpeg (صور jpeg إلى فيديو mpeg4 مع الصوت):"
 
 #: src/presentation/frontends/qtfrontend/exporttab.cpp:387
 msgctxt "ExportTab|"
@@ -1246,20 +1238,14 @@ msgid "Lose corrupt file"
 msgstr "فقدان ملف تالف"
 
 #: src/presentation/frontends/qtfrontend/qtfrontend.cpp:251
-#, fuzzy
-#| msgctxt "MainWindowGUI|"
-#| msgid "Export to video file"
 msgctxt "QtFrontend|"
 msgid "Exports to H.264 video with sound"
-msgstr "صدّر إلى ملف فيديو"
+msgstr "يُصدّر إلى فيديو H.264 مع الصوت"
 
 #: src/presentation/frontends/qtfrontend/qtfrontend.cpp:259
-#, fuzzy
-#| msgctxt "MainWindowGUI|"
-#| msgid "Export to video file"
 msgctxt "QtFrontend|"
 msgid "Exports to MPEG-4 video with sound"
-msgstr "صدّر إلى ملف فيديو"
+msgstr "يُصدّر إلى فيديو MPEG-4 مع الصوت"
 
 #: src/presentation/frontends/qtfrontend/qtfrontend.cpp:286
 msgctxt "QtFrontend|"
@@ -1657,22 +1643,22 @@ msgstr "0 إخطار"
 #: src/presentation/frontends/qtfrontend/videofiledialog.cpp:17
 msgctxt "VideoFileDialog|"
 msgid "MP4 video (*.mp4)"
-msgstr ""
+msgstr "فيديو MP4 (*.mp4)"
 
 #: src/presentation/frontends/qtfrontend/videofiledialog.cpp:18
 msgctxt "VideoFileDialog|"
 msgid "Matroska video (*.mkv)"
-msgstr ""
+msgstr "فيديو Matroska (*.mkv)"
 
 #: src/presentation/frontends/qtfrontend/videofiledialog.cpp:19
 msgctxt "VideoFileDialog|"
 msgid "AVI video (*.avi)"
-msgstr ""
+msgstr "فيديو AVI (*.avi)"
 
 #: src/presentation/frontends/qtfrontend/videofiledialog.cpp:20
 msgctxt "VideoFileDialog|"
 msgid "All files (*)"
-msgstr ""
+msgstr "كل الملفات (*)"
 
 #: src/technical/grabber/gphotograbber.cpp:147
 msgctxt "GPhotoGrabber|"
