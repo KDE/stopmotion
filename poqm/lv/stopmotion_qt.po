@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: stopmotion\n"
 "POT-Creation-Date: \n"
-"PO-Revision-Date: 2026-12-20 13:07+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -428,25 +428,18 @@ msgstr ""
 "Projektā pašlaik izmantoto kadru ātrumu var apzīmēt ar <b>$FRAMERATE</b>."
 
 #: src/presentation/frontends/qtfrontend/exporttab.cpp:380
-#, fuzzy
-#| msgctxt "ExportTab|"
-#| msgid ""
-#| "You can use <b>$FRAMERATE</b> to represent the frame rate currently in "
-#| "use in the project."
 msgctxt "ExportTab|"
 msgid ""
 "You can use <b>$AUDIOFILE</b> to represent a WAV file with the sounds of the "
 "animation, as long as the video."
 msgstr ""
-"Projektā pašlaik izmantoto kadru ātrumu var apzīmēt ar <b>$FRAMERATE</b>."
+"Animācijas skaņu WAV datni, kas ir tikpat gara kā video, var apzīmēt ar <b>"
+"$AUDIOFILE</b>."
 
 #: src/presentation/frontends/qtfrontend/exporttab.cpp:382
-#, fuzzy
-#| msgctxt "ExportTab|"
-#| msgid "Example with mencoder (jpeg images to mpeg4 video):"
 msgctxt "ExportTab|"
 msgid "Example with ffmpeg (jpeg images to mpeg4 video with sound):"
-msgstr "Piemērs ar mencoder (jpeg attēli uz mpeg4 video):"
+msgstr "Piemērs ar ffmpeg (jpeg attēli uz mpeg4 video ar skaņu):"
 
 #: src/presentation/frontends/qtfrontend/exporttab.cpp:387
 msgctxt "ExportTab|"
@@ -1257,20 +1250,14 @@ msgid "Lose corrupt file"
 msgstr "Zaudēt bojāto datni"
 
 #: src/presentation/frontends/qtfrontend/qtfrontend.cpp:251
-#, fuzzy
-#| msgctxt "MainWindowGUI|"
-#| msgid "Export to video file"
 msgctxt "QtFrontend|"
 msgid "Exports to H.264 video with sound"
-msgstr "Eksportēt video datnē"
+msgstr "Eksportē uz H.264 video ar skaņu"
 
 #: src/presentation/frontends/qtfrontend/qtfrontend.cpp:259
-#, fuzzy
-#| msgctxt "MainWindowGUI|"
-#| msgid "Export to video file"
 msgctxt "QtFrontend|"
 msgid "Exports to MPEG-4 video with sound"
-msgstr "Eksportēt video datnē"
+msgstr "Eksportē uz MPEG-4 video ar skaņu"
 
 #: src/presentation/frontends/qtfrontend/qtfrontend.cpp:286
 msgctxt "QtFrontend|"
@@ -1357,12 +1344,12 @@ msgstr "Neizdevās atvērt atlasīto datni lasīšanai"
 #, qt-format
 msgctxt "QtFrontend|"
 msgid "Failed to copy the following files to the workspace (~/.stopmotion): %1"
-msgstr "Neizdevās kopēt šīs datnes darbvietā (~/.stopmotion): %1"
+msgstr "Neizdevās kopēt šīs datnes darba vietā (~/.stopmotion): %1"
 
 #: src/presentation/frontends/qtfrontend/qtfrontend.cpp:361
 msgctxt "QtFrontend|"
 msgid "Could not copy file to workspace"
-msgstr "Neizdevās kopēt datni darbvietā"
+msgstr "Neizdevās kopēt datni darba vietā"
 
 #: src/presentation/frontends/qtfrontend/qtfrontend.cpp:365
 msgctxt "QtFrontend|"
@@ -1670,22 +1657,22 @@ msgstr "Paziņojums"
 #: src/presentation/frontends/qtfrontend/videofiledialog.cpp:17
 msgctxt "VideoFileDialog|"
 msgid "MP4 video (*.mp4)"
-msgstr ""
+msgstr "MP4 video (*.mp4)"
 
 #: src/presentation/frontends/qtfrontend/videofiledialog.cpp:18
 msgctxt "VideoFileDialog|"
 msgid "Matroska video (*.mkv)"
-msgstr ""
+msgstr "Matroska video (*.mkv)"
 
 #: src/presentation/frontends/qtfrontend/videofiledialog.cpp:19
 msgctxt "VideoFileDialog|"
 msgid "AVI video (*.avi)"
-msgstr ""
+msgstr "AVI video (*.avi)"
 
 #: src/presentation/frontends/qtfrontend/videofiledialog.cpp:20
 msgctxt "VideoFileDialog|"
 msgid "All files (*)"
-msgstr ""
+msgstr "Visas datnes (*)"
 
 #: src/technical/grabber/gphotograbber.cpp:147
 msgctxt "GPhotoGrabber|"
